@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1058 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 106 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1069 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 108 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1058,
-  "publishers": 106,
+  "rows": 1069,
+  "publishers": 108,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -4935,6 +4935,24 @@
   },
   {
    "publisher": "homesandgardens.com",
+   "source_url": "https://www.homesandgardens.com/gardens/are-snake-plants-cold-tolerant",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "60°F to 75°F",
+   "quote": "What snake plants prefer",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "homesandgardens.com",
+   "source_url": "https://www.homesandgardens.com/gardens/are-snake-plants-cold-tolerant",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "down to 50°F",
+   "quote": "What they will tolerate",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "homesandgardens.com",
    "source_url": "https://www.homesandgardens.com/gardens/overwintering-plants-indoors",
    "appears_on": "https://growspotapp.com/guides/when-to-bring-plants-inside/",
    "subject": "The temperature it gives",
@@ -7706,6 +7724,15 @@
    "read_on": "29 August 2026"
   },
   {
+   "publisher": "patchplants.com",
+   "source_url": "https://www.patchplants.com/pages/plant-care/how-to-look-after-your-snake-plant/",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "above 10°C",
+   "quote": "Ideally, in a warm spot",
+   "read_on": "22 November 2026"
+  },
+  {
    "publisher": "peperomiaobtusifolia.com",
    "source_url": "https://peperomiaobtusifolia.com/blog/best-window-direction-peperomia-obtusifolia/",
    "appears_on": "https://growspotapp.com/guides/peperomia-east-facing-window/",
@@ -7785,6 +7812,33 @@
    "value_as_published": "three to five feet away from a west-facing window",
    "quote": "To keep the afternoon sun from burning the leaves",
    "read_on": "21 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/growing-snake-plant-outdoors/",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "below 50 degrees F",
+   "quote": "Never move it outdoors",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/growing-snake-plant-outdoors/",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "down to 40 degrees Fahrenheit",
+   "quote": "What it can survive",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/growing-snake-plant-outdoors/",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "upwards of 100 degrees",
+   "quote": "The warm end it can survive",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "planterra.com",
@@ -8940,6 +8994,24 @@
   },
   {
    "publisher": "thesill.com",
+   "source_url": "https://www.thesill.com/blogs/plants-101/how-to-care-for-a-snake-plant",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "60°F to 75°F (16°C to 24°C)",
+   "quote": "The range snake plants thrive in",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "thesill.com",
+   "source_url": "https://www.thesill.com/blogs/plants-101/how-to-care-for-a-snake-plant",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "lower than 50°F (10°C)",
+   "quote": "Where they are likely to die",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "thesill.com",
    "source_url": "https://www.thesill.com/blogs/plants-101/seasonal-care-fall",
    "appears_on": "https://growspotapp.com/guides/when-to-bring-plants-inside/",
    "subject": "The temperature it gives",
@@ -8991,6 +9063,15 @@
    "value_as_published": "Every 3–5 years",
    "quote": "\"few houseplants will need repotting more frequently than once a year, and most will only need repotting once every three to five years.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "uaex.uada.edu",
+   "source_url": "https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Temperature%20Requirements%20of%20Selected%20House%20Plants.pdf",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "55 to 60 degrees Fahrenheit at night",
+   "quote": "The medium-temperature group it lists the snake plant in, 60 to 65 by day",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "ucanr.edu",
@@ -9270,6 +9351,24 @@
    "value_as_published": "1500-2000 foot-candles",
    "quote": "UF/IFAS commercial production light, from the same archived copy",
    "read_on": "14 October 2026"
+  },
+  {
+   "publisher": "wedgewoodgardens.com",
+   "source_url": "https://www.wedgewoodgardens.com/snake-plant",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "60–85°F",
+   "quote": "Ideal temperature",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "wedgewoodgardens.com",
+   "source_url": "https://www.wedgewoodgardens.com/snake-plant",
+   "appears_on": "https://growspotapp.com/guides/snake-plant-temperature-range/",
+   "subject": "What it says about a snake plant and temperature",
+   "value_as_published": "as low as 50°F",
+   "quote": "What it can tolerate, as long as there is no frost",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "yardandgarden.extension.iastate.edu",
