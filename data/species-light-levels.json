@@ -5,7 +5,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/species-light-levels/",
-  "snapshot_date": "2026-11-21",
+  "snapshot_date": "2026-11-22",
   "fields": {
    "common_name": "Common trade name (may repeat across cultivars)",
    "scientific_name": "Binomial, with cultivar where relevant. Unique per row.",
@@ -3064,11 +3064,6 @@
    "light_requirement": "medium"
   },
   {
-   "common_name": "Round Leaf Calathea",
-   "scientific_name": "Calathea orbifolia",
-   "light_requirement": "medium"
-  },
-  {
    "common_name": "Silver Calathea",
    "scientific_name": "Calathea picturata 'Argentea'",
    "light_requirement": "medium"
@@ -3726,11 +3721,6 @@
   {
    "common_name": "Fire Flash / Mandarin Plant",
    "scientific_name": "Chlorophytum amaniense 'Fire Flash'",
-   "light_requirement": "medium"
-  },
-  {
-   "common_name": "Saint Bernard's Lily",
-   "scientific_name": "Chlorophytum bichetii",
    "light_requirement": "medium"
   },
   {
@@ -15549,11 +15539,6 @@
    "light_requirement": "medium"
   },
   {
-   "common_name": "Polynesian Ivy",
-   "scientific_name": "Procris repens",
-   "light_requirement": "low"
-  },
-  {
    "common_name": "Carrion-flower Orchid",
    "scientific_name": "Promenaea stapelioides",
    "light_requirement": "medium"
@@ -17757,11 +17742,6 @@
    "common_name": "Wendland's Cape primrose",
    "scientific_name": "Streptocarpus wendlandii",
    "light_requirement": "medium"
-  },
-  {
-   "common_name": "Red Flame Ivy / Metal Leaf",
-   "scientific_name": "Strobilanthes alternata",
-   "light_requirement": "high"
   },
   {
    "common_name": "Persian Shield",
