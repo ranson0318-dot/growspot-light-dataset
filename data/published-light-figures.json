@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1078 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 109 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1087 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 110 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1078,
-  "publishers": 109,
+  "rows": 1087,
+  "publishers": 110,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -279,6 +279,33 @@
    "value_as_published": "Non-toxic",
    "quote": "\"Non-Toxic to Dogs, Non-Toxic to Cats\". Filed as Chlorophytum comosum, Asparagaceae, with no clinical signs listed.",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/calathea-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "North",
+   "quote": "The single best calathea light placement",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/calathea-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "several feet back",
+   "quote": "From a west window, or filter with a sheer",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/calathea-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "well back from the glass",
+   "quote": "From a south window, unless diffused with a sheer curtain",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "bababerry.co",
@@ -7347,6 +7374,15 @@
   },
   {
    "publisher": "livelyroot.com",
+   "source_url": "https://www.livelyroot.com/blogs/plant-care/calathea-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "near a north- or east-facing window",
+   "quote": "Where to move it, in bright, indirect light",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "livelyroot.com",
    "source_url": "https://www.livelyroot.com/blogs/plant-care/christmas-cactus-light-requirements",
    "appears_on": "https://growspotapp.com/guides/christmas-cactus-east-facing-window/",
    "subject": "What it says a Christmas cactus needs",
@@ -7488,6 +7524,24 @@
    "value_as_published": "4 to 6 hours",
    "quote": "Of bright light a day, to prevent leaf issues",
    "read_on": "21 November 2026"
+  },
+  {
+   "publisher": "lowlightleaf.com",
+   "source_url": "https://lowlightleaf.com/calathea-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "150 to 200",
+   "quote": "Foot-candles for it to look its best",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "lowlightleaf.com",
+   "source_url": "https://lowlightleaf.com/calathea-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "at least 75 foot-candles",
+   "quote": "What it needs to survive",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "lowlightleaf.com",
@@ -7884,6 +7938,33 @@
    "value_as_published": "800–1,000 lux",
    "quote": "Baby rubber plant: the tolerated minimum",
    "read_on": "14 October 2026"
+  },
+  {
+   "publisher": "planethouseplant.com",
+   "source_url": "https://planethouseplant.com/how-much-light-do-calatheas-need/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "close to a north or east-facing window",
+   "quote": "Where to move it when it needs more light",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/calathea-sunlight-requirements/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "an east- or west-facing window",
+   "quote": "Limited light early or late in the day",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/calathea-sunlight-requirements/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
+   "subject": "What it says a calathea needs",
+   "value_as_published": "several feet back from a south-facing window",
+   "quote": "Or closer if there is a sheer curtain",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "plantaddicts.com",
