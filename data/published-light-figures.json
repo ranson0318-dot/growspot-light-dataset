@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1069 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 108 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1078 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 109 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1069,
-  "publishers": 108,
+  "rows": 1078,
+  "publishers": 109,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -279,6 +279,33 @@
    "value_as_published": "Non-toxic",
    "quote": "\"Non-Toxic to Dogs, Non-Toxic to Cats\". Filed as Chlorophytum comosum, Asparagaceae, with no clinical signs listed.",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/parlor-palm-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "low to medium indirect light",
+   "quote": "What a parlor palm needs",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/parlor-palm-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "no direct sun at all",
+   "quote": "Even a few hours of unfiltered midday sun scorches the fronds",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/parlor-palm-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "several feet back from a north- or east-facing window",
+   "quote": "Where that light level is found",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "backtotheroots.com",
@@ -4530,6 +4557,24 @@
   },
   {
    "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/indoor-palms/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "a minimum winter temperature of 60 °F",
+   "quote": "What parlor palms need in winter",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/indoor-palms/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "tolerate lower light levels well",
+   "quote": "Parlor palms, the Chamaedorea species",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
    "source_url": "https://hgic.clemson.edu/factsheet/indoor-plants-cleaning-fertilizing-containers-light-requirements/",
    "appears_on": "https://growspotapp.com/guides/leggy-houseplants/",
    "subject": "The floor it gives",
@@ -7176,6 +7221,15 @@
   },
   {
    "publisher": "libguides.nybg.org",
+   "source_url": "https://libguides.nybg.org/palmplantsindoors",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "lower light situations than most other palms",
+   "quote": "Where the parlour palm can thrive",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "libguides.nybg.org",
    "source_url": "https://libguides.nybg.org/poinsettia",
    "appears_on": "https://growspotapp.com/guides/where-to-put-a-poinsettia/",
    "subject": "What it says a poinsettia needs",
@@ -7398,6 +7452,24 @@
    "value_as_published": "The reason to do it",
    "quote": "\"Good bathroom plants usually enjoy warmth, steam, and a little extra moisture in the air.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "livelyroot.com",
+   "source_url": "https://www.livelyroot.com/blogs/plant-care/parlor-palm-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "a north- or east-facing window",
+   "quote": "The best place to keep it",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "livelyroot.com",
+   "source_url": "https://www.livelyroot.com/blogs/plant-care/parlor-palm-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "About 10 hours of light daily",
+   "quote": "What it needs to thrive",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "livelyroot.com",
@@ -7722,6 +7794,15 @@
    "value_as_published": "40 °F",
    "quote": "Does not say if it is a night low",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "patchplants.com",
+   "source_url": "https://www.patchplants.com/pages/plant-care/complete-guide-to-parlour-palm-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
+   "subject": "What it says a parlor palm needs",
+   "value_as_published": "out of direct sunlight",
+   "quote": "Near a window that gets plenty of natural light",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "patchplants.com",
