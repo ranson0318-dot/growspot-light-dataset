@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1096 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 113 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1104 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 118 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1096,
-  "publishers": 113,
+  "rows": 1104,
+  "publishers": 118,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -828,6 +828,33 @@
    "value_as_published": "Nobody has tested it",
    "quote": "On the adaptive function: there are several hypotheses and \"no direct experimental studies have been completed to determine the functions they actually serve.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "carnivero.com",
+   "source_url": "https://www.carnivero.com/pages/nepenthes-care-guide",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "a photoperiod of 12-14 hours with bright, indirect light",
+   "quote": "What a Nepenthes needs",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "carnivero.com",
+   "source_url": "https://www.carnivero.com/pages/nepenthes-care-guide",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "sunny windowsills or under grow lights",
+   "quote": "Ideal locations",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "carnivorousplants.org",
+   "source_url": "https://www.carnivorousplants.org/grow/guides/Nepenthes",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "a window in your home that gets some direct sun",
+   "quote": "What a thick, waxy-leaved Nepenthes needs to make a great house plant",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "chicagobotanic.org",
@@ -4131,6 +4158,24 @@
    "value_as_published": "35%–50%",
    "quote": "\"35%-50% relative humidity is considered the comfortable range\".",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "growcarnivorousplants.com",
+   "source_url": "https://www.growcarnivorousplants.com/sarracenia-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "6 or more hours of direct sunlight each day",
+   "quote": "What a Sarracenia needs: full sun",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "growcarnivorousplants.com",
+   "source_url": "https://www.growcarnivorousplants.com/sarracenia-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "A minimum of 4 hours",
+   "quote": "Of direct sun, if bright light fills the rest of the day",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "growlightmeter.com",
@@ -7724,6 +7769,15 @@
    "read_on": "30 August 2026"
   },
   {
+   "publisher": "nepenthesdiary.com",
+   "source_url": "https://www.nepenthesdiary.com/growing-nepenthes-indoors.html",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "between 100-200 PPFD",
+   "quote": "Where the author's Nepenthes thrive, measured at leaf height",
+   "read_on": "22 November 2026"
+  },
+  {
    "publisher": "northerngardener.org",
    "source_url": "https://northerngardener.org/plant-profile-norfolk-island-pines/",
    "appears_on": "https://growspotapp.com/guides/where-to-put-a-norfolk-island-pine/",
@@ -9261,6 +9315,24 @@
    "value_as_published": "55 °F",
    "quote": "Stated as a night-time low",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "tomscarnivores.com",
+   "source_url": "https://tomscarnivores.com/resources/tropical-pitcher-plants-care-for-monkey-cups/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "an east or west-facing window which receives direct sun for only part of the day",
+   "quote": "Where that light is, in the northern hemisphere",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "tomscarnivores.com",
+   "source_url": "https://tomscarnivores.com/resources/tropical-pitcher-plants-care-for-monkey-cups/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-pitcher-plant-need/",
+   "subject": "What it says a pitcher plant needs",
+   "value_as_published": "very bright light, but without much direct sun",
+   "quote": "What a tropical pitcher plant prefers; diffused or partial sun is ideal",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "tomsguide.com",
