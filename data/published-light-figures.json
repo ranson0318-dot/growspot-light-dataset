@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1087 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 110 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1096 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 113 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1087,
-  "publishers": 110,
+  "rows": 1096,
+  "publishers": 113,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -305,6 +305,33 @@
    "subject": "What it says a calathea needs",
    "value_as_published": "well back from the glass",
    "quote": "From a south window, unless diffused with a sheer curtain",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/dumb-cane-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "a few feet inside an east or north window",
+   "quote": "Where its 8–10 hours a day of diffuse brightness is found",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/dumb-cane-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "An east-facing window, set slightly back",
+   "quote": "The ideal spot",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/dumb-cane-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "set well back",
+   "quote": "What a south or west window needs, or filtered light",
    "read_on": "22 November 2026"
   },
   {
@@ -1089,6 +1116,15 @@
    "value_as_published": "approximately 600 foot-candles",
    "quote": "UF/IFAS MG028: under fluorescent light only, for about 16 hours a day",
    "read_on": "14 October 2026"
+  },
+  {
+   "publisher": "elmdirt.com",
+   "source_url": "https://www.elmdirt.com/blogs/news/dieffenbachia-care",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "A few feet back from an east or north window",
+   "quote": "About perfect",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "epa.gov",
@@ -3240,6 +3276,15 @@
    "value_as_published": "25 ft-c – 75 ft-c",
    "quote": "Publisher · Low",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "flowershopnetwork.com",
+   "source_url": "https://www.flowershopnetwork.com/blog/flower-plant-care/plant-care/dumb-cane-plant-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "requires less light than many plants",
+   "quote": "Because it grows naturally in tropical forest",
+   "read_on": "22 November 2026"
   },
   {
    "publisher": "foliage-factory.com",
@@ -7841,6 +7886,15 @@
    "read_on": "30 August 2026"
   },
   {
+   "publisher": "ourhouseplants.com",
+   "source_url": "https://www.ourhouseplants.com/plants/dieffenbachia",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "light shade is acceptable but nothing darker",
+   "quote": "Against the idea that it needs very little light",
+   "read_on": "22 November 2026"
+  },
+  {
    "publisher": "parkviewnursery.com",
    "source_url": "https://parkviewnursery.com/bring-potted-plants-inside/",
    "appears_on": "https://growspotapp.com/guides/when-to-bring-plants-inside/",
@@ -7964,6 +8018,33 @@
    "subject": "What it says a calathea needs",
    "value_as_published": "several feet back from a south-facing window",
    "quote": "Or closer if there is a sheer curtain",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/dieffenbachia-sunlight-requirements/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "too much direct light",
+   "quote": "What a south window gives it, unless it sits to the side or behind a sheer curtain",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/dieffenbachia-sunlight-requirements/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "very low light",
+   "quote": "What it will tolerate and even thrive in, especially in winter",
+   "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "plantaddicts.com",
+   "source_url": "https://plantaddicts.com/dieffenbachia-sunlight-requirements/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dumb-cane-need/",
+   "subject": "What it says a dumb cane needs",
+   "value_as_published": "west- and east-facing windows",
+   "quote": "Where it prefers its bright indirect light from",
    "read_on": "22 November 2026"
   },
   {
