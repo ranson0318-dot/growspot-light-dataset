@@ -7061,12 +7061,12 @@
   {
    "common_name": "Abyssinian Banana",
    "scientific_name": "Ensete ventricosum",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Red Abyssinian Banana",
    "scientific_name": "Ensete ventricosum 'Maurelii'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Rene Marques Orchid",
@@ -9606,52 +9606,52 @@
   {
    "common_name": "Chinese Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Adonicus Double Orange Tropical Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Adonicus Double Orange'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Apollo Garden Tropical Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Apollo Garden'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Brilliant Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Brilliant'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Fiesta Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Fiesta'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Hula Girl Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Hula Girl'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Imperial Dragon Tropical Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Imperial Dragon'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Midnight Tryst Tropical Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Midnight Tryst'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Ninos Yellow Tropical Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Ninos Yellow'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Painted Lady Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Painted Lady'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Snow Queen Hibiscus",
@@ -9661,7 +9661,7 @@
   {
    "common_name": "The Path Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'The Path'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Japanese lantern hibiscus",
@@ -11751,7 +11751,7 @@
   {
    "common_name": "Mango",
    "scientific_name": "Mangifera indica",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Garlic vine",
@@ -12306,7 +12306,7 @@
   {
    "common_name": "Blue Java Banana",
    "scientific_name": "Musa 'Blue Java'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Siam Ruby Banana",
@@ -12316,7 +12316,7 @@
   {
    "common_name": "Dwarf Banana",
    "scientific_name": "Musa acuminata",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Variegated Banana",
@@ -12326,22 +12326,22 @@
   {
    "common_name": "Dwarf Cavendish Banana",
    "scientific_name": "Musa acuminata 'Dwarf Cavendish'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Super Dwarf Cavendish Banana",
    "scientific_name": "Musa acuminata 'Super Dwarf Cavendish'",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Japanese Hardy Banana",
    "scientific_name": "Musa basjoo",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Pink Velvet Banana",
    "scientific_name": "Musa velutina",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Grape hyacinth",
@@ -15611,7 +15611,7 @@
   {
    "common_name": "Common Guava",
    "scientific_name": "Psidium guajava",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Butterfly Orchid",
@@ -17651,7 +17651,7 @@
   {
    "common_name": "Bird of Paradise",
    "scientific_name": "Strelitzia reginae",
-   "light_requirement": "high"
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Bethan Cape Primrose",

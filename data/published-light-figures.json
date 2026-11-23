@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1153 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1157 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1153,
+  "rows": 1157,
   "publishers": 129,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -8523,6 +8523,42 @@
    "value_as_published": "Peace lily: below 40 °F",
    "quote": "\"Extended periods below 40 degrees F can damage leaves, stems and roots.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bird-of-paradise-need/",
+   "subject": "What it says a bird of paradise needs",
+   "value_as_published": "Partial Shade (Direct sunlight only part of the day, 2-6 hours)",
+   "quote": "The only light listed for the white Strelitzia nicolai",
+   "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bird-of-paradise-need/",
+   "subject": "What it says a bird of paradise needs",
+   "value_as_published": "This plant prefers bright, indirect light",
+   "quote": "The white Strelitzia nicolai",
+   "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bird-of-paradise-need/",
+   "subject": "What it says a bird of paradise needs",
+   "value_as_published": "Full sun (6 or more hours of direct sunlight a day)",
+   "quote": "Light for the orange Strelitzia reginae, listed with partial shade",
+   "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bird-of-paradise-need/",
+   "subject": "What it says a bird of paradise needs",
+   "value_as_published": "Grow indoors in a well-lit, sunny spot",
+   "quote": "The orange Strelitzia reginae as a houseplant",
+   "read_on": "17 November 2026"
   },
   {
    "publisher": "plants.ces.ncsu.edu",

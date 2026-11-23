@@ -1409,8 +1409,8 @@ Cardamom plant,Elettaria cardamomum,medium
 Winged Encyclia,Encyclia alata,high
 Heart-lipped Encyclia,Encyclia cordigera,high
 Florida Butterfly Orchid,Encyclia tampensis,high
-Abyssinian Banana,Ensete ventricosum,high
-Red Abyssinian Banana,Ensete ventricosum 'Maurelii',high
+Abyssinian Banana,Ensete ventricosum,very_high
+Red Abyssinian Banana,Ensete ventricosum 'Maurelii',very_high
 Rene Marques Orchid,Epicattleya 'Rene Marques',high
 Crucifix Orchid,Epidendrum ibaguense,high
 Beetle Orchid,Epidendrum porpax,high
@@ -1918,18 +1918,18 @@ Coral Bells,Heuchera sanguinea,medium
 Eye Spy Foamy Bells,Heucherella 'Eye Spy',medium
 Red Rover Foamy Bells,Heucherella 'Red Rover',medium
 Cranberry hibiscus,Hibiscus acetosella,high
-Chinese Hibiscus,Hibiscus rosa-sinensis,high
-Adonicus Double Orange Tropical Hibiscus,Hibiscus rosa-sinensis 'Adonicus Double Orange',high
-Apollo Garden Tropical Hibiscus,Hibiscus rosa-sinensis 'Apollo Garden',high
-Brilliant Hibiscus,Hibiscus rosa-sinensis 'Brilliant',high
-Fiesta Hibiscus,Hibiscus rosa-sinensis 'Fiesta',high
-Hula Girl Hibiscus,Hibiscus rosa-sinensis 'Hula Girl',high
-Imperial Dragon Tropical Hibiscus,Hibiscus rosa-sinensis 'Imperial Dragon',high
-Midnight Tryst Tropical Hibiscus,Hibiscus rosa-sinensis 'Midnight Tryst',high
-Ninos Yellow Tropical Hibiscus,Hibiscus rosa-sinensis 'Ninos Yellow',high
-Painted Lady Hibiscus,Hibiscus rosa-sinensis 'Painted Lady',high
+Chinese Hibiscus,Hibiscus rosa-sinensis,very_high
+Adonicus Double Orange Tropical Hibiscus,Hibiscus rosa-sinensis 'Adonicus Double Orange',very_high
+Apollo Garden Tropical Hibiscus,Hibiscus rosa-sinensis 'Apollo Garden',very_high
+Brilliant Hibiscus,Hibiscus rosa-sinensis 'Brilliant',very_high
+Fiesta Hibiscus,Hibiscus rosa-sinensis 'Fiesta',very_high
+Hula Girl Hibiscus,Hibiscus rosa-sinensis 'Hula Girl',very_high
+Imperial Dragon Tropical Hibiscus,Hibiscus rosa-sinensis 'Imperial Dragon',very_high
+Midnight Tryst Tropical Hibiscus,Hibiscus rosa-sinensis 'Midnight Tryst',very_high
+Ninos Yellow Tropical Hibiscus,Hibiscus rosa-sinensis 'Ninos Yellow',very_high
+Painted Lady Hibiscus,Hibiscus rosa-sinensis 'Painted Lady',very_high
 Snow Queen Hibiscus,Hibiscus rosa-sinensis 'Snow Queen',high
-The Path Hibiscus,Hibiscus rosa-sinensis 'The Path',high
+The Path Hibiscus,Hibiscus rosa-sinensis 'The Path',very_high
 Japanese lantern hibiscus,Hibiscus schizopetalus,high
 Aphrodite Double Amaryllis,Hippeastrum 'Aphrodite',high
 Apple Blossom Amaryllis,Hippeastrum 'Apple Blossom',high
@@ -2347,7 +2347,7 @@ Pink mandevilla (Brazilian jasmine),Mandevilla splendens,high
 Firecracker Vine,Manettia luteorubra,high
 Lavender Lady Mangave,Mangave 'Lavender Lady',high
 Mission to Mars Mangave,Mangave 'Mission to Mars',high
-Mango,Mangifera indica,high
+Mango,Mangifera indica,very_high
 Garlic vine,Mansoa alliacea,high
 Arrowroot,Maranta arundinacea,medium
 Crested Maranta,Maranta cristata,medium
@@ -2458,14 +2458,14 @@ Creeping Wire Vine,Muehlenbeckia axillaris,high
 Maidenhair Vine / Wire Vine,Muehlenbeckia complexa,high
 Curry Leaf Tree,Murraya koenigii,very_high
 Orange jasmine,Murraya paniculata,high
-Blue Java Banana,Musa 'Blue Java',high
+Blue Java Banana,Musa 'Blue Java',very_high
 Siam Ruby Banana,Musa 'Siam Ruby',high
-Dwarf Banana,Musa acuminata,high
+Dwarf Banana,Musa acuminata,very_high
 Variegated Banana,Musa acuminata 'Ae Ae',high
-Dwarf Cavendish Banana,Musa acuminata 'Dwarf Cavendish',high
-Super Dwarf Cavendish Banana,Musa acuminata 'Super Dwarf Cavendish',high
-Japanese Hardy Banana,Musa basjoo,high
-Pink Velvet Banana,Musa velutina,high
+Dwarf Cavendish Banana,Musa acuminata 'Dwarf Cavendish',very_high
+Super Dwarf Cavendish Banana,Musa acuminata 'Super Dwarf Cavendish',very_high
+Japanese Hardy Banana,Musa basjoo,very_high
+Pink Velvet Banana,Musa velutina,very_high
 Grape hyacinth,Muscari armeniacum,high
 Valerie Finnis Grape Hyacinth,Muscari armeniacum 'Valerie Finnis',high
 Chinese Dwarf Banana,Musella lasiocarpa,high
@@ -3119,7 +3119,7 @@ Shooting star,Pseuderanthemum laxiflorum,medium
 Variegated Pseuderanthemum,Pseuderanthemum reticulatum,medium
 Blue Flame Cactus,Pseudorhipsalis amazonica,high
 Red Mistletoe Cactus,Pseudorhipsalis ramulosa,high
-Common Guava,Psidium guajava,high
+Common Guava,Psidium guajava,very_high
 Butterfly Orchid,Psychopsis papilio,medium
 Cretan Brake Fern,Pteris cretica,medium
 Variegated Table Fern,Pteris cretica 'Albolineata',medium
@@ -3527,7 +3527,7 @@ Toothpick Cactus,Stetsonia coryne,very_high
 Stevia,Stevia rebaudiana,very_high
 Narrow-leaved Bird of Paradise,Strelitzia juncea,high
 Giant White Bird of Paradise,Strelitzia nicolai,high
-Bird of Paradise,Strelitzia reginae,high
+Bird of Paradise,Strelitzia reginae,very_high
 Bethan Cape Primrose,Streptocarpus 'Bethan',medium
 Blue Ice Cape Primrose,Streptocarpus 'Blue Ice',medium
 Concord Blue Streptocarpella,Streptocarpus 'Concord Blue',medium
