@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1128 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 126 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1136 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 126 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1128,
+  "rows": 1136,
   "publishers": 126,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -1944,6 +1944,24 @@
    "value_as_published": "below 45 degrees",
    "quote": "Where, it says, the plant has little tolerance",
    "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "extension.illinois.edu",
+   "source_url": "https://extension.illinois.edu/blogs/good-growing/2024-12-13-bringing-winter-blooms-your-home-how-grow-and-care-paperwhites",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "bright light (windowsill or supplemental lighting)",
+   "quote": "After a week or two at 50 to 60 °F; it calls the spot warm, the low 70s °F",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.illinois.edu",
+   "source_url": "https://extension.illinois.edu/blogs/good-growing/2024-12-13-bringing-winter-blooms-your-home-how-grow-and-care-paperwhites",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "cooler temperatures (60s °F) to help prevent lanky growth",
+   "quote": "For the stems",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "extension.illinois.edu",
@@ -4728,6 +4746,24 @@
   },
   {
    "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/forcing-bulbs-indoors/",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "a cool 50 to 60 °F location in low light",
+   "quote": "Until well rooted and the shoots appear, usually two to three weeks",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/forcing-bulbs-indoors/",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "gradually into direct sunlight and warmer temperatures",
+   "quote": "After that",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
    "source_url": "https://hgic.clemson.edu/factsheet/indoor-palms/",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-parlor-palm-need/",
    "subject": "What it says a parlor palm needs",
@@ -5229,6 +5265,15 @@
    "value_as_published": "bright, indirect light",
    "quote": "An east window is often a good spot, but in a Wisconsin winter a southern exposure may be better",
    "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "hort.extension.wisc.edu",
+   "source_url": "https://hort.extension.wisc.edu/articles/forcing-bulbs/",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "a cool, sunny spot",
+   "quote": "After about three weeks in a cool, dark spot at 45 to 50 °F",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "hort.extension.wisc.edu",
@@ -8436,6 +8481,24 @@
   },
   {
    "publisher": "planttalk.colostate.edu",
+   "source_url": "https://planttalk.colostate.edu/topics/houseplants/1322-paperwhite-narcissus/",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "a cool (45 – 55 degrees F) room with little or no light",
+   "quote": "Before the shoots are up",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "planttalk.colostate.edu",
+   "source_url": "https://planttalk.colostate.edu/topics/houseplants/1322-paperwhite-narcissus/",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "a warmer location with bright indirect light",
+   "quote": "Once the shoots are 1 to 2 inches tall",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "planttalk.colostate.edu",
    "source_url": "https://planttalk.colostate.edu/topics/houseplants/1332-moving-houseplants-outdoors/",
    "appears_on": "https://growspotapp.com/guides/when-to-put-plants-outside/",
    "subject": "The night-time number",
@@ -8631,6 +8694,15 @@
    "value_as_published": "10,000 and 20,000 lux",
    "quote": "Its definition of bright indirect light, \"typically ranges between 10,000 and 20,000 lux\" (dated 10 November 2025)",
    "read_on": "14 October 2026"
+  },
+  {
+   "publisher": "scottsmiraclegro.com",
+   "source_url": "https://scottsmiraclegro.com/en-us/learn/gardening/growing-paperwhites-winter-flowers-that-can-grow-indoors.html",
+   "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
+   "subject": "What it says paperwhites need",
+   "value_as_published": "a sunny window in a room around 60–65 °F",
+   "quote": "Once green shoots appear",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "scottsmiraclegro.com",
