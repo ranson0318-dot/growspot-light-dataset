@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1169 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1182 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1169,
+  "rows": 1182,
   "publishers": 129,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -2792,6 +2792,60 @@
    "read_on": "30 August 2026"
   },
   {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/publications/fruit-and-nut-review-citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "16–17 °F",
+   "quote": "Kumquat, the lowest temperature the tree withstands without damage",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/publications/fruit-and-nut-review-citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "18 °F",
+   "quote": "Satsuma mandarin, fully dormant",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/publications/fruit-and-nut-review-citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "23–24 °F",
+   "quote": "Orange",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/publications/fruit-and-nut-review-citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "26–27 °F",
+   "quote": "Lemon; it calls the Meyer the most cold hardy of the lemons",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/publications/fruit-and-nut-review-citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "28 °F",
+   "quote": "Lime",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/publications/fruit-and-nut-review-citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says citrus needs",
+   "value_as_published": "Citrus plants grow best in full sun.",
+   "quote": "Outdoors",
+   "read_on": "23 November 2026"
+  },
+  {
    "publisher": "extension.psu.edu",
    "source_url": "https://extension.psu.edu/growing-herbs-indoors",
    "appears_on": "https://growspotapp.com/guides/kitchen-plants/",
@@ -4859,6 +4913,24 @@
    "subject": "What it says paperwhites need",
    "value_as_published": "gradually into direct sunlight and warmer temperatures",
    "quote": "After that",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "22.3 °F",
+   "quote": "Meyer lemon, minimum temperature from lab data; Meiwa kumquat 16.3, Owari satsuma 19.8–20.7",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says citrus needs",
+   "value_as_published": "Citrus trees should be planted in a full-sun location to achieve maximum production.",
+   "quote": "In the ground",
    "read_on": "23 November 2026"
   },
   {
@@ -7437,6 +7509,42 @@
   },
   {
    "publisher": "libguides.nybg.org",
+   "source_url": "https://libguides.nybg.org/citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says citrus needs",
+   "value_as_published": "a minimum of 6 hours of strong sunlight each day",
+   "quote": "Below that, it says, the plant will not flower or fruit",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "libguides.nybg.org",
+   "source_url": "https://libguides.nybg.org/citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says citrus needs",
+   "value_as_published": "at least eight hours of strong sunlight daily",
+   "quote": "For citrus grown indoors",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "libguides.nybg.org",
+   "source_url": "https://libguides.nybg.org/citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says citrus needs",
+   "value_as_published": "best results in a south or southwest facing window",
+   "quote": "The brightest spot in the home",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "libguides.nybg.org",
+   "source_url": "https://libguides.nybg.org/citrus",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says citrus needs",
+   "value_as_published": "In summer, you can place your plant outdoors in bright light for vigorous growth.",
+   "quote": "Outdoors in summer",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "libguides.nybg.org",
    "source_url": "https://libguides.nybg.org/dracaena",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-dracaena-need/",
    "subject": "What it says a dracaena needs",
@@ -9954,6 +10062,15 @@
    "value_as_published": "55 to 60 degrees Fahrenheit at night",
    "quote": "The medium-temperature group it lists the snake plant in, 60 to 65 by day",
    "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "ucanr.edu",
+   "source_url": "https://ucanr.edu/blog/real-dirt/article/frost-protection-citrus-1",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
+   "subject": "What it says",
+   "value_as_published": "For Meyer lemons, the critical temperature is 22°",
+   "quote": "Damage to the tree; mature mandarins 20° and oranges 24°, for four hours",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "ucanr.edu",
