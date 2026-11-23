@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1112 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 121 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1120 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 125 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1112,
-  "publishers": 121,
+  "rows": 1120,
+  "publishers": 125,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -999,6 +999,33 @@
    "value_as_published": "250 to 1000 lux",
    "quote": "Its \"Medium Light\" tier, which it calls the optimal range",
    "read_on": "14 October 2026"
+  },
+  {
+   "publisher": "delineateyourdwelling.com",
+   "source_url": "https://www.delineateyourdwelling.com/string-of-pearl-plant-care-tips/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "a south-facing window with sheer curtains",
+   "quote": "Ideal, with the curtains diffusing the light",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "delineateyourdwelling.com",
+   "source_url": "https://www.delineateyourdwelling.com/string-of-pearl-plant-care-tips/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "Bright, indirect light (4–8 hours/day)",
+   "quote": "What it needs; avoid harsh direct sun",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "delineateyourdwelling.com",
+   "source_url": "https://www.delineateyourdwelling.com/string-of-pearl-plant-care-tips/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "East-facing windows that gets morning sun",
+   "quote": "With shade in the afternoon",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "digitalcommons.usf.edu",
@@ -7661,6 +7688,15 @@
    "read_on": "21 November 2026"
   },
   {
+   "publisher": "lovethatleaf.co.nz",
+   "source_url": "https://www.lovethatleaf.co.nz/blogs/plant-care-guides/string-of-pearls-ultimate-care-guide-how-not-to-kill-them",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "a good 4+ hours direct sunlight daily",
+   "quote": "What it needs indoors (a New Zealand page)",
+   "read_on": "23 November 2026"
+  },
+  {
    "publisher": "lowlightleaf.com",
    "source_url": "https://lowlightleaf.com/calathea-care/",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-calathea-need/",
@@ -8211,6 +8247,24 @@
   },
   {
    "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/curio-rowleyanus/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "bright, indirect sunlight",
+   "quote": "Where indoor plants flourish",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/curio-rowleyanus/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "Direct sunlight only part of the day, 2-6 hours",
+   "quote": "Its light category: partial shade",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
    "source_url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/",
    "appears_on": "https://growspotapp.com/guides/hard-to-kill-houseplants/",
    "subject": "The limit it names",
@@ -8352,6 +8406,15 @@
    "value_as_published": "below 50 foot candles",
    "quote": "University extension · floor below which few plants tolerate",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "plantura.garden",
+   "source_url": "https://plantura.garden/uk/houseplants/string-of-pearls/string-of-pearls-care",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "at least 6 hours of indirect light a day",
+   "quote": "What it needs",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "pmc.ncbi.nlm.nih.gov",
@@ -8847,6 +8910,15 @@
    "value_as_published": "about 10,000 foot-candles",
    "quote": "full sun equivalent, stated as too bright for most orchids",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "succulentplantcare.com",
+   "source_url": "https://succulentplantcare.com/tips-to-keep-string-of-pearls-alive-and-thriving/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-string-of-pearls-need/",
+   "subject": "What it says a string of pearls needs",
+   "value_as_published": "a few inches away from the window",
+   "quote": "Where to move it to lessen the intensity of the sun",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "summerwindsnursery.com",
