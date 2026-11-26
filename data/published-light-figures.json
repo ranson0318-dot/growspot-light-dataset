@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1193 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1204 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1193,
+  "rows": 1204,
   "publishers": 129,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -5512,6 +5512,33 @@
   {
    "publisher": "hort.extension.wisc.edu",
    "source_url": "https://hort.extension.wisc.edu/articles/forcing-bulbs/",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "At warmer temperatures, bulbs may grow faster, but flowers will not last as long.",
+   "quote": "Forced bulbs",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hort.extension.wisc.edu",
+   "source_url": "https://hort.extension.wisc.edu/articles/forcing-bulbs/",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "Give the blooming bulbs bright, cool conditions.",
+   "quote": "Forced bulbs in bloom",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hort.extension.wisc.edu",
+   "source_url": "https://hort.extension.wisc.edu/articles/forcing-bulbs/",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "Place them in a bright window and in about four weeks beautiful, scented hyacinth flowers will be produced!",
+   "quote": "Hyacinths in water, after chilling",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hort.extension.wisc.edu",
+   "source_url": "https://hort.extension.wisc.edu/articles/forcing-bulbs/",
    "appears_on": "https://growspotapp.com/guides/do-paperwhites-need-sun/",
    "subject": "What it says paperwhites need",
    "value_as_published": "a cool, sunny spot",
@@ -8670,6 +8697,24 @@
   },
   {
    "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "Full sun (6 or more hours of direct sunlight a day)",
+   "quote": "Its light rating as a garden plant",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "unsuited to long-term growth in a home",
+   "quote": "As a florist plant",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
    "source_url": "https://plants.ces.ncsu.edu/plants/kalanchoe/",
    "appears_on": "https://growspotapp.com/guides/where-to-put-a-kalanchoe/",
    "subject": "What it says a kalanchoe needs",
@@ -8895,6 +8940,15 @@
   },
   {
    "publisher": "planttalk.colostate.edu",
+   "source_url": "https://planttalk.colostate.edu/topics/houseplants/1319-force-bulbs-indoors/",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "place the pots in indirect sunlight at 60-65 degrees Fahrenheit for several weeks",
+   "quote": "Forced bulbs, after the cold treatment",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "planttalk.colostate.edu",
    "source_url": "https://planttalk.colostate.edu/topics/houseplants/1320-jade-plant",
    "appears_on": "https://growspotapp.com/guides/jade-plant-north-facing-window/",
    "subject": "What it says",
@@ -8973,6 +9027,24 @@
    "value_as_published": "A guide, not a ruling",
    "quote": "\"Every situation is different; these lists are just a guide.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "pubs.ext.vt.edu",
+   "source_url": "https://pubs.ext.vt.edu/HORT/HORT-76/HORT-76.html",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "move the container into indirect sunlight. This will help prolong the flowering period.",
+   "quote": "Forced bulbs in bloom",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "pubs.ext.vt.edu",
+   "source_url": "https://pubs.ext.vt.edu/HORT/HORT-76/HORT-76.html",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "move the vase to a cool and bright window",
+   "quote": "A hyacinth in a vase, once growth is well established",
+   "read_on": "26 November 2026"
   },
   {
    "publisher": "pubs.ext.vt.edu",
@@ -10728,6 +10800,33 @@
    "value_as_published": "\"bright enough to cast a distinctive shadow but does not have sun rays hitting the foliage directly\"",
    "quote": "None of the three",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "yardandgarden.extension.iastate.edu",
+   "source_url": "https://yardandgarden.extension.iastate.edu/how-to/how-force-spring-flowering-bulbs-indoors",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "a location that is 40 to 45°F for 12 to 15 weeks",
+   "quote": "Chilling hyacinth bulbs for a forcing glass",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "yardandgarden.extension.iastate.edu",
+   "source_url": "https://yardandgarden.extension.iastate.edu/how-to/how-force-spring-flowering-bulbs-indoors",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "move the containers to a warmer (50 to 60°F) location that receives low to medium light",
+   "quote": "Forced bulbs, right after the cold treatment",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "yardandgarden.extension.iastate.edu",
+   "source_url": "https://yardandgarden.extension.iastate.edu/how-to/how-force-spring-flowering-bulbs-indoors",
+   "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
+   "subject": "What it says",
+   "value_as_published": "transfer the pots to the sunniest window you have",
+   "quote": "Forced bulbs, once the shoots green",
+   "read_on": "26 November 2026"
   },
   {
    "publisher": "yardandgarden.extension.iastate.edu",
