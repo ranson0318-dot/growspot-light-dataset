@@ -1,4 +1,4 @@
-# GrowSpot species light levels — snapshot 2026-11-22 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com
+# GrowSpot species light levels — snapshot 2026-11-26 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com
 common_name,scientific_name,light_requirement
 Baby Bubba Okra,Abelmoschus esculentus 'Baby Bubba',very_high
 Green Fingers Okra,Abelmoschus esculentus 'Green Fingers',very_high
@@ -2742,7 +2742,6 @@ Crimson passionflower / scarlet flame,Passiflora vitifolia,high
 Attar of Roses Scented Geranium,Pelargonium 'Attar of Roses',high
 Chocolate Mint Scented Geranium,Pelargonium 'Chocolate Peppermint',medium
 Citronella Geranium,Pelargonium 'Citrosa',high
-Hybrid Pelargonium,Pelargonium × hybridum,high
 Sorrel Geranium,Pelargonium acetosum,high
 Rose-scented Pelargonium,Pelargonium capitatum,high
 Lemon Geranium,Pelargonium crispum,high
@@ -3610,6 +3609,7 @@ Cylindrical Snowball Cactus,Tephrocactus articulatus,very_high
 Snowman Cactus,Tephrocactus geometricus,very_high
 Dwarf Black Olive,Terminalia molinetii,high
 Shangri-La Philodendron,Thaumatophyllum bipinnatifidum 'Shangri-La',high
+Selloum Philodendron,Thaumatophyllum selloum,high
 Thaumatophyllum speciosum,Thaumatophyllum speciosum,medium
 Evans Philodendron,Thaumatophyllum x evansii,high
 Xanadu Philodendron,Thaumatophyllum xanadu,medium

@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1182 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1193 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1182,
+  "rows": 1193,
   "publishers": 129,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -36,6 +36,33 @@
    "value_as_published": "Strong sun reddens the edges",
    "quote": "\"Although it can adapt to medium to high light conditions, it frequently develops red edges around the leaves in strong, direct sunlight.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "ag.purdue.edu",
+   "source_url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-85-w.html",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "a cool dark place where the temperature is 45-50°F and the humidity is low",
+   "quote": "Dormant storage, plants hung upside down",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "ag.purdue.edu",
+   "source_url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-85-w.html",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "For flowering, geraniums need at least 4 hours of direct sunlight every day.",
+   "quote": "For plants carried over indoors",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "ag.purdue.edu",
+   "source_url": "https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-85-w.html",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "the 55-60°F which is best for geraniums",
+   "quote": "Night temperature, which in the home may run higher",
+   "read_on": "26 November 2026"
   },
   {
    "publisher": "almanac.com",
@@ -4917,6 +4944,51 @@
   },
   {
    "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/geranium/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "a bright, sunny windowsill during the winter",
+   "quote": "For a plant kept growing through the winter",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/geranium/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "at least four hours of direct sunlight a day to flourish and flower well",
+   "quote": "In the garden",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/growing-geraniums-indoors/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "Overwatering and high humidity may cause oedema",
+   "quote": "Indoors",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/growing-geraniums-indoors/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "South- and west-facing windowsills are the best locations for geraniums, especially during the winter months.",
+   "quote": "Indoors",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/growing-geraniums-indoors/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "Temperatures during the day of 65 to 70 °F and around 55 °F at night are ideal.",
+   "quote": "Indoors",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
    "source_url": "https://hgic.clemson.edu/factsheet/in-ground-citrus-production/",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-meyer-lemon-tree-need/",
    "subject": "What it says",
@@ -8721,6 +8793,33 @@
    "value_as_published": "indirect sunlight or a mix of sun and shade",
    "quote": "It adds that direct sunlight can scorch the leaves",
    "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/pelargonium-x-hybridum/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "Full sun (6 or more hours of direct sunlight a day)",
+   "quote": "Its light rating as a garden plant",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/pelargonium-x-hybridum/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "In insufficient light, plants become leggy and bloom poorly.",
+   "quote": "At any time",
+   "read_on": "26 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/pelargonium-x-hybridum/",
+   "appears_on": "https://growspotapp.com/guides/can-geraniums-be-grown-indoors/",
+   "subject": "What it says a geranium needs",
+   "value_as_published": "overwintered indoors as a houseplant in a bright location",
+   "quote": "Through the winter",
+   "read_on": "26 November 2026"
   },
   {
    "publisher": "plants.ces.ncsu.edu",

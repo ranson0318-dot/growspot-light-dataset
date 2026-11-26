@@ -5,7 +5,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/species-light-levels/",
-  "snapshot_date": "2026-11-22",
+  "snapshot_date": "2026-11-26",
   "fields": {
    "common_name": "Common trade name (may repeat across cultivars)",
    "scientific_name": "Binomial, with cultivar where relevant. Unique per row.",
@@ -13724,11 +13724,6 @@
    "light_requirement": "high"
   },
   {
-   "common_name": "Hybrid Pelargonium",
-   "scientific_name": "Pelargonium × hybridum",
-   "light_requirement": "high"
-  },
-  {
    "common_name": "Sorrel Geranium",
    "scientific_name": "Pelargonium acetosum",
    "light_requirement": "high"
@@ -18061,6 +18056,11 @@
   {
    "common_name": "Shangri-La Philodendron",
    "scientific_name": "Thaumatophyllum bipinnatifidum 'Shangri-La'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Selloum Philodendron",
+   "scientific_name": "Thaumatophyllum selloum",
    "light_requirement": "high"
   },
   {
