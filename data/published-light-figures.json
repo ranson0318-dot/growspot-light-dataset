@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1259 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 138 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1270 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 140 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1259,
-  "publishers": 138,
+  "rows": 1270,
+  "publishers": 140,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -2595,6 +2595,42 @@
   },
   {
    "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/news/southern-gardening/2023/ornamental-peppers-can-add-winter-spice",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "During the late fall and winter, you can grow them indoors",
+   "quote": "Indoors, late fall and winter",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/news/southern-gardening/2023/ornamental-peppers-can-add-winter-spice",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "Ornamental peppers need at least six hours of sunlight each day.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/news/southern-gardening/2023/ornamental-peppers-can-add-winter-spice",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "Place your container in a sunny location or use a grow light to provide the necessary light.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
+   "source_url": "https://extension.msstate.edu/news/southern-gardening/2023/ornamental-peppers-can-add-winter-spice",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "they prefer warm temperatures between 70 and 80 degrees",
+   "quote": "Outdoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "extension.msstate.edu",
    "source_url": "https://extension.msstate.edu/publications/care-selection-indoor-plants",
    "appears_on": "https://growspotapp.com/guides/are-light-meter-apps-accurate/",
    "subject": "What it measures in",
@@ -3879,6 +3915,24 @@
    "value_as_published": "approx. 10,000–20,000 lux",
    "quote": "Seller's product page for one cultivar, Saintpaulia 'Little Love Blue': bright indirect",
    "read_on": "14 October 2026"
+  },
+  {
+   "publisher": "franklin.ces.ncsu.edu",
+   "source_url": "https://franklin.ces.ncsu.edu/news/holiday-houseplants/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "The fruit will be at peak color for one to two months and will be brighter and last longer under high light, mild temperatures and moist soil.",
+   "quote": "As a holiday houseplant",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "franklin.ces.ncsu.edu",
+   "source_url": "https://franklin.ces.ncsu.edu/news/holiday-houseplants/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "The plant can be set outdoors after the danger of frost has passed.",
+   "quote": "After the holidays",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "gardendesign.com",
@@ -7544,6 +7598,33 @@
    "read_on": "30 August 2026"
   },
   {
+   "publisher": "ipm.missouri.edu",
+   "source_url": "https://ipm.missouri.edu/meg/2025/10/overwinter-dt/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "Flowering plants that are indoors, particularly those from the garden, need bright light in winter regardless of their light preference outdoors.",
+   "quote": "Indoors in winter",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ipm.missouri.edu",
+   "source_url": "https://ipm.missouri.edu/meg/2025/10/overwinter-dt/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "On the other hand, if a suitable location in the home is available, shade-loving plants such as begonia and impatiens or sun-loving species such as geranium and ornamental pepper might survive indoors.",
+   "quote": "Brought in from the garden",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ipm.missouri.edu",
+   "source_url": "https://ipm.missouri.edu/meg/2025/10/overwinter-dt/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "Supplemental (artificial) light is beneficial but will have its greatest impact if placed over plants growing with good light from a sunny window.",
+   "quote": "Grow lights",
+   "read_on": "27 November 2026"
+  },
+  {
    "publisher": "ipm.ucanr.edu",
    "source_url": "https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/",
    "appears_on": "https://growspotapp.com/guides/why-is-my-plant-not-growing/",
@@ -8990,6 +9071,24 @@
    "subject": "What it says a cast iron plant needs",
    "value_as_published": "It makes a good evergreen \"hosta substitute\", especially for low light areas as well as indoors in pots.",
    "quote": "In the garden and indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "Full sun (6 or more hours of direct sunlight a day)",
+   "quote": "Its light rating",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/capsicum-annuum/",
+   "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
+   "subject": "What it says an ornamental pepper needs",
+   "value_as_published": "The peppers require full sun but is heat and drought-tolerant.",
+   "quote": "In the garden",
    "read_on": "27 November 2026"
   },
   {
