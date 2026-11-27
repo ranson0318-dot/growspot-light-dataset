@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1220 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 132 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1232 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 136 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1220,
-  "publishers": 132,
+  "rows": 1232,
+  "publishers": 136,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -19,6 +19,24 @@
   }
  },
  "figures": [
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/caring-for-lemon-cypress/",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Keep your thermostat in the low 60's F during winter.",
+   "quote": "As a houseplant, in winter",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/caring-for-lemon-cypress/",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "The houseplant requires six to eight hours of direct sun.",
+   "quote": "As a houseplant",
+   "read_on": "27 November 2026"
+  },
   {
    "publisher": "ag.purdue.edu",
    "source_url": "https://ag.purdue.edu/department/btny/ppdl/potw-dept-folder/2022/jade-plant-can-sunburn.html",
@@ -594,6 +612,42 @@
    "value_as_published": "85 °F",
    "quote": "\"allow temperatures to rise to 85°F during unoccupied periods.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "bhg.com",
+   "source_url": "https://www.bhg.com/lemon-cypress-tree-care-indoors-8760863",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "A brightly lit window that receives at least 5-6 hours of morning sun or filtered light throughout the afternoon is best for these plants",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "bhg.com",
+   "source_url": "https://www.bhg.com/lemon-cypress-tree-care-indoors-8760863",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Bright, indirect light is best for lemon cypress trees, while too much direct sun can cause sun damage and discolored needles.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "bhg.com",
+   "source_url": "https://www.bhg.com/lemon-cypress-tree-care-indoors-8760863",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "dry indoor air can cause lemon cypress trees to turn brown and brittle",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "bhg.com",
+   "source_url": "https://www.bhg.com/lemon-cypress-tree-care-indoors-8760863",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "they'll grow even better if you set your thermostat at around 60-65°F",
+   "quote": "Indoors, though it tolerates room temperature",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "blog.uvm.edu",
@@ -3465,6 +3519,15 @@
    "value_as_published": "West sits with east, medium light",
    "quote": "\"Medium light plants do well in areas with east-facing windows or west-facing windows.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "faddegons.com",
+   "source_url": "https://www.faddegons.com/plant_advice/lemon-cypress-2/",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Indoors, keep lemon cypress where they will get the maximum amount of natural light. A south-facing window would be adequate.",
+   "quote": "Indoors, where it is not hardy outside all year",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "fieldreport.caes.uga.edu",
@@ -8787,6 +8850,15 @@
   },
   {
    "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/hesperocyparis-macrocarpa/",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "It is cold-intolerant, but it thrives in the cool coastal breezes.",
+   "quote": "The species as a garden tree",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
    "source_url": "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/",
    "appears_on": "https://growspotapp.com/guides/do-hyacinths-need-sun/",
    "subject": "What it says",
@@ -10683,6 +10755,42 @@
    "value_as_published": "as low as 50°F",
    "quote": "What it can tolerate, as long as there is no frost",
    "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "whiteflowerfarm.com",
+   "source_url": "https://www.whiteflowerfarm.com/blogs/growing-guides/how-to-grow-lemon-cypress",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Indoors, Lemon Cypress should be close to a window where it will receive at least 6-8 hours a day of direct sun.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "whiteflowerfarm.com",
+   "source_url": "https://www.whiteflowerfarm.com/blogs/growing-guides/how-to-grow-lemon-cypress",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Misting or added humidity is beneficial in winter.",
+   "quote": "In winter",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "whiteflowerfarm.com",
+   "source_url": "https://www.whiteflowerfarm.com/blogs/growing-guides/how-to-grow-lemon-cypress",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Plants prefer cooler temperatures of 55-65°F.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "whiteflowerfarm.com",
+   "source_url": "https://www.whiteflowerfarm.com/blogs/growing-guides/how-to-grow-lemon-cypress",
+   "appears_on": "https://growspotapp.com/guides/can-lemon-cypress-be-grown-indoors/",
+   "subject": "What it says a lemon cypress needs",
+   "value_as_published": "Situate your plant away from radiators, woodstoves and hot air vents to avoid drying.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "yardandgarden.extension.iastate.edu",
