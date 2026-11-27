@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1212 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1220 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 132 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1212,
-  "publishers": 129,
+  "rows": 1220,
+  "publishers": 132,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -855,6 +855,24 @@
    "value_as_published": "Nobody has tested it",
    "quote": "On the adaptive function: there are several hypotheses and \"no direct experimental studies have been completed to determine the functions they actually serve.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "botanicaly.com",
+   "source_url": "https://www.botanicaly.com/en/plant-care/tradescantia-zebrina",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "Direct midday sun can scorch the leaves.",
+   "quote": "Direct sun",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "botanicaly.com",
+   "source_url": "https://www.botanicaly.com/en/plant-care/tradescantia-zebrina",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "Place it 1–2 meters back from an east or west window, or behind a sheer curtain on a south window.",
+   "quote": "Which window",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "carnivero.com",
@@ -8291,6 +8309,24 @@
    "read_on": "17 November 2026"
   },
   {
+   "publisher": "ohiotropics.com",
+   "source_url": "https://www.ohiotropics.com/2021/04/17/tradescantia-zebrina-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "These plants can actually take a quite a bit of direct sun, contrary to what you may read elsewhere",
+   "quote": "Direct sun indoors; it adds that too much strong sun can wash out the color",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ohiotropics.com",
+   "source_url": "https://www.ohiotropics.com/2021/04/17/tradescantia-zebrina-care/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "You should be very safe with Eastern and Western exposure windows for this plant regardless where you live.",
+   "quote": "Which window",
+   "read_on": "27 November 2026"
+  },
+  {
    "publisher": "open.edu",
    "source_url": "https://www.open.edu/openlearn/nature-environment/energy-buildings/content-section-5.2.3",
    "appears_on": "https://growspotapp.com/guides/are-light-meter-apps-accurate/",
@@ -8991,6 +9027,24 @@
    "value_as_published": "Grow indoors in a well-lit, sunny spot",
    "quote": "The orange Strelitzia reginae as a houseplant",
    "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "It does best in filtered sun, average room temperatures and moist but well-drained soil.",
+   "quote": "Its best conditions",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/tradescantia-zebrina/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "When located in full sunlight, the greatest color intensity can be appreciated.",
+   "quote": "Leaf color",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "plants.ces.ncsu.edu",
@@ -10233,6 +10287,24 @@
    "value_as_published": "55 °F",
    "quote": "Stated as a night-time low",
    "read_on": "29 August 2026"
+  },
+  {
+   "publisher": "thespruce.com",
+   "source_url": "https://www.thespruce.com/inch-plant-care-guide-8627510",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "Avoid putting plants in direct sunlight, which can burn the leaves.",
+   "quote": "Direct sun",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "thespruce.com",
+   "source_url": "https://www.thespruce.com/inch-plant-care-guide-8627510",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-an-inch-plant-need/",
+   "subject": "What it says",
+   "value_as_published": "Putting the plant in an east-facing window or several feet from a west-facing or south-facing window can work well.",
+   "quote": "Which window",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "tomscarnivores.com",
