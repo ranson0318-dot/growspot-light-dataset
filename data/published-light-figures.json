@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1204 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1212 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 129 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1204,
+  "rows": 1212,
   "publishers": 129,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -2925,6 +2925,15 @@
    "value_as_published": "30% to 60%",
    "quote": "ASHRAE's range as quoted: \"indoor relative humidity (RH) be maintained between 30% and 60%\", against which \"indoor relative humidity levels can easily fall below 30%\" in winter.",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "extension.psu.edu",
+   "source_url": "https://extension.psu.edu/humidity-and-houseplants",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "During the winter heating season, indoor relative humidity levels can easily fall below 30%.",
+   "quote": "Homes heated in winter",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "extension.psu.edu",
@@ -8444,6 +8453,51 @@
    "read_on": "22 November 2026"
   },
   {
+   "publisher": "ourhouseplants.com",
+   "source_url": "https://www.ourhouseplants.com/plants/monstera-adansonii-monkey-mask",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "Although Monstera adansonii is a tropical plant, it doesn't need high humidity to thrive indoors.",
+   "quote": "Monstera adansonii indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ourhouseplants.com",
+   "source_url": "https://www.ourhouseplants.com/plants/monstera-adansonii-monkey-mask",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "Anything above 40% should keep the leaves in tip top condition.",
+   "quote": "Monstera adansonii indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ourhouseplants.com",
+   "source_url": "https://www.ourhouseplants.com/plants/monstera-adansonii-monkey-mask",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "If it goes lower than this or it's positioned in an overly dry spot you might get brown tips or leaf edges.",
+   "quote": "Monstera adansonii below 40%",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ourhouseplants.com",
+   "source_url": "https://www.ourhouseplants.com/plants/monstera-deliciosa",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "It will take average to high humidity levels well, but will start to suffer if things are very arid and dry for prolonged periods.",
+   "quote": "Monstera deliciosa",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ourhouseplants.com",
+   "source_url": "https://www.ourhouseplants.com/plants/rhaphidophora-tetrasperma-mini-monstera",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "You'll be fine if you have medium or high humidity levels in your home, which is anything above 40%.",
+   "quote": "Mini monstera (Rhaphidophora tetrasperma)",
+   "read_on": "27 November 2026"
+  },
+  {
    "publisher": "parkviewnursery.com",
    "source_url": "https://parkviewnursery.com/bring-potted-plants-inside/",
    "appears_on": "https://growspotapp.com/guides/when-to-bring-plants-inside/",
@@ -8748,6 +8802,24 @@
    "value_as_published": "Low to medium light",
    "quote": "\"This plant tolerates low to medium light. It is intolerant of direct sunlight or low humidity.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/monstera-adansonii/",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "The plant prefers high humidity; consider using a humidifier or placing the container on a tray of wet pebbles.",
+   "quote": "Monstera adansonii as a houseplant",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/",
+   "appears_on": "https://growspotapp.com/guides/monstera-adansonii-humidity/",
+   "subject": "What it says",
+   "value_as_published": "moderate brightness but not direct sunlight, and high humidity",
+   "quote": "What Monstera deliciosa prefers",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "plants.ces.ncsu.edu",
