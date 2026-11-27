@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1250 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 137 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1259 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 138 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1250,
-  "publishers": 137,
+  "rows": 1259,
+  "publishers": 138,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -198,6 +198,42 @@
    "value_as_published": "between 70 and 85°F",
    "quote": "The interior temperature to maintain, in its guide to commercial production",
    "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "ask.ifas.ufl.edu",
+   "source_url": "https://ask.ifas.ufl.edu/publication/EP337",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "A yellowish or pale green plant may indicate that the light level is too high.",
+   "quote": "Signs to read",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ask.ifas.ufl.edu",
+   "source_url": "https://ask.ifas.ufl.edu/publication/EP337",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "Most prefer shade or partial shade, but some tolerate full sun.",
+   "quote": "Outdoors in Florida",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ask.ifas.ufl.edu",
+   "source_url": "https://ask.ifas.ufl.edu/publication/EP337",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "They'll thrive on a porch, near a window, or anywhere where they receive bright, diffused light, but no direct sun.",
+   "quote": "As houseplants",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "ask.ifas.ufl.edu",
+   "source_url": "https://ask.ifas.ufl.edu/publication/EP337",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "will survive (but not grow) for many weeks under very low light conditions",
+   "quote": "As houseplants, in low light",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "ask.ifas.ufl.edu",
@@ -7536,6 +7572,24 @@
   },
   {
    "publisher": "lancaster.unl.edu",
+   "source_url": "https://lancaster.unl.edu/bromeliads-need-strong-light-warm-temperatures-survive/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "Bromeliads need strong light to grow well and produce flowers.",
+   "quote": "As houseplants",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "lancaster.unl.edu",
+   "source_url": "https://lancaster.unl.edu/bromeliads-need-strong-light-warm-temperatures-survive/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "You must have a very well-lit area in your home to grow these plants properly, although you can use artificial light.",
+   "quote": "Indoors",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "lancaster.unl.edu",
    "source_url": "https://lancaster.unl.edu/success-houseplants-humidity/",
    "appears_on": "https://growspotapp.com/guides/ideal-humidity-for-houseplants/",
    "subject": "The figure it gives",
@@ -9594,6 +9648,33 @@
    "value_as_published": "85 °F",
    "quote": "\"Cooling Season Unoccupied Set Points: 85F\". That is 29.4 °C, and it is a ceiling rather than a reading.",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "sandiegobromeliadsociety.org",
+   "source_url": "https://www.sandiegobromeliadsociety.org/how-much-light.html",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "If the leaves of your plant are soft and flexible and especially if they are spineless (like Guzmanias and Vrieseas), they probably grow in the shady understory in the wild and would do best in a lower light area.",
+   "quote": "Soft-leaved kinds",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "sandiegobromeliadsociety.org",
+   "source_url": "https://www.sandiegobromeliadsociety.org/how-much-light.html",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "Soft leaf - soft light, hard leaf - hard light.",
+   "quote": "Its rule of thumb",
+   "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "sandiegobromeliadsociety.org",
+   "source_url": "https://www.sandiegobromeliadsociety.org/how-much-light.html",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-bromeliad-need/",
+   "subject": "What it says a bromeliad needs",
+   "value_as_published": "Those plants with stiffer (usually spiny) leaves (like Aechmeas and Neoregelias) or \"airplants\" like Tillandsias enjoy bright, filtered light.",
+   "quote": "Stiff-leaved kinds",
+   "read_on": "27 November 2026"
   },
   {
    "publisher": "scienceinsights.org",
