@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1270 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 140 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1278 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 141 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1270,
-  "publishers": 140,
+  "rows": 1278,
+  "publishers": 141,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -3465,6 +3465,24 @@
    "value_as_published": "Weigh the pot",
    "quote": "A second test on the same page: \"Lift the plant, pot and all, to check its weight change. The plant with dry potting medium will weigh much less than the plant which still has ample water.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "extension.umn.edu",
+   "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/holiday-cacti",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "Excessive sunlight may result in pale green branches, drought and sunburn.",
+   "quote": "Too much sun",
+   "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "extension.umn.edu",
+   "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/holiday-cacti",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "The need for high humidity, bright but filtered light, and relatively moist soil for most of the year sets these plants apart from most cacti and succulents.",
+   "quote": "What sets it apart",
+   "read_on": "28 November 2026"
   },
   {
    "publisher": "extension.unh.edu",
@@ -9364,6 +9382,24 @@
   {
    "publisher": "plants.ces.ncsu.edu",
    "source_url": "https://plants.ces.ncsu.edu/plants/schlumbergera-x-buckleyi/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "Full sun can bleach the stems.",
+   "quote": "Too much sun",
+   "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/schlumbergera-x-buckleyi/",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "Partial Shade (Direct sunlight only part of the day, 2-6 hours)",
+   "quote": "Its light rating",
+   "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/schlumbergera-x-buckleyi/",
    "appears_on": "https://growspotapp.com/guides/low-light-plants-safe-for-cats/",
    "subject": "What it says about how far a safe list goes",
    "value_as_published": "Non-toxic, and then a step past it",
@@ -9648,6 +9684,42 @@
    "value_as_published": "they need protection from direct sun to avoid scorching leaves",
    "quote": "Cane begonias, which need good light for sturdy stems and flowers",
    "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/christmas-cactus/how-to-grow",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "An east-facing windowsill is usually ideal.",
+   "quote": "Which window",
+   "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/christmas-cactus/how-to-grow",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "Discoloured stems – scorching can occur if the plant is too hot or gets direct midday sun.",
+   "quote": "Signs to read",
+   "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/christmas-cactus/how-to-grow",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "Position in bright light but not full sun",
+   "quote": "In short",
+   "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/christmas-cactus/how-to-grow",
+   "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
+   "subject": "What it says a Christmas cactus needs",
+   "value_as_published": "Unlike desert-dwelling cacti, they dislike full sun or very high temperatures.",
+   "quote": "Against desert cacti",
+   "read_on": "28 November 2026"
   },
   {
    "publisher": "rhs.org.uk",

@@ -5,7 +5,7 @@
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/species-light-levels/",
-  "snapshot_date": "2026-11-26",
+  "snapshot_date": "2026-11-28",
   "fields": {
    "common_name": "Common trade name (may repeat across cultivars)",
    "scientific_name": "Binomial, with cultivar where relevant. Unique per row.",
@@ -41,6 +41,11 @@
   {
    "common_name": "Trailing abutilon",
    "scientific_name": "Abutilon megapotamicum",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Variegated Flowering Maple",
+   "scientific_name": "Abutilon pictum 'Thompsonii'",
    "light_requirement": "high"
   },
   {
@@ -132,6 +137,11 @@
    "common_name": "Superb Acineta",
    "scientific_name": "Acineta superba",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Toothache Plant",
+   "scientific_name": "Acmella oleracea",
+   "light_requirement": "high"
   },
   {
    "common_name": "Japanese sweet flag",
@@ -229,6 +239,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Fritz Luthi Maidenhair Fern",
+   "scientific_name": "Adiantum raddianum 'Fritz Lüthi'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Brittle Maidenhair Fern",
    "scientific_name": "Adiantum tenerum",
    "light_requirement": "low"
@@ -314,6 +329,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Variegated Matchstick Bromeliad",
+   "scientific_name": "Aechmea gamosepala 'Lucky Stripe'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Mexican Aechmea",
    "scientific_name": "Aechmea mexicana",
    "light_requirement": "high"
@@ -356,6 +376,11 @@
   {
    "common_name": "Sunburst / Copper Pinwheel",
    "scientific_name": "Aeonium 'Sunburst'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Velour Aeonium",
+   "scientific_name": "Aeonium 'Velour'",
    "light_requirement": "high"
   },
   {
@@ -534,6 +559,76 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Bingo Blue African Lily",
+   "scientific_name": "Agapanthus 'Bingo Blue'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Bingo White African Lily",
+   "scientific_name": "Agapanthus 'Bingo White'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Black Jack African Lily",
+   "scientific_name": "Agapanthus 'Black Jack'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Blue Velvet African Lily",
+   "scientific_name": "Agapanthus 'Blue Velvet'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Buccaneer African Lily",
+   "scientific_name": "Agapanthus 'Buccaneer'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Lapis African Lily",
+   "scientific_name": "Agapanthus 'Lapis'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Navy Blue African Lily",
+   "scientific_name": "Agapanthus 'Navy Blue'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Peter Pan Dwarf Agapanthus",
+   "scientific_name": "Agapanthus 'Peter Pan'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Poppin Pink African Lily",
+   "scientific_name": "Agapanthus 'Poppin Pink'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Poppin Purple African Lily",
+   "scientific_name": "Agapanthus 'Poppin Purple'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Silver Baby African Lily",
+   "scientific_name": "Agapanthus 'Silver Baby'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Snow Ripple African Lily",
+   "scientific_name": "Agapanthus 'Snow Ripple'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Twister African Lily",
+   "scientific_name": "Agapanthus 'Twister'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "White Pixie African Lily",
+   "scientific_name": "Agapanthus 'White Pixie'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "African Lily",
    "scientific_name": "Agapanthus africanus",
    "light_requirement": "high"
@@ -541,6 +636,16 @@
   {
    "common_name": "Lily of the Nile",
    "scientific_name": "Agapanthus praecox",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Queen Mum African Lily",
+   "scientific_name": "Agapanthus praecox 'Queen Mum'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Zambezi African Lily",
+   "scientific_name": "Agapanthus praecox 'Zambezi'",
    "light_requirement": "high"
   },
   {
@@ -714,6 +819,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "10 Karat Chinese Evergreen",
+   "scientific_name": "Aglaonema '10 Karat'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "BJ Freeman Chinese Evergreen",
    "scientific_name": "Aglaonema 'BJ Freeman'",
    "light_requirement": "low"
@@ -736,6 +846,11 @@
   {
    "common_name": "Creta Chinese Evergreen",
    "scientific_name": "Aglaonema 'Creta'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Crete Flame Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Crete Flame'",
    "light_requirement": "low"
   },
   {
@@ -769,6 +884,11 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Golden Madonna Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Golden Madonna'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Golden Powder Chinese Evergreen",
    "scientific_name": "Aglaonema 'Golden Powder'",
    "light_requirement": "low"
@@ -781,6 +901,11 @@
   {
    "common_name": "Jubilee Compacta Chinese Evergreen",
    "scientific_name": "Aglaonema 'Jubilee Compacta'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Karat Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Karat'",
    "light_requirement": "low"
   },
   {
@@ -799,8 +924,18 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Lemon Mint Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Lemon Mint'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Lucky Red Chinese Evergreen",
    "scientific_name": "Aglaonema 'Lucky Red'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Maria Christina Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Maria Christina'",
    "light_requirement": "low"
   },
   {
@@ -819,14 +954,34 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Pattaya Beauty Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Pattaya Beauty'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Pink Dalmatian Aglaonema",
    "scientific_name": "Aglaonema 'Pink Dalmatian'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Pink Panama Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Pink Panama'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Pink Pearl Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Pink Pearl'",
    "light_requirement": "low"
   },
   {
    "common_name": "Pink Chinese Evergreen",
    "scientific_name": "Aglaonema 'Pink Princess'",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Pink Siam Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Pink Siam'",
+   "light_requirement": "low"
   },
   {
    "common_name": "Pink Symphony Chinese Evergreen",
@@ -849,6 +1004,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Red Master Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Red Master'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Red Siam Aglaonema",
    "scientific_name": "Aglaonema 'Red Siam'",
    "light_requirement": "low"
@@ -861,6 +1021,11 @@
   {
    "common_name": "Romeo Chinese Evergreen",
    "scientific_name": "Aglaonema 'Romeo'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Ruby Garuda Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Ruby Garuda'",
    "light_requirement": "low"
   },
   {
@@ -889,6 +1054,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Silver Moon Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Silver Moon'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Silver Queen Aglaonema",
    "scientific_name": "Aglaonema 'Silver Queen'",
    "light_requirement": "low"
@@ -896,6 +1066,11 @@
   {
    "common_name": "Silverado Chinese Evergreen",
    "scientific_name": "Aglaonema 'Silverado'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Snow White Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Snow White'",
    "light_requirement": "low"
   },
   {
@@ -912,6 +1087,11 @@
    "common_name": "Chinese Evergreen 'Stripes'",
    "scientific_name": "Aglaonema 'Stripes'",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Super Red Chinese Evergreen",
+   "scientific_name": "Aglaonema 'Super Red'",
+   "light_requirement": "low"
   },
   {
    "common_name": "Super White Chinese Evergreen",
@@ -934,6 +1114,11 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "White Stem Chinese Evergreen",
+   "scientific_name": "Aglaonema 'White Stem'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Wishes Chinese Evergreen",
    "scientific_name": "Aglaonema 'Wishes'",
    "light_requirement": "low"
@@ -946,6 +1131,11 @@
   {
    "common_name": "Chinese evergreen",
    "scientific_name": "Aglaonema commutatum",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Tom's Pride Chinese Evergreen",
+   "scientific_name": "Aglaonema commutatum 'Tom's Pride'",
    "light_requirement": "low"
   },
   {
@@ -1074,6 +1264,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Black Cobra Alocasia",
+   "scientific_name": "Alocasia 'Black Cobra'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Black Zebrina Alocasia",
    "scientific_name": "Alocasia 'Black Zebrina'",
    "light_requirement": "high"
@@ -1134,6 +1329,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Nairobi Nights Alocasia",
+   "scientific_name": "Alocasia 'Nairobi Nights'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Pink Dragon Alocasia",
    "scientific_name": "Alocasia 'Pink Dragon'",
    "light_requirement": "medium"
@@ -1162,6 +1362,11 @@
    "common_name": "Variegated Stingray Alocasia",
    "scientific_name": "Alocasia 'Stingray Variegata'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Sumo Elephant Ear",
+   "scientific_name": "Alocasia 'Sumo'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Tiny Dancer Alocasia",
@@ -1379,6 +1584,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Always Red Aloe",
+   "scientific_name": "Aloe 'Always Red'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Black Gem Aloe",
    "scientific_name": "Aloe 'Black Gem'",
    "light_requirement": "very_high"
@@ -1392,6 +1602,21 @@
    "common_name": "Blue Elf Aloe",
    "scientific_name": "Aloe 'Blue Elf'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Candy Stripe Aloe",
+   "scientific_name": "Aloe 'Candy Stripe'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Casper Aloe",
+   "scientific_name": "Aloe 'Casper'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Charles Aloe",
+   "scientific_name": "Aloe 'Charles'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Christmas Carol Aloe",
@@ -1419,9 +1644,24 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Firechief Aloe",
+   "scientific_name": "Aloe 'Firechief'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Firecracker Aloe",
    "scientific_name": "Aloe 'Firecracker'",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Lipstick Aloe",
+   "scientific_name": "Aloe 'Lipstick'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Mr Bean Aloe",
+   "scientific_name": "Aloe 'Mr Bean'",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Oik Aloe",
@@ -1429,14 +1669,49 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Orange Express Aloe",
+   "scientific_name": "Aloe 'Orange Express'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Peri Peri Aloe",
+   "scientific_name": "Aloe 'Peri Peri'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Pink Blush Aloe",
    "scientific_name": "Aloe 'Pink Blush'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Pink Lady Aloe",
+   "scientific_name": "Aloe 'Pink Lady'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Safari Sunrise Aloe",
+   "scientific_name": "Aloe 'Safari Sunrise'",
    "light_requirement": "medium"
   },
   {
    "common_name": "Snow Drift Aloe",
    "scientific_name": "Aloe 'Snow Drift'",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Solar Flare Aloe",
+   "scientific_name": "Aloe 'Solar Flare'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Sugar Aloe",
+   "scientific_name": "Aloe 'Sugar'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Tom Thumb Aloe",
+   "scientific_name": "Aloe 'Tom Thumb'",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "White Fox Aloe",
@@ -1466,6 +1741,11 @@
   {
    "common_name": "Red Aloe",
    "scientific_name": "Aloe cameronii",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Dwala Aloe",
+   "scientific_name": "Aloe chabaudii",
    "light_requirement": "very_high"
   },
   {
@@ -1556,6 +1836,11 @@
   {
    "common_name": "Lemon Verbena",
    "scientific_name": "Aloysia citrodora",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Galangal (Thai Ginger)",
+   "scientific_name": "Alpinia galanga",
    "light_requirement": "high"
   },
   {
@@ -1719,6 +2004,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Jungle Bush Anthurium",
+   "scientific_name": "Anthurium 'Jungle Bush'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Lady Jane Anthurium (Laceleaf)",
    "scientific_name": "Anthurium 'Lady Jane'",
    "light_requirement": "medium"
@@ -1744,8 +2034,38 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Alaska Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Alaska'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Black Love Anthurium",
    "scientific_name": "Anthurium andraeanum 'Black Love'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Coral Champion Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Coral Champion'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Dakota Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Dakota'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Delicata Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Delicata'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Florida Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Florida'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Idaho Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Idaho'",
    "light_requirement": "medium"
   },
   {
@@ -1759,6 +2079,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Livium Brillante Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Livium Brillante'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Livium Anthurium (Flamingo Flower)",
    "scientific_name": "Anthurium andraeanum 'Livium'",
    "light_requirement": "medium"
@@ -1766,6 +2091,11 @@
   {
    "common_name": "Maine Anthurium",
    "scientific_name": "Anthurium andraeanum 'Maine'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Michigan Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Michigan'",
    "light_requirement": "medium"
   },
   {
@@ -1784,8 +2114,43 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Red Champion Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Red Champion'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Royal Champion Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Royal Champion'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Sierra Orange Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Sierra Orange'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Sierra White Anthurium",
    "scientific_name": "Anthurium andraeanum 'Sierra White'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Spirit Champion Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Spirit Champion'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Success Red Flamingo Flower",
+   "scientific_name": "Anthurium andraeanum 'Success Red'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Sweet Dream Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Sweet Dream'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Vanilla Anthurium",
+   "scientific_name": "Anthurium andraeanum 'Vanilla'",
    "light_requirement": "medium"
   },
   {
@@ -1804,13 +2169,13 @@
    "light_requirement": "medium"
   },
   {
-   "common_name": "Anthurium Clarinervium",
-   "scientific_name": "Anthurium clarinervium",
+   "common_name": "Anthurium Balaoanum",
+   "scientific_name": "Anthurium balaoanum",
    "light_requirement": "medium"
   },
   {
-   "common_name": "Anthurium Hybrid",
-   "scientific_name": "Anthurium clarinervium x Anthurium papillilaminum",
+   "common_name": "Anthurium Clarinervium",
+   "scientific_name": "Anthurium clarinervium",
    "light_requirement": "medium"
   },
   {
@@ -1856,6 +2221,11 @@
   {
    "common_name": "Fruffles Anthurium",
    "scientific_name": "Anthurium plowmanii 'Fruffles'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Polyschistum Anthurium",
+   "scientific_name": "Anthurium polyschistum",
    "light_requirement": "medium"
   },
   {
@@ -1914,6 +2284,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Dania Zebra Plant",
+   "scientific_name": "Aphelandra squarrosa 'Dania'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Rat Tail Cactus",
    "scientific_name": "Aporocactus flagelliformis",
    "light_requirement": "high"
@@ -1922,6 +2297,11 @@
    "common_name": "East Indian Holly Fern",
    "scientific_name": "Arachniodes simplicior",
    "light_requirement": "low"
+  },
+  {
+   "common_name": "Panama Rose",
+   "scientific_name": "Arachnothryx leucophylla",
+   "light_requirement": "high"
   },
   {
    "common_name": "Norfolk Island Pine",
@@ -2009,14 +2389,29 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Climbing Ylang-Ylang (Green Champa)",
+   "scientific_name": "Artabotrys hexapetalus",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "French Tarragon",
    "scientific_name": "Artemisia dracunculus",
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Renga Renga Lily",
+   "scientific_name": "Arthropodium cirratum",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Bamboo Orchid",
    "scientific_name": "Arundina graminifolia",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Tropical Milkweed",
+   "scientific_name": "Asclepias curassavica",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Flask-shaped Ascocentrum",
@@ -2036,6 +2431,16 @@
   {
    "common_name": "Sicklethorn Asparagus",
    "scientific_name": "Asparagus falcatus",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Ming Fern",
+   "scientific_name": "Asparagus macowanii",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Shatavari (Wild Asparagus)",
+   "scientific_name": "Asparagus racemosus",
    "light_requirement": "medium"
   },
   {
@@ -2139,6 +2544,16 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Chatham Island Astelia",
+   "scientific_name": "Astelia chathamica",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Silver Spear Astelia",
+   "scientific_name": "Astelia chathamica 'Silver Spear'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Star Cactus",
    "scientific_name": "Astrophytum asterias",
    "light_requirement": "very_high"
@@ -2219,6 +2634,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Brahmi",
+   "scientific_name": "Bacopa monnieri",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Hedge bamboo",
    "scientific_name": "Bambusa multiplex",
    "light_requirement": "high"
@@ -2231,6 +2651,11 @@
   {
    "common_name": "Coral Creeper",
    "scientific_name": "Barleria repens",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Malabar Spinach",
+   "scientific_name": "Basella alba",
    "light_requirement": "high"
   },
   {
@@ -2247,6 +2672,21 @@
    "common_name": "Ponytail palm",
    "scientific_name": "Beaucarnea recurvata",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Beleaf Arctic Breeze Begonia",
+   "scientific_name": "Begonia 'Arctic Breeze'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Beleaf Asian Tundra Begonia",
+   "scientific_name": "Begonia 'Asian Tundra'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Belleconia Hanging Begonia",
+   "scientific_name": "Begonia 'Belleconia'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Black Magic Angel Wing Begonia",
@@ -2271,6 +2711,11 @@
   {
    "common_name": "Dragon Wing Begonia",
    "scientific_name": "Begonia 'Dragon Wing'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Beleaf Evening Glow Begonia",
+   "scientific_name": "Begonia 'Evening Glow'",
    "light_requirement": "medium"
   },
   {
@@ -2309,6 +2754,16 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Beleaf Indian Summer Begonia",
+   "scientific_name": "Begonia 'Indian Summer'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Beleaf Lima Love Begonia",
+   "scientific_name": "Begonia 'Lima Love'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Looking Glass Begonia",
    "scientific_name": "Begonia 'Looking Glass'",
    "light_requirement": "medium"
@@ -2329,9 +2784,19 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Beleaf Maui Sunset Begonia",
+   "scientific_name": "Begonia 'Maui Sunset'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Megawatt Red Begonia",
    "scientific_name": "Begonia 'Megawatt Red Green Leaf'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Beleaf Morning Dew Begonia",
+   "scientific_name": "Begonia 'Morning Dew'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "My Special Angel Begonia",
@@ -2399,13 +2864,33 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Beleaf Yukon Frost Begonia",
+   "scientific_name": "Begonia 'Yukon Frost'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Rieger Begonia / Elatior Begonia",
    "scientific_name": "Begonia × hiemalis",
    "light_requirement": "medium"
   },
   {
+   "common_name": "Baladin Rieger Begonia",
+   "scientific_name": "Begonia × hiemalis 'Baladin'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Borias Rieger Begonia",
    "scientific_name": "Begonia × hiemalis 'Borias'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Solenia Red Rieger Begonia",
+   "scientific_name": "Begonia × hiemalis 'Solenia Red'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Nonstop Red Tuberous Begonia",
+   "scientific_name": "Begonia × tuberhybrida 'Nonstop Red'",
    "light_requirement": "medium"
   },
   {
@@ -2536,6 +3021,11 @@
   {
    "common_name": "Jurassic Watermelon Rex Begonia",
    "scientific_name": "Begonia rex 'Jurassic Watermelon'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Macarena Rex Begonia",
+   "scientific_name": "Begonia rex 'Macarena'",
    "light_requirement": "medium"
   },
   {
@@ -2679,6 +3169,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Aniseed Boronia",
+   "scientific_name": "Boronia crenulata",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Barbara Karst Bougainvillea",
    "scientific_name": "Bougainvillea 'Barbara Karst'",
    "light_requirement": "very_high"
@@ -2774,6 +3269,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Osaka Red Ornamental Cabbage",
+   "scientific_name": "Brassica oleracea 'Osaka Red'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Mei Qing Choi Baby Bok Choy",
    "scientific_name": "Brassica rapa 'Mei Qing Choi'",
    "light_requirement": "high"
@@ -2781,6 +3281,11 @@
   {
    "common_name": "Tatsoi",
    "scientific_name": "Brassica rapa subsp. narinosa",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Katuk (Sweet Leaf Bush)",
+   "scientific_name": "Breynia androgyna",
    "light_requirement": "high"
   },
   {
@@ -2794,6 +3299,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Dragon Tongue Sauropus",
+   "scientific_name": "Breynia spatulifolia",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Hawaiian Palm",
    "scientific_name": "Brighamia insignis",
    "light_requirement": "high"
@@ -2802,6 +3312,11 @@
    "common_name": "Paper Mulberry",
    "scientific_name": "Broussonetia papyrifera",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Endless Illumination Browallia (Bush Violet)",
+   "scientific_name": "Browallia 'UNHBR12'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Browallia (bush violet)",
@@ -2842,6 +3357,16 @@
    "common_name": "Brunfelsia Yesterday Today Tomorrow",
    "scientific_name": "Brunfelsia pauciflora",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Bulbine Lily",
+   "scientific_name": "Bulbine bulbosa",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Stalked Bulbine",
+   "scientific_name": "Bulbine frutescens",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Hedgehog Orchid",
@@ -2941,6 +3466,16 @@
   {
    "common_name": "Humboldt's Caladium",
    "scientific_name": "Caladium bicolor 'Humboldtii'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "John Peed Caladium",
+   "scientific_name": "Caladium bicolor 'John Peed'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Kathleen Caladium",
+   "scientific_name": "Caladium bicolor 'Kathleen'",
    "light_requirement": "medium"
   },
   {
@@ -3124,6 +3659,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Little John Dwarf Bottlebrush",
+   "scientific_name": "Callistemon viminalis 'Little John'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "China Aster",
    "scientific_name": "Callistephus chinensis",
    "light_requirement": "high"
@@ -3284,6 +3824,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Feather Falls Sedge",
+   "scientific_name": "Carex 'Feather Falls'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Ice Dance Japanese Sedge",
    "scientific_name": "Carex 'Ice Dance'",
    "light_requirement": "medium"
@@ -3309,6 +3854,16 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Evercream Japanese Sedge",
+   "scientific_name": "Carex oshimensis 'Evercream'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Everest Japanese Sedge",
+   "scientific_name": "Carex oshimensis 'Everest'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Evergold Japanese Sedge",
    "scientific_name": "Carex oshimensis 'Evergold'",
    "light_requirement": "medium"
@@ -3316,6 +3871,11 @@
   {
    "common_name": "Everillo Japanese Sedge",
    "scientific_name": "Carex oshimensis 'Everillo'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Eversheen Japanese Sedge",
+   "scientific_name": "Carex oshimensis 'Eversheen'",
    "light_requirement": "medium"
   },
   {
@@ -3364,8 +3924,18 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Yellow Oleander",
+   "scientific_name": "Cascabela thevetia",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Moreton Bay Chestnut (Black Bean Plant)",
    "scientific_name": "Castanospermum australe",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Cousin It She-oak",
+   "scientific_name": "Casuarina glauca 'Cousin It'",
    "light_requirement": "high"
   },
   {
@@ -3534,6 +4104,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Gotu Kola",
+   "scientific_name": "Centella asiatica",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Old Man Cactus",
    "scientific_name": "Cephalocereus senilis",
    "light_requirement": "very_high"
@@ -3542,6 +4117,11 @@
    "common_name": "Australian pitcher plant (Albany)",
    "scientific_name": "Cephalotus follicularis",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Snow-in-Summer",
+   "scientific_name": "Cerastium tomentosum",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Plumbago",
@@ -3626,6 +4206,16 @@
   {
    "common_name": "Bacopa (water hyssop)",
    "scientific_name": "Chaenostoma cordatum",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Scopia Double Snowball Bacopa",
+   "scientific_name": "Chaenostoma cordatum 'Scopia Double Snowball'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Insulin Plant",
+   "scientific_name": "Chamaecostus cuspidatus",
    "light_requirement": "high"
   },
   {
@@ -3749,6 +4339,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Irish Spider Plant",
+   "scientific_name": "Chlorophytum comosum 'Irish'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Marginatum Spider Plant",
    "scientific_name": "Chlorophytum comosum 'Marginatum'",
    "light_requirement": "medium"
@@ -3779,6 +4374,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Swallowtail Plant",
+   "scientific_name": "Christia obcordata",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Florist's Chrysanthemum",
    "scientific_name": "Chrysanthemum morifolium",
    "light_requirement": "high"
@@ -3787,6 +4387,11 @@
    "common_name": "Yellow Buttons (Trailing Strawflower)",
    "scientific_name": "Chrysocephalum apiculatum",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Vetiver Grass",
+   "scientific_name": "Chrysopogon zizanioides",
+   "light_requirement": "high"
   },
   {
    "common_name": "Mexican Tree Fern",
@@ -3824,9 +4429,24 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Arabian Wax Cissus",
+   "scientific_name": "Cissus rotundifolia",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Miniature Grape Ivy",
    "scientific_name": "Cissus striata",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Chinotto Orange",
+   "scientific_name": "Citrus × aurantium 'Chinotto'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Limequat",
+   "scientific_name": "Citrus × floridana",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Yuzu",
@@ -3899,6 +4519,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Four Seasons Lemon",
+   "scientific_name": "Citrus limon 'Lunario'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Ponderosa Lemon",
    "scientific_name": "Citrus limon 'Ponderosa'",
    "light_requirement": "very_high"
@@ -3946,6 +4571,11 @@
   {
    "common_name": "Sweet Orange",
    "scientific_name": "Citrus sinensis",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Sanguinello Blood Orange",
+   "scientific_name": "Citrus sinensis 'Sanguinello'",
    "light_requirement": "very_high"
   },
   {
@@ -4029,6 +4659,16 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Yerba Buena",
+   "scientific_name": "Clinopodium douglasii",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Butterfly Pea",
+   "scientific_name": "Clitoria ternatea",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Bush Lily",
    "scientific_name": "Clivia miniata",
    "light_requirement": "medium"
@@ -4067,6 +4707,11 @@
    "common_name": "Amazon Cochleanthes",
    "scientific_name": "Cochleanthes amazonica",
    "light_requirement": "low"
+  },
+  {
+   "common_name": "Corkscrew Vine",
+   "scientific_name": "Cochliasanthus caracalla",
+   "light_requirement": "high"
   },
   {
    "common_name": "Coconut Palm",
@@ -4239,8 +4884,23 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Creeping Vicks Plant",
+   "scientific_name": "Coleus grandidentatus",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Madagascar Coleus",
+   "scientific_name": "Coleus madagascariensis",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Variegated Mintleaf",
    "scientific_name": "Coleus madagascariensis 'Variegated Mintleaf'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Succulent Coleus",
+   "scientific_name": "Coleus prostratus",
    "light_requirement": "high"
   },
   {
@@ -4354,6 +5014,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Maui Magic Elephant Ear",
+   "scientific_name": "Colocasia esculenta 'Maui Magic'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Mojito Taro",
    "scientific_name": "Colocasia esculenta 'Mojito'",
    "light_requirement": "high"
@@ -4386,6 +5051,11 @@
   {
    "common_name": "Columnea / Flying Goldfish Plant",
    "scientific_name": "Columnea gloriosa",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Hairy Goldfish Plant",
+   "scientific_name": "Columnea hirta",
    "light_requirement": "medium"
   },
   {
@@ -4474,6 +5144,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Evening Glow Mirror Plant",
+   "scientific_name": "Coprosma 'Evening Glow'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Mirror plant",
    "scientific_name": "Coprosma repens",
    "light_requirement": "high"
@@ -4486,6 +5161,16 @@
   {
    "common_name": "Cabbage Palm",
    "scientific_name": "Cordyline australis",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Lime Passion Cordyline",
+   "scientific_name": "Cordyline australis 'Alcorlipa'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Can Can Cordyline",
+   "scientific_name": "Cordyline australis 'Can Can'",
    "light_requirement": "high"
   },
   {
@@ -4509,8 +5194,18 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Electric Pink Cordyline",
+   "scientific_name": "Cordyline banksii 'Sprilecpink'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Ti Plant",
    "scientific_name": "Cordyline fruticosa",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Calypso Queen Ti Plant",
+   "scientific_name": "Cordyline fruticosa 'Calypso Queen'",
    "light_requirement": "high"
   },
   {
@@ -4574,6 +5269,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Willy's Gold Ti Plant",
+   "scientific_name": "Cordyline fruticosa 'Willy's Gold'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Moonbeam Threadleaf Coreopsis",
    "scientific_name": "Coreopsis verticillata 'Moonbeam'",
    "light_requirement": "high"
@@ -4591,6 +5291,11 @@
   {
    "common_name": "Calypso Cilantro",
    "scientific_name": "Coriandrum sativum 'Calypso'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Zigzag Plant",
+   "scientific_name": "Corokia cotoneaster",
    "light_requirement": "high"
   },
   {
@@ -4849,6 +5554,16 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Magical Tree Jade Plant",
+   "scientific_name": "Crassula ovata 'Magical Tree'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Miniature Jade Plant",
+   "scientific_name": "Crassula ovata 'Minor'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Ogre Ears Jade",
    "scientific_name": "Crassula ovata 'Ogre Ears'",
    "light_requirement": "very_high"
@@ -4886,6 +5601,11 @@
   {
    "common_name": "Giant String of Buttons",
    "scientific_name": "Crassula perforata 'Ivory Towers'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Red Carpet Stonecrop",
+   "scientific_name": "Crassula pubescens subsp. radicans",
    "light_requirement": "high"
   },
   {
@@ -4954,8 +5674,23 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Chinese Wormwood",
+   "scientific_name": "Crossostephium chinense",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Absolute Zero Earth Star",
    "scientific_name": "Cryptanthus 'Absolute Zero'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Betty Ann Prevatt Earth Star",
+   "scientific_name": "Cryptanthus 'Betty Ann Prevatt'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Calypso Earth Star",
+   "scientific_name": "Cryptanthus 'Calypso'",
    "light_requirement": "medium"
   },
   {
@@ -5109,6 +5844,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "FloriGlory Diana Mexican Heather",
+   "scientific_name": "Cuphea hyssopifolia 'Wescuflodia'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Cigar Flower",
    "scientific_name": "Cuphea ignea",
    "light_requirement": "high"
@@ -5117,6 +5857,16 @@
    "common_name": "Bat-faced cuphea",
    "scientific_name": "Cuphea llavea",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Arizona Cypress",
+   "scientific_name": "Cupressus arizonica",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Sulfurea Arizona Cypress",
+   "scientific_name": "Cupressus arizonica 'Sulfurea'",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Monterey Cypress",
@@ -5214,8 +5964,23 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Djix Cyclamen",
+   "scientific_name": "Cyclamen persicum 'Djix'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Dragon Blue Cyclamen",
+   "scientific_name": "Cyclamen persicum 'Dragon Blue'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Halios Cyclamen",
    "scientific_name": "Cyclamen persicum 'Halios'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Illusia Cyclamen",
+   "scientific_name": "Cyclamen persicum 'Illusia'",
    "light_requirement": "medium"
   },
   {
@@ -5224,8 +5989,18 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Merengue Fringed Cyclamen",
+   "scientific_name": "Cyclamen persicum 'Merengue'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Metis Mini Cyclamen",
    "scientific_name": "Cyclamen persicum 'Metis'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Petticoat Mini Cyclamen",
+   "scientific_name": "Cyclamen persicum 'Petticoat'",
    "light_requirement": "medium"
   },
   {
@@ -5251,6 +6026,11 @@
   {
    "common_name": "Golden Elf Cymbidium",
    "scientific_name": "Cymbidium 'Golden Elf'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Ice Cascade Cymbidium Orchid",
+   "scientific_name": "Cymbidium 'Ice Cascade'",
    "light_requirement": "high"
   },
   {
@@ -5534,6 +6314,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Angel Baby Green Ai Dendrobium",
+   "scientific_name": "Dendrobium Angel Baby 'Green Ai'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Unscented Dendrobium",
    "scientific_name": "Dendrobium anosmum",
    "light_requirement": "high"
@@ -5669,14 +6454,29 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Coolvista Flax Lily",
+   "scientific_name": "Dianella revoluta 'Coolvista'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Flax Lily",
    "scientific_name": "Dianella tasmanica",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Variegated Tasmanian Flax Lily",
+   "scientific_name": "Dianella tasmanica 'Variegata'",
    "light_requirement": "high"
   },
   {
    "common_name": "Paint the Town Magenta Pinks",
    "scientific_name": "Dianthus 'Paint the Town Magenta'",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Pink Kisses Carnation",
+   "scientific_name": "Dianthus 'Pink Kisses'",
+   "light_requirement": "high"
   },
   {
    "common_name": "Carnation",
@@ -5799,6 +6599,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Vesuvius Dumb Cane",
+   "scientific_name": "Dieffenbachia 'Vesuvius'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Spotted Dumb Cane",
    "scientific_name": "Dieffenbachia amoena",
    "light_requirement": "medium"
@@ -5824,6 +6629,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Amy Dumb Cane",
+   "scientific_name": "Dieffenbachia seguine 'Amy'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Carina Dumb Cane",
    "scientific_name": "Dieffenbachia seguine 'Carina'",
    "light_requirement": "medium"
@@ -5831,6 +6641,11 @@
   {
    "common_name": "Compact Dumb Cane",
    "scientific_name": "Dieffenbachia seguine 'Compacta'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Cool Beauty Dumb Cane",
+   "scientific_name": "Dieffenbachia seguine 'Cool Beauty'",
    "light_requirement": "medium"
   },
   {
@@ -5846,6 +6661,11 @@
   {
    "common_name": "Maroba Dumb Cane",
    "scientific_name": "Dieffenbachia seguine 'Maroba'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Mars Dumb Cane",
+   "scientific_name": "Dieffenbachia seguine 'Mars'",
    "light_requirement": "medium"
   },
   {
@@ -5979,6 +6799,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Platyphylla Dischidia",
+   "scientific_name": "Dischidia platyphylla",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Million Hearts",
    "scientific_name": "Dischidia ruscifolia",
    "light_requirement": "medium"
@@ -6021,6 +6846,11 @@
   {
    "common_name": "Hand Fern",
    "scientific_name": "Doryopteris pedata",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Fernwood Punk Snake Plant",
+   "scientific_name": "Dracaena 'Fernwood Punk'",
    "light_requirement": "medium"
   },
   {
@@ -6091,6 +6921,11 @@
   {
    "common_name": "Dorado Dracaena",
    "scientific_name": "Dracaena fragrans 'Dorado'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Gold Dream Dracaena",
+   "scientific_name": "Dracaena fragrans 'Gold Dream'",
    "light_requirement": "medium"
   },
   {
@@ -6199,6 +7034,16 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "White Stripe Dracaena",
+   "scientific_name": "Dracaena fragrans 'White Stripe'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Yellow Coast Dracaena",
+   "scientific_name": "Dracaena fragrans 'Yellow Coast'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Goldie's Dracaena",
    "scientific_name": "Dracaena goldieana",
    "light_requirement": "medium"
@@ -6206,6 +7051,11 @@
   {
    "common_name": "Rhino Grass",
    "scientific_name": "Dracaena hanningtonii",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Samurai Snake Plant",
+   "scientific_name": "Dracaena hanningtonii 'Samurai'",
    "light_requirement": "high"
   },
   {
@@ -6411,6 +7261,11 @@
   {
    "common_name": "Silver Mist Snake Plant",
    "scientific_name": "Dracaena trifasciata 'Silver Mist'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Starlight Snake Plant",
+   "scientific_name": "Dracaena trifasciata 'Starlight'",
    "light_requirement": "low"
   },
   {
@@ -6979,6 +7834,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Pasacana Tree Cactus",
+   "scientific_name": "Echinopsis atacamensis subsp. pasacana",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Golden Easter Lily Cactus",
    "scientific_name": "Echinopsis aurea",
    "light_requirement": "very_high"
@@ -7309,6 +8169,16 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Darley Dale Heath",
+   "scientific_name": "Erica × darleyensis",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Christmas Heather",
+   "scientific_name": "Erica canaliculata",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Winter heath",
    "scientific_name": "Erica carnea",
    "light_requirement": "high"
@@ -7424,6 +8294,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Breathless Blush Euphorbia",
+   "scientific_name": "Euphorbia 'Balbreblus'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Diamond Frost Euphorbia",
    "scientific_name": "Euphorbia 'Diamond Frost'",
    "light_requirement": "high"
@@ -7446,6 +8321,11 @@
   {
    "common_name": "Tanzanian Zipper Plant",
    "scientific_name": "Euphorbia anoplia",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Antique Spurge",
+   "scientific_name": "Euphorbia antiquorum",
    "light_requirement": "very_high"
   },
   {
@@ -7524,6 +8404,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Snowflake Euphorbia",
+   "scientific_name": "Euphorbia leucocephala",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Madagascar Jewel",
    "scientific_name": "Euphorbia leuconeura",
    "light_requirement": "high"
@@ -7554,6 +8439,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Vulcanus Crown of Thorns",
+   "scientific_name": "Euphorbia milii 'Vulcanus'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Indian Spurge Tree",
    "scientific_name": "Euphorbia neriifolia",
    "light_requirement": "high"
@@ -7576,6 +8466,11 @@
   {
    "common_name": "Autumn Leaves Poinsettia",
    "scientific_name": "Euphorbia pulcherrima 'Autumn Leaves'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Ice Crystal Poinsettia",
+   "scientific_name": "Euphorbia pulcherrima 'Ice Crystal'",
    "light_requirement": "high"
   },
   {
@@ -7659,6 +8554,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "African Bush Daisy",
+   "scientific_name": "Euryops chrysanthemoides",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Lisianthus",
    "scientific_name": "Eustoma russellianum",
    "light_requirement": "high"
@@ -7677,6 +8577,16 @@
    "common_name": "Persian violet",
    "scientific_name": "Exacum affine",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Perfume Flower Tree",
+   "scientific_name": "Fagraea ceilanica",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Variegated African Jasmine",
+   "scientific_name": "Fagraea ceilanica 'Variegata'",
+   "light_requirement": "high"
   },
   {
    "common_name": "Leopard Plant",
@@ -7849,13 +8759,33 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Joy Banyan Fig",
+   "scientific_name": "Ficus benghalensis 'Joy'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Weeping fig",
    "scientific_name": "Ficus benjamina",
    "light_requirement": "high"
   },
   {
+   "common_name": "Anastasia Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Anastasia'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Barok Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Barok'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Danielle Weeping Fig",
    "scientific_name": "Ficus benjamina 'Danielle'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Danita Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Danita'",
    "light_requirement": "high"
   },
   {
@@ -7874,8 +8804,23 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Golden Monique Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Golden Monique'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Golden Princess Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Golden Princess'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Kinky Weeping Fig",
    "scientific_name": "Ficus benjamina 'Kinky'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Monique Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Monique'",
    "light_requirement": "high"
   },
   {
@@ -7884,8 +8829,18 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Reginald Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Reginald'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Variegated weeping fig",
    "scientific_name": "Ficus benjamina 'Starlight'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Tarana Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Tarana'",
    "light_requirement": "high"
   },
   {
@@ -7899,6 +8854,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Vivian Weeping Fig",
+   "scientific_name": "Ficus benjamina 'Vivian'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Wintergreen Weeping Fig",
    "scientific_name": "Ficus benjamina 'Wintergreen'",
    "light_requirement": "high"
@@ -7906,6 +8866,11 @@
   {
    "common_name": "Willow Leaf Fig",
    "scientific_name": "Ficus binnendijkii",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Amstel Green Gold Fig",
+   "scientific_name": "Ficus binnendijkii 'Amstel Green Gold'",
    "light_requirement": "high"
   },
   {
@@ -7939,8 +8904,18 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Précoce de Dalmatie Fig",
+   "scientific_name": "Ficus carica 'Précoce de Dalmatie'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "African Fig Tree",
    "scientific_name": "Ficus cyathistipula",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Compact African Fig",
+   "scientific_name": "Ficus cyathistipula 'Compacta'",
    "light_requirement": "high"
   },
   {
@@ -7979,6 +8954,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Makana Rubber Plant",
+   "scientific_name": "Ficus elastica 'Makana'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Melany Rubber Plant",
    "scientific_name": "Ficus elastica 'Melany'",
    "light_requirement": "high"
@@ -7996,6 +8976,11 @@
   {
    "common_name": "Schrijveriana Rubber Plant",
    "scientific_name": "Ficus elastica 'Schrijveriana'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Sofia Rubber Plant",
+   "scientific_name": "Ficus elastica 'Sofia'",
    "light_requirement": "high"
   },
   {
@@ -8061,6 +9046,11 @@
   {
    "common_name": "Moclame Indian Laurel Fig",
    "scientific_name": "Ficus microcarpa 'Moclame'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Panda Ficus",
+   "scientific_name": "Ficus microcarpa 'Panda'",
    "light_requirement": "high"
   },
   {
@@ -8359,6 +9349,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Evergreen Ash",
+   "scientific_name": "Fraxinus griffithii",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "White freesia",
    "scientific_name": "Freesia alba",
    "light_requirement": "high"
@@ -8384,8 +9379,18 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Bicentennial Fuchsia",
+   "scientific_name": "Fuchsia 'Bicentennial'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Dark Eyes Fuchsia",
    "scientific_name": "Fuchsia 'Dark Eyes'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Deep Purple Fuchsia",
+   "scientific_name": "Fuchsia 'Deep Purple'",
    "light_requirement": "medium"
   },
   {
@@ -8406,6 +9411,16 @@
   {
    "common_name": "Swingtime Fuchsia",
    "scientific_name": "Fuchsia 'Swingtime'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Tom Thumb Hardy Fuchsia",
+   "scientific_name": "Fuchsia 'Tom Thumb'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Voodoo Fuchsia",
+   "scientific_name": "Fuchsia 'Voodoo'",
    "light_requirement": "medium"
   },
   {
@@ -8586,6 +9601,11 @@
   {
    "common_name": "Wintergreen",
    "scientific_name": "Gaultheria procumbens",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Big Berry Wintergreen",
+   "scientific_name": "Gaultheria procumbens 'Gaubi'",
    "light_requirement": "medium"
   },
   {
@@ -8804,8 +9824,18 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Crimson Calathea",
+   "scientific_name": "Goeppertia roseopicta 'Crimson'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Calathea Dottie",
    "scientific_name": "Goeppertia roseopicta 'Dottie'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Green Goddess Calathea",
+   "scientific_name": "Goeppertia roseopicta 'Green Goddess'",
    "light_requirement": "medium"
   },
   {
@@ -8872,6 +9902,11 @@
    "common_name": "Zebra Calathea",
    "scientific_name": "Goeppertia zebrina",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Swan Plant / Balloon Plant",
+   "scientific_name": "Gomphocarpus physocarpus",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Globe Amaranth",
@@ -9014,6 +10049,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Juniper-leaf Grevillea",
+   "scientific_name": "Grevillea juniperina",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Lavender Star Flower",
    "scientific_name": "Grewia occidentalis",
    "light_requirement": "high"
@@ -9027,6 +10067,31 @@
    "common_name": "Skinner's Cattleya",
    "scientific_name": "Guarianthe skinneri",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Calypso Guzmania",
+   "scientific_name": "Guzmania 'Calypso'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Candy Guzmania",
+   "scientific_name": "Guzmania 'Candy'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Deseo Guzmania",
+   "scientific_name": "Guzmania 'Deseo'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Desire Guzmania",
+   "scientific_name": "Guzmania 'Desire'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Diana Guzmania",
+   "scientific_name": "Guzmania 'Diana'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Hope Guzmania",
@@ -9064,6 +10129,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Tala Guzmania",
+   "scientific_name": "Guzmania 'Tala'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Cone-headed Guzmania",
    "scientific_name": "Guzmania conifera",
    "light_requirement": "medium"
@@ -9076,6 +10146,11 @@
   {
    "common_name": "Scarlet Star",
    "scientific_name": "Guzmania lingulata",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Blitz Guzmania",
+   "scientific_name": "Guzmania lingulata 'Blitz'",
    "light_requirement": "medium"
   },
   {
@@ -9379,6 +10454,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Tropical Blizzard Ivy",
+   "scientific_name": "Hedera algeriensis 'Tropical Blizzard'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Persian Ivy",
    "scientific_name": "Hedera colchica",
    "light_requirement": "medium"
@@ -9414,6 +10494,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Green Ripple English Ivy",
+   "scientific_name": "Hedera helix 'Green Ripple'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Ivalace Ivy",
    "scientific_name": "Hedera helix 'Ivalace'",
    "light_requirement": "medium"
@@ -9439,6 +10524,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "White Ripple Ivy",
+   "scientific_name": "Hedera helix 'White Ripple'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "White Wonder English Ivy",
    "scientific_name": "Hedera helix 'White Wonder'",
    "light_requirement": "medium"
@@ -9457,6 +10547,11 @@
    "common_name": "Atlantic Ivy",
    "scientific_name": "Hedera hibernica",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "White Ginger Lily",
+   "scientific_name": "Hedychium coronarium",
+   "light_requirement": "high"
   },
   {
    "common_name": "Sun pitcher (heliamphora)",
@@ -9514,6 +10609,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Fragrant Delight Heliotrope",
+   "scientific_name": "Heliotropium arborescens 'Fragrant Delight'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Christmas rose",
    "scientific_name": "Helleborus niger",
    "light_requirement": "medium"
@@ -9521,6 +10621,11 @@
   {
    "common_name": "Christmas Carol Christmas Rose",
    "scientific_name": "Helleborus niger 'Christmas Carol'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Verboom Beauty Christmas Rose",
+   "scientific_name": "Helleborus niger 'Verboom Beauty'",
    "light_requirement": "medium"
   },
   {
@@ -9549,9 +10654,19 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Lantern Tree",
+   "scientific_name": "Hernandia nymphaeifolia",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Red Yucca",
    "scientific_name": "Hesperaloe parviflora",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Happy Tree / Fragrant Aralia",
+   "scientific_name": "Heteropanax fragrans",
+   "light_requirement": "high"
   },
   {
    "common_name": "Dolce Apple Twist Coral Bells",
@@ -9654,6 +10769,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Seminole Pink Tropical Hibiscus",
+   "scientific_name": "Hibiscus rosa-sinensis 'Seminole Pink'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Snow Queen Hibiscus",
    "scientific_name": "Hibiscus rosa-sinensis 'Snow Queen'",
    "light_requirement": "high"
@@ -9666,6 +10786,26 @@
   {
    "common_name": "Japanese lantern hibiscus",
    "scientific_name": "Hibiscus schizopetalus",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Alfresco Double Amaryllis",
+   "scientific_name": "Hippeastrum 'Alfresco'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Amorice Amaryllis",
+   "scientific_name": "Hippeastrum 'Amorice'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Amorita Esus Amaryllis",
+   "scientific_name": "Hippeastrum 'Amorita Esus'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Andes Fire Amaryllis",
+   "scientific_name": "Hippeastrum 'Andes Fire'",
    "light_requirement": "high"
   },
   {
@@ -9684,8 +10824,18 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Barbados Amaryllis",
+   "scientific_name": "Hippeastrum 'Barbados'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Benfica Amaryllis",
    "scientific_name": "Hippeastrum 'Benfica'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Bingo Double Amaryllis",
+   "scientific_name": "Hippeastrum 'Bingo'",
    "light_requirement": "high"
   },
   {
@@ -9694,8 +10844,28 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Blossom Peacock Double Amaryllis",
+   "scientific_name": "Hippeastrum 'Blossom Peacock'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Blushing Bride Amaryllis",
+   "scientific_name": "Hippeastrum 'Blushing Bride'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Bolero Amaryllis",
+   "scientific_name": "Hippeastrum 'Bolero'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Carmen Amaryllis",
    "scientific_name": "Hippeastrum 'Carmen'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Charisma Amaryllis",
+   "scientific_name": "Hippeastrum 'Charisma'",
    "light_requirement": "high"
   },
   {
@@ -9716,6 +10886,11 @@
   {
    "common_name": "Dancing Queen Amaryllis",
    "scientific_name": "Hippeastrum 'Dancing Queen'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Denver Amaryllis",
+   "scientific_name": "Hippeastrum 'Denver'",
    "light_requirement": "high"
   },
   {
@@ -9804,13 +10979,33 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Merry Christmas Amaryllis",
+   "scientific_name": "Hippeastrum 'Merry Christmas'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Minerva Amaryllis",
    "scientific_name": "Hippeastrum 'Minerva'",
    "light_requirement": "high"
   },
   {
+   "common_name": "Mont Blanc Amaryllis",
+   "scientific_name": "Hippeastrum 'Mont Blanc'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Moscow Amaryllis",
    "scientific_name": "Hippeastrum 'Moscow'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Nymph Double Amaryllis",
+   "scientific_name": "Hippeastrum 'Nymph'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Orange Souvereign Amaryllis",
+   "scientific_name": "Hippeastrum 'Orange Souvereign'",
    "light_requirement": "high"
   },
   {
@@ -9826,6 +11021,11 @@
   {
    "common_name": "Pink Surprise Amaryllis",
    "scientific_name": "Hippeastrum 'Pink Surprise'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Provence Amaryllis",
+   "scientific_name": "Hippeastrum 'Provence'",
    "light_requirement": "high"
   },
   {
@@ -9846,6 +11046,11 @@
   {
    "common_name": "Red Pearl Amaryllis",
    "scientific_name": "Hippeastrum 'Red Pearl'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Red Victory Amaryllis",
+   "scientific_name": "Hippeastrum 'Red Victory'",
    "light_requirement": "high"
   },
   {
@@ -9891,6 +11096,11 @@
   {
    "common_name": "Terra Cotta Star Amaryllis",
    "scientific_name": "Hippeastrum 'Terra Cotta Star'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Tika Star Amaryllis",
+   "scientific_name": "Hippeastrum 'Tika Star'",
    "light_requirement": "high"
   },
   {
@@ -10071,6 +11281,11 @@
   {
    "common_name": "Callistophylla Hoya",
    "scientific_name": "Hoya callistophylla",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Calycina Hoya",
+   "scientific_name": "Hoya calycina",
    "light_requirement": "high"
   },
   {
@@ -10289,6 +11504,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Hoya Pauciflora",
+   "scientific_name": "Hoya pauciflora",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Fishtail hoya",
    "scientific_name": "Hoya polyneura",
    "light_requirement": "medium"
@@ -10341,6 +11561,11 @@
   {
    "common_name": "Sigillatis Hoya",
    "scientific_name": "Hoya sigillatis",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Hoya Tsangii",
+   "scientific_name": "Hoya tsangii",
    "light_requirement": "high"
   },
   {
@@ -10559,6 +11784,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Harmony Magenta New Guinea Impatiens",
+   "scientific_name": "Impatiens hawkeri 'Harmony Magenta'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Congo Cockatoo",
    "scientific_name": "Impatiens niamniamensis",
    "light_requirement": "medium"
@@ -10606,6 +11836,11 @@
   {
    "common_name": "Chartreuse Sweet Potato Vine",
    "scientific_name": "Ipomoea batatas 'Marguerite'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Sweet Caroline Purple Sweet Potato Vine",
+   "scientific_name": "Ipomoea batatas 'Sweet Caroline Purple'",
    "light_requirement": "high"
   },
   {
@@ -10689,8 +11924,18 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Skyblue Clustervine",
+   "scientific_name": "Jacquemontia pentanthos",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Safari Sky South African Phlox",
    "scientific_name": "Jamesbrittenia 'Safari Sky'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Juhi Jasmine",
+   "scientific_name": "Jasminum auriculatum",
    "light_requirement": "high"
   },
   {
@@ -10784,6 +12029,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Malabar Nut (Vasaka)",
+   "scientific_name": "Justicia adhatoda",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Justicia Plume Flower",
    "scientific_name": "Justicia aurea",
    "light_requirement": "high"
@@ -10797,6 +12047,11 @@
    "common_name": "Flamingo Plant",
    "scientific_name": "Justicia carnea",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Brazilian Fuchsia",
+   "scientific_name": "Justicia floribunda",
+   "light_requirement": "high"
   },
   {
    "common_name": "Felt Bush / Velvet Leaf",
@@ -10994,6 +12249,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Mountain Fire Senecio",
+   "scientific_name": "Kleinia cephalophora",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Kleinia grantii",
    "scientific_name": "Kleinia grantii",
    "light_requirement": "very_high"
@@ -11079,6 +12339,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Trailing Ice Plant",
+   "scientific_name": "Lampranthus spectabilis",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Lantana",
    "scientific_name": "Lantana camara",
    "light_requirement": "very_high"
@@ -11086,6 +12351,11 @@
   {
    "common_name": "Bandana Cherry Lantana",
    "scientific_name": "Lantana camara 'Bandana Cherry'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Chapel Hill Yellow Lantana",
+   "scientific_name": "Lantana camara 'Chapel Hill Yellow'",
    "light_requirement": "very_high"
   },
   {
@@ -11126,6 +12396,16 @@
   {
    "common_name": "Goodwin Creek Grey Lavender",
    "scientific_name": "Lavandula × ginginsii 'Goodwin Creek Grey'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Grosso Lavender",
+   "scientific_name": "Lavandula × intermedia 'Grosso'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Margaret Roberts Lavender",
+   "scientific_name": "Lavandula × intermedia 'Margaret Roberts'",
    "light_requirement": "very_high"
   },
   {
@@ -11184,6 +12464,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Henna",
+   "scientific_name": "Lawsonia inermis",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Kangaroo Fern",
    "scientific_name": "Lecanopteris pustulata",
    "light_requirement": "medium"
@@ -11216,6 +12501,11 @@
   {
    "common_name": "Manuka",
    "scientific_name": "Leptospermum scoparium",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Martini New Zealand Tea Tree",
+   "scientific_name": "Leptospermum scoparium 'Martini'",
    "light_requirement": "high"
   },
   {
@@ -11291,6 +12581,11 @@
   {
    "common_name": "Easter Lily",
    "scientific_name": "Lilium longiflorum",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Sea Lavender",
+   "scientific_name": "Limonium perezii",
    "light_requirement": "high"
   },
   {
@@ -11401,6 +12696,11 @@
   {
    "common_name": "Trailing lobelia",
    "scientific_name": "Lobelia erinus",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Regatta Trailing Lobelia",
+   "scientific_name": "Lobelia erinus 'Regatta'",
    "light_requirement": "high"
   },
   {
@@ -11564,6 +12864,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Snowball Cactus",
+   "scientific_name": "Mammillaria candida",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Carmen's Pincushion",
    "scientific_name": "Mammillaria carmenae",
    "light_requirement": "very_high"
@@ -11636,6 +12941,11 @@
   {
    "common_name": "Mexican Pincushion",
    "scientific_name": "Mammillaria magnimamma",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Marksiana Pincushion Cactus",
+   "scientific_name": "Mammillaria marksiana",
    "light_requirement": "very_high"
   },
   {
@@ -11729,6 +13039,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Red Riding Hood Mandevilla",
+   "scientific_name": "Mandevilla sanderi 'Red Riding Hood'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Pink mandevilla (Brazilian jasmine)",
    "scientific_name": "Mandevilla splendens",
    "light_requirement": "high"
@@ -11747,6 +13062,26 @@
    "common_name": "Mission to Mars Mangave",
    "scientific_name": "Mangave 'Mission to Mars'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Moonglow Mangave",
+   "scientific_name": "Mangave 'Moonglow'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Pineapple Express Mangave",
+   "scientific_name": "Mangave 'Pineapple Express'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Purple People Eater Mangave",
+   "scientific_name": "Mangave 'Purple People Eater'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Silver Fox Mangave",
+   "scientific_name": "Mangave 'Silver Fox'",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Mango",
@@ -12034,8 +13369,28 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Variegated Baby Sun Rose",
+   "scientific_name": "Mesembryanthemum cordifolium 'Variegata'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Miniature Asian Violet",
    "scientific_name": "Metapetrocosmea tamiana",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "New Zealand Christmas Tree",
+   "scientific_name": "Metrosideros excelsa",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Limpleaf Fern",
+   "scientific_name": "Microlepia speluncae",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Lace Fern",
+   "scientific_name": "Microlepia strigosa",
    "light_requirement": "medium"
   },
   {
@@ -12061,6 +13416,11 @@
   {
    "common_name": "Crested Fishtail Fern",
    "scientific_name": "Microsorum punctatum 'Grandiceps'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Green Flame Fern",
+   "scientific_name": "Microsorum punctatum 'Green Flame'",
    "light_requirement": "medium"
   },
   {
@@ -12269,6 +13629,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Moringa (Drumstick Tree)",
+   "scientific_name": "Moringa oleifera",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Goblin Orchid",
    "scientific_name": "Mormodes ignea",
    "light_requirement": "high"
@@ -12294,6 +13659,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Ribbon Bush",
+   "scientific_name": "Muehlenbeckia platyclada",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Curry Leaf Tree",
    "scientific_name": "Murraya koenigii",
    "light_requirement": "very_high"
@@ -12306,6 +13676,11 @@
   {
    "common_name": "Blue Java Banana",
    "scientific_name": "Musa 'Blue Java'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Oriental Dwarf Banana",
+   "scientific_name": "Musa 'Oriental Dwarf'",
    "light_requirement": "very_high"
   },
   {
@@ -12359,6 +13734,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Dona Aurora Mussaenda",
+   "scientific_name": "Mussaenda philippica var. aurorae",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Forget-me-not",
    "scientific_name": "Myosotis sylvatica",
    "light_requirement": "high"
@@ -12387,6 +13767,11 @@
    "common_name": "Cape Mystacidium",
    "scientific_name": "Mystacidium capense",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Asian Bayberry",
+   "scientific_name": "Nageia nagi",
+   "light_requirement": "high"
   },
   {
    "common_name": "Heavenly bamboo",
@@ -12779,6 +14164,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Emina Curly Boston Fern",
+   "scientific_name": "Nephrolepis exaltata 'Emina'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Fluffy Ruffle Fern",
    "scientific_name": "Nephrolepis exaltata 'Fluffy Ruffles'",
    "light_requirement": "medium"
@@ -12849,6 +14239,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Garden Flowering Tobacco",
+   "scientific_name": "Nicotiana × sanderi",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Flowering tobacco",
    "scientific_name": "Nicotiana alata",
    "light_requirement": "high"
@@ -12871,6 +14266,11 @@
   {
    "common_name": "Beargrass",
    "scientific_name": "Nolina microcarpa",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Night-Flowering Jasmine (Parijat)",
+   "scientific_name": "Nyctanthes arbor-tristis",
    "light_requirement": "high"
   },
   {
@@ -12959,6 +14359,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Camphor Basil (Kapoor Tulsi)",
+   "scientific_name": "Ocimum kilimandscharicum",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "African Blue Basil",
    "scientific_name": "Ocimum kilimandscharicum × basilicum",
    "light_requirement": "very_high"
@@ -12986,6 +14391,16 @@
   {
    "common_name": "Arbequina Olive Tree",
    "scientific_name": "Olea europaea 'Arbequina'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Cipressino Olive Tree",
+   "scientific_name": "Olea europaea 'Cipressino'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Hinakaze Olive Tree",
+   "scientific_name": "Olea europaea 'Hinakaze'",
    "light_requirement": "very_high"
   },
   {
@@ -13229,8 +14644,18 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Cat's Whiskers",
+   "scientific_name": "Orthosiphon aristatus",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Rice",
    "scientific_name": "Oryza sativa",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Sandstone Vygie",
+   "scientific_name": "Oscularia deltoides",
    "light_requirement": "very_high"
   },
   {
@@ -13309,6 +14734,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Volcanic Sorrel",
+   "scientific_name": "Oxalis spiralis subsp. vulcanicola",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Iron Cross oxalis",
    "scientific_name": "Oxalis tetraphylla",
    "light_requirement": "medium"
@@ -13361,6 +14791,11 @@
   {
    "common_name": "Mexican Fence Post Cactus",
    "scientific_name": "Pachycereus marginatus",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Mexican Giant Cardon",
+   "scientific_name": "Pachycereus pringlei",
    "light_requirement": "very_high"
   },
   {
@@ -13472,6 +14907,11 @@
    "common_name": "Powder puff pachyveria",
    "scientific_name": "Pachyveria glauca",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Gold Coin Daisy",
+   "scientific_name": "Pallenis maritima",
+   "light_requirement": "high"
   },
   {
    "common_name": "Pandan",
@@ -13724,6 +15164,31 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Mosquitaway Lizzy Scented Geranium",
+   "scientific_name": "Pelargonium 'Mosquitaway Lizzy'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Appleblossom Rosebud Geranium",
+   "scientific_name": "Pelargonium × hortorum 'Appleblossom Rosebud'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Blue Wonder Zonal Geranium",
+   "scientific_name": "Pelargonium × hortorum 'Blue Wonder'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Vancouver Centennial Geranium",
+   "scientific_name": "Pelargonium × hortorum 'Vancouver Centennial'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Wilhelm Langguth Geranium",
+   "scientific_name": "Pelargonium × hortorum 'Wilhelm Langguth'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Sorrel Geranium",
    "scientific_name": "Pelargonium acetosum",
    "light_requirement": "high"
@@ -13844,6 +15309,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Wild Allamanda",
+   "scientific_name": "Pentalinon luteum",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Egyptian Star Cluster",
    "scientific_name": "Pentas lanceolata",
    "light_requirement": "high"
@@ -13929,6 +15399,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Amazonas Peperomia",
+   "scientific_name": "Peperomia caperata 'Amazonas'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Burbella Peperomia",
    "scientific_name": "Peperomia caperata 'Burbella'",
    "light_requirement": "medium"
@@ -13946,6 +15421,11 @@
   {
    "common_name": "Greyhound Peperomia",
    "scientific_name": "Peperomia caperata 'Greyhound'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Mendoza Peperomia",
+   "scientific_name": "Peperomia caperata 'Mendoza'",
    "light_requirement": "medium"
   },
   {
@@ -14184,6 +15664,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Senetti Blue Bicolor Cineraria",
+   "scientific_name": "Pericallis hybrida 'Senetti Blue Bicolor'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Shiso (Perilla)",
    "scientific_name": "Perilla frutescens",
    "light_requirement": "high"
@@ -14207,6 +15692,16 @@
    "common_name": "SunSpell Petchoa",
    "scientific_name": "Petchoa 'SunSpell'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Queen's Wreath",
+   "scientific_name": "Petrea volubilis",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Oracle Stonecrop",
+   "scientific_name": "Petrosedum forsterianum 'Oracle'",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Pale Stonecrop",
@@ -14244,6 +15739,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Surfinia Heavenly Blue Petunia",
+   "scientific_name": "Petunia 'Surfinia Heavenly Blue'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Surfinia Purple Trailing Petunia",
    "scientific_name": "Petunia 'Surfinia Purple'",
    "light_requirement": "high"
@@ -14271,6 +15771,16 @@
   {
    "common_name": "Nun's Orchid",
    "scientific_name": "Phaius tankervilleae",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Asian Coral Moth Orchid",
+   "scientific_name": "Phalaenopsis 'Asian Coral'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Beaution Moth Orchid",
+   "scientific_name": "Phalaenopsis 'Beaution'",
    "light_requirement": "medium"
   },
   {
@@ -14399,6 +15909,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Cherry Red Philodendron",
+   "scientific_name": "Philodendron 'Cherry Red'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Congo Green Philodendron",
    "scientific_name": "Philodendron 'Congo Green'",
    "light_requirement": "medium"
@@ -14422,6 +15937,11 @@
    "common_name": "Florida Philodendron",
    "scientific_name": "Philodendron 'Florida'",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Fun Bun Philodendron",
+   "scientific_name": "Philodendron 'Fun Bun'",
+   "light_requirement": "high"
   },
   {
    "common_name": "Golden Crocodile / Golden Saw Philodendron",
@@ -14484,6 +16004,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "New Red Philodendron",
+   "scientific_name": "Philodendron 'New Red'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Orange Marmalade Philodendron",
    "scientific_name": "Philodendron 'Orange Marmalade'",
    "light_requirement": "medium"
@@ -14541,6 +16066,11 @@
   {
    "common_name": "Splendid Philodendron",
    "scientific_name": "Philodendron 'Splendid'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Summer Glory Philodendron",
+   "scientific_name": "Philodendron 'Summer Glory'",
    "light_requirement": "medium"
   },
   {
@@ -14774,6 +16304,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Nangaritense Philodendron",
+   "scientific_name": "Philodendron nangaritense",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Paraguay Philodendron",
    "scientific_name": "Philodendron paraguayense",
    "light_requirement": "medium"
@@ -14799,6 +16334,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "El Choco Red Philodendron",
+   "scientific_name": "Philodendron rubrijuvenile",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Pigskin Philodendron",
    "scientific_name": "Philodendron rugosum",
    "light_requirement": "medium"
@@ -14812,6 +16352,11 @@
    "common_name": "Jungle Boogie Philodendron",
    "scientific_name": "Philodendron serratum",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Ecuadorian Philodendron",
+   "scientific_name": "Philodendron sp. 'cuadorianum'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Philodendron Squamiferum",
@@ -14847,6 +16392,11 @@
    "common_name": "Philodendron warszewiczii",
    "scientific_name": "Philodendron warszewiczii",
    "light_requirement": "medium"
+  },
+  {
+   "common_name": "Long-leaf Waxflower",
+   "scientific_name": "Philotheca myoporoides",
+   "light_requirement": "high"
   },
   {
    "common_name": "Blue Star Fern",
@@ -14899,6 +16449,16 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Bronze Baby New Zealand Flax",
+   "scientific_name": "Phormium 'Bronze Baby'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Flamingo New Zealand Flax",
+   "scientific_name": "Phormium 'Flamingo'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Jester New Zealand Flax",
    "scientific_name": "Phormium 'Jester'",
    "light_requirement": "high"
@@ -14906,6 +16466,11 @@
   {
    "common_name": "Maori Queen New Zealand Flax (Rainbow Queen)",
    "scientific_name": "Phormium 'Maori Queen'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Pink Stripe New Zealand Flax",
+   "scientific_name": "Phormium 'Pink Stripe'",
    "light_requirement": "high"
   },
   {
@@ -14919,6 +16484,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Wings of Gold New Zealand Flax",
+   "scientific_name": "Phormium 'Wings of Gold'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Yellow Wave New Zealand Flax",
    "scientific_name": "Phormium 'Yellow Wave'",
    "light_requirement": "high"
@@ -14926,6 +16496,11 @@
   {
    "common_name": "New Zealand Flax",
    "scientific_name": "Phormium tenax",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Tom Thumb New Zealand Flax",
+   "scientific_name": "Phormium tenax 'Tom Thumb'",
    "light_requirement": "high"
   },
   {
@@ -15174,6 +16749,16 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Betel Leaf",
+   "scientific_name": "Piper betle",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Long Pepper",
+   "scientific_name": "Piper longum",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Tom Thumb Pea",
    "scientific_name": "Pisum sativum 'Tom Thumb'",
    "light_requirement": "high"
@@ -15207,6 +16792,11 @@
    "common_name": "Variegated Japanese Mock Orange",
    "scientific_name": "Pittosporum tobira 'Variegatum'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Silverback Fern",
+   "scientific_name": "Pityrogramma calomelanos",
+   "light_requirement": "medium"
   },
   {
    "common_name": "French Staghorn Fern",
@@ -15279,6 +16869,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Nico Plectranthus",
+   "scientific_name": "Plectranthus ambiguus 'Nico'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Cuban Oregano",
    "scientific_name": "Plectranthus amboinicus",
    "light_requirement": "high"
@@ -15287,6 +16882,16 @@
    "common_name": "Variegated Cuban Oregano",
    "scientific_name": "Plectranthus amboinicus 'Variegatus'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Chimanimani Spurflower",
+   "scientific_name": "Plectranthus chimanimanensis",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Speckled Spur Flower",
+   "scientific_name": "Plectranthus ciliatus",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Variegated Swedish Ivy",
@@ -15344,6 +16949,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Bianca False Aralia",
+   "scientific_name": "Plerandra elegantissima 'Bianca'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Galaxy False Aralia",
    "scientific_name": "Plerandra elegantissima 'Galaxy'",
    "light_requirement": "medium"
@@ -15374,6 +16984,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Petite Pink Dwarf Frangipani",
+   "scientific_name": "Plumeria obtusa 'Petite Pink'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Bridal Bouquet Frangipani",
    "scientific_name": "Plumeria pudica",
    "light_requirement": "very_high"
@@ -15389,14 +17004,29 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Baby Panda Grass",
+   "scientific_name": "Pogonatherum paniceum",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Patchouli",
    "scientific_name": "Pogostemon cablin",
    "light_requirement": "medium"
   },
   {
+   "common_name": "Chichipe Cactus",
+   "scientific_name": "Polaskia chichipe",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Tuberose",
    "scientific_name": "Polianthes tuberosa",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Sweet Pea Shrub",
+   "scientific_name": "Polygala myrtifolia",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Coral bells aralia",
@@ -15469,6 +17099,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Molokini Ihi",
+   "scientific_name": "Portulaca molokiniensis",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Wingpod Purslane",
    "scientific_name": "Portulaca umbraticola",
    "light_requirement": "very_high"
@@ -15476,6 +17111,11 @@
   {
    "common_name": "Elephant Bush / Dwarf Jade",
    "scientific_name": "Portulacaria afra",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Yellow Spekboom",
+   "scientific_name": "Portulacaria afra 'Aurea'",
    "light_requirement": "high"
   },
   {
@@ -15534,6 +17174,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Pretty Turtle Asian Violet",
+   "scientific_name": "Primulina dryas 'Pretty Turtle'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Carrion-flower Orchid",
    "scientific_name": "Promenaea stapelioides",
    "light_requirement": "medium"
@@ -15547,6 +17192,21 @@
    "common_name": "Lined Petal Orchid",
    "scientific_name": "Prosthechea radiata",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "King Protea",
+   "scientific_name": "Protea cynaroides",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Little Prince King Protea",
+   "scientific_name": "Protea cynaroides 'Little Prince'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Madiba King Protea",
+   "scientific_name": "Protea cynaroides 'Madiba'",
+   "light_requirement": "very_high"
   },
   {
    "common_name": "Sour Cherry",
@@ -15571,6 +17231,11 @@
   {
    "common_name": "Patio Nectarine",
    "scientific_name": "Prunus persica var. nucipersica",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Low Baby's Breath",
+   "scientific_name": "Psammophiliella muralis",
    "light_requirement": "high"
   },
   {
@@ -15621,6 +17286,16 @@
   {
    "common_name": "Variegated Table Fern",
    "scientific_name": "Pteris cretica 'Albolineata'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Mayi Ribbon Fern",
+   "scientific_name": "Pteris cretica 'Mayi'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Toothed Brake Fern",
+   "scientific_name": "Pteris dentata",
    "light_requirement": "medium"
   },
   {
@@ -15884,6 +17559,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Goebel's Mistletoe Cactus",
+   "scientific_name": "Rhipsalis goebeliana",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Clumpy Mistletoe Cactus",
    "scientific_name": "Rhipsalis mesembryanthemoides",
    "light_requirement": "medium"
@@ -15901,6 +17581,11 @@
   {
    "common_name": "Hairy Stemmed Rhipsalis",
    "scientific_name": "Rhipsalis pilocarpa",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Stick Cactus",
+   "scientific_name": "Rhipsalis sulcata",
    "light_requirement": "medium"
   },
   {
@@ -15966,6 +17651,11 @@
   {
    "common_name": "Amazing Thailand Cattleya Orchid",
    "scientific_name": "Rhyncholaeliocattleya 'Amazing Thailand'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "White Star Sedge",
+   "scientific_name": "Rhynchospora colorata",
    "light_requirement": "high"
   },
   {
@@ -16059,6 +17749,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Carpet of Stars",
+   "scientific_name": "Ruschia lineolata",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Butcher's Broom",
    "scientific_name": "Ruscus aculeatus",
    "light_requirement": "low"
@@ -16086,6 +17781,11 @@
   {
    "common_name": "Chinese bird plum / Bird plum",
    "scientific_name": "Sageretia thea",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Irish Moss",
+   "scientific_name": "Sagina subulata",
    "light_requirement": "high"
   },
   {
@@ -16226,6 +17926,16 @@
   {
    "common_name": "Gorizia Rosemary",
    "scientific_name": "Salvia rosmarinus 'Gorizia'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Huntington Carpet Rosemary",
+   "scientific_name": "Salvia rosmarinus 'Huntington Carpet'",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Ingauno Rosemary",
+   "scientific_name": "Salvia rosmarinus 'Ingauno'",
    "light_requirement": "very_high"
   },
   {
@@ -16434,8 +18144,18 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Charlotte Umbrella Tree",
+   "scientific_name": "Schefflera arboricola 'Charlotte'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Compacta Dwarf Umbrella Tree",
    "scientific_name": "Schefflera arboricola 'Compacta'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Gerda Umbrella Tree",
+   "scientific_name": "Schefflera arboricola 'Gerda'",
    "light_requirement": "medium"
   },
   {
@@ -16864,6 +18584,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Voodoo Stonecrop",
+   "scientific_name": "Sedum spurium 'Voodoo'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Coral Beads",
    "scientific_name": "Sedum stahlii",
    "light_requirement": "very_high"
@@ -16887,6 +18612,11 @@
    "common_name": "Versadense Sedum",
    "scientific_name": "Sedum versadense",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Meadow Spikemoss",
+   "scientific_name": "Selaginella apoda",
+   "light_requirement": "low"
   },
   {
    "common_name": "Ruby red spikemoss",
@@ -17089,6 +18819,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Destiny Semponium",
+   "scientific_name": "Semponium 'Destiny'",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Creeping Groundsel",
    "scientific_name": "Senecio angulatus",
    "light_requirement": "very_high"
@@ -17239,6 +18974,16 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Etoile de Feu Gloxinia",
+   "scientific_name": "Sinningia speciosa 'Etoile de Feu'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Kaiser Wilhelm Gloxinia",
+   "scientific_name": "Sinningia speciosa 'Kaiser Wilhelm'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Hardy white gloxinia",
    "scientific_name": "Sinningia tubiflora",
    "light_requirement": "high"
@@ -17261,6 +19006,16 @@
   {
    "common_name": "Skimmia",
    "scientific_name": "Skimmia japonica",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Finchy Skimmia",
+   "scientific_name": "Skimmia japonica 'Finchy'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Fragrant Cloud Skimmia",
+   "scientific_name": "Skimmia japonica 'Fragrant Cloud'",
    "light_requirement": "medium"
   },
   {
@@ -17419,6 +19174,16 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "African Hemp",
+   "scientific_name": "Sparrmannia africana",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Alana Peace Lily",
+   "scientific_name": "Spathiphyllum 'Alana'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Bellini Peace Lily",
    "scientific_name": "Spathiphyllum 'Bellini'",
    "light_requirement": "low"
@@ -17464,6 +19229,11 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Pearl Cupido Peace Lily",
+   "scientific_name": "Spathiphyllum 'Pearl Cupido'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Piccolino Mini Peace Lily",
    "scientific_name": "Spathiphyllum 'Piccolino'",
    "light_requirement": "medium"
@@ -17504,8 +19274,23 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Sweet Silvana Peace Lily",
+   "scientific_name": "Spathiphyllum 'Sweet Silvana'",
+   "light_requirement": "low"
+  },
+  {
    "common_name": "Sweet Silvio Peace Lily",
    "scientific_name": "Spathiphyllum 'Sweet Silvio'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Torelli Peace Lily",
+   "scientific_name": "Spathiphyllum 'Torelli'",
+   "light_requirement": "low"
+  },
+  {
+   "common_name": "Verdi Peace Lily",
+   "scientific_name": "Spathiphyllum 'Verdi'",
    "light_requirement": "low"
   },
   {
@@ -17574,6 +19359,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Black Bells Carrion Flower",
+   "scientific_name": "Stapelia leendertziae",
+   "light_requirement": "very_high"
+  },
+  {
    "common_name": "Silvery Stelis",
    "scientific_name": "Stelis argentata",
    "light_requirement": "low"
@@ -17601,6 +19391,11 @@
   {
    "common_name": "Gray Ghost Organ Pipe Cactus",
    "scientific_name": "Stenocereus pruinosus",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Organ Pipe Cactus",
+   "scientific_name": "Stenocereus thurberi",
    "light_requirement": "very_high"
   },
   {
@@ -17854,6 +19649,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Brocante Arrowhead Plant",
+   "scientific_name": "Syngonium podophyllum 'Brocante'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Confetti Syngonium",
    "scientific_name": "Syngonium podophyllum 'Confetti'",
    "light_requirement": "medium"
@@ -17861,6 +19661,11 @@
   {
    "common_name": "Cream Allusion Syngonium",
    "scientific_name": "Syngonium podophyllum 'Cream Allusion'",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Emerald Gem Arrowhead Plant",
+   "scientific_name": "Syngonium podophyllum 'Emerald Gem'",
    "light_requirement": "medium"
   },
   {
@@ -17919,6 +19724,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Red Heart Arrowhead Plant",
+   "scientific_name": "Syngonium podophyllum 'Red Heart'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Red Spot Tricolor Arrowhead Plant",
    "scientific_name": "Syngonium podophyllum 'Red Spot Tricolor'",
    "light_requirement": "medium"
@@ -17974,6 +19784,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Java Plum",
+   "scientific_name": "Syzygium cumini",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Brush cherry / Eugenia",
    "scientific_name": "Syzygium paniculatum",
    "light_requirement": "high"
@@ -18024,6 +19839,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Curtain Creeper",
+   "scientific_name": "Tarlmounia elliptica",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "English yew",
    "scientific_name": "Taxus baccata",
    "light_requirement": "high"
@@ -18034,8 +19854,18 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Snail Fern",
+   "scientific_name": "Tectaria gemmifera",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Yellow oxeye",
    "scientific_name": "Telekia speciosa",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Tonkin Jasmine",
+   "scientific_name": "Telosma cordata",
    "light_requirement": "high"
   },
   {
@@ -18054,13 +19884,23 @@
    "light_requirement": "high"
   },
   {
-   "common_name": "Shangri-La Philodendron",
-   "scientific_name": "Thaumatophyllum bipinnatifidum 'Shangri-La'",
+   "common_name": "Chestnut Vine",
+   "scientific_name": "Tetrastigma voinierianum",
    "light_requirement": "high"
   },
   {
-   "common_name": "Selloum Philodendron",
-   "scientific_name": "Thaumatophyllum selloum",
+   "common_name": "Tree Germander",
+   "scientific_name": "Teucrium fruticans",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Sweet Prayer Plant",
+   "scientific_name": "Thaumatococcus daniellii",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Shangri-La Philodendron",
+   "scientific_name": "Thaumatophyllum bipinnatifidum 'Shangri-La'",
    "light_requirement": "high"
   },
   {
@@ -18306,6 +20146,11 @@
   {
    "common_name": "Pink Quill",
    "scientific_name": "Tillandsia cyanea",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Anita Pink Quill",
+   "scientific_name": "Tillandsia cyanea 'Anita'",
    "light_requirement": "high"
   },
   {
@@ -18579,6 +20424,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Giloy",
+   "scientific_name": "Tinospora cordifolia",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Concave-leaf titanopsis",
    "scientific_name": "Titanopsis calcarea",
    "light_requirement": "very_high"
@@ -18629,6 +20479,16 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Star of Venice Star Jasmine",
+   "scientific_name": "Trachelospermum jasminoides 'Star of Venice'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Winter Ruby Star Jasmine",
+   "scientific_name": "Trachelospermum jasminoides 'Winter Ruby'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Windmill Palm",
    "scientific_name": "Trachycarpus fortunei",
    "light_requirement": "high"
@@ -18637,6 +20497,11 @@
    "common_name": "Dwarf Chusan Palm",
    "scientific_name": "Trachycarpus fortunei 'Wagnerianus'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Green Hill Spiderwort",
+   "scientific_name": "Tradescantia 'Green Hill'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Pale Puma Spiderwort",
@@ -18734,6 +20599,11 @@
    "light_requirement": "medium"
   },
   {
+   "common_name": "Violet Hill Inch Plant",
+   "scientific_name": "Tradescantia zebrina 'Violet Hill'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Lance's Mule-ear Orchid",
    "scientific_name": "Trichocentrum lanceanum",
    "light_requirement": "high"
@@ -18771,6 +20641,16 @@
   {
    "common_name": "Nasturtium",
    "scientific_name": "Tropaeolum majus",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Sweet Garlic",
+   "scientific_name": "Tulbaghia simmleri",
+   "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Society Garlic",
+   "scientific_name": "Tulbaghia violacea",
    "light_requirement": "high"
   },
   {
@@ -18954,6 +20834,11 @@
    "light_requirement": "high"
   },
   {
+   "common_name": "Star Dreams Verbena",
+   "scientific_name": "Verbena 'Star Dreams'",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Trailing verbena",
    "scientific_name": "Verbena tenuisecta",
    "light_requirement": "high"
@@ -18971,6 +20856,11 @@
   {
    "common_name": "Wizard of Ahhs Spike Speedwell",
    "scientific_name": "Veronica 'Wizard of Ahhs'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Variegated Anderson's Hebe",
+   "scientific_name": "Veronica × andersonii 'Variegata'",
    "light_requirement": "high"
   },
   {
@@ -19016,6 +20906,16 @@
   {
    "common_name": "Garden Pansy",
    "scientific_name": "Viola wittrockiana",
+   "light_requirement": "medium"
+  },
+  {
+   "common_name": "Five-Leaf Chaste Tree",
+   "scientific_name": "Vitex negundo",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Astrid Flaming Sword",
+   "scientific_name": "Vriesea 'Astrid'",
    "light_requirement": "medium"
   },
   {
@@ -19104,6 +21004,11 @@
    "light_requirement": "very_high"
   },
   {
+   "common_name": "Ashwagandha",
+   "scientific_name": "Withania somnifera",
+   "light_requirement": "high"
+  },
+  {
    "common_name": "Superb Wittrockia",
    "scientific_name": "Wittrockia superba",
    "light_requirement": "medium"
@@ -19117,6 +21022,11 @@
    "common_name": "Trident water jasmine / Wrightia",
    "scientific_name": "Wrightia religiosa",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Red Burst Cryptbergia",
+   "scientific_name": "x Biltanthus 'Red Burst'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Tree ivy",
@@ -19152,6 +21062,11 @@
    "common_name": "String of Coins / Silver Dollar Vine",
    "scientific_name": "Xerosicyos danguyi",
    "light_requirement": "very_high"
+  },
+  {
+   "common_name": "Jewel Yucca",
+   "scientific_name": "Yucca 'Jewel'",
+   "light_requirement": "high"
   },
   {
    "common_name": "Spanish Bayonet",
@@ -19244,8 +21159,18 @@
    "light_requirement": "low"
   },
   {
+   "common_name": "Captain Fresco Calla Lily",
+   "scientific_name": "Zantedeschia 'Captain Fresco'",
+   "light_requirement": "medium"
+  },
+  {
    "common_name": "Captain Rosette Calla Lily",
    "scientific_name": "Zantedeschia 'Captain Rosette'",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Crystal Blush Calla Lily",
+   "scientific_name": "Zantedeschia 'Crystal Blush'",
    "light_requirement": "high"
   },
   {
@@ -19262,6 +21187,11 @@
    "common_name": "Red Alert Calla Lily",
    "scientific_name": "Zantedeschia 'Red Alert'",
    "light_requirement": "high"
+  },
+  {
+   "common_name": "Zazu Calla Lily",
+   "scientific_name": "Zantedeschia 'Zazu'",
+   "light_requirement": "medium"
   },
   {
    "common_name": "Calla Lily",
@@ -19316,6 +21246,11 @@
   {
    "common_name": "Hybrid Zinnia",
    "scientific_name": "Zinnia marylandica",
+   "light_requirement": "high"
+  },
+  {
+   "common_name": "Profusion Cherry Zinnia",
+   "scientific_name": "Zinnia marylandica 'Profusion Cherry'",
    "light_requirement": "high"
   },
   {
