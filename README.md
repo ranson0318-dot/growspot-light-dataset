@@ -57,10 +57,10 @@ A machine-readable version is in [CITATION.cff](CITATION.cff).
 
 ## Corrections
 
-If a row looks wrong or a column is missing something you needed, open an issue here or write to growspotapp@gmail.com. Corrections go into the next snapshot and the DOI keeps pointing at the newest one.
+If a row looks wrong or a column is missing something you needed, open an issue here or write to hello@growspotpartners.com. Corrections go into the next snapshot and the DOI keeps pointing at the newest one.
 
 If you would rather have an answer for one spot than a file to analyse, the [free spot checker](https://growspotapp.com/spot-checker/) runs in the browser.
 
 ---
 
-Mirror built 2026-12-05 from the live files at https://growspotapp.com/data/. Licence: [CC BY 4.0](LICENSE).
+Mirror built 2026-12-07 from the live files at https://growspotapp.com/data/. Licence: [CC BY 4.0](LICENSE).
