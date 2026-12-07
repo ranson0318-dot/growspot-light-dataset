@@ -1,12 +1,12 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1419 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 141 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1444 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 141 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1419,
+  "rows": 1444,
   "publishers": 141,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
@@ -504,6 +504,15 @@
    "value_as_published": "set well back",
    "quote": "What a south or west window needs, or filtered light",
    "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bababerry.co",
+   "source_url": "https://bababerry.co/blogs/self-watering/kalanchoe-light-requirements",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "Not enough light for a kalanchoe",
+   "quote": "Its verdict on a north window, in its table of window directions; it suggests a grow light instead",
+   "read_on": "7 December 2026"
   },
   {
    "publisher": "bababerry.co",
@@ -1161,6 +1170,24 @@
    "value_as_published": "One to two hours of direct sunlight",
    "quote": "Acceptable in the winter months, as long as the plant does not get too warm",
    "read_on": "17 November 2026"
+  },
+  {
+   "publisher": "chive.com",
+   "source_url": "https://chive.com/blogs/plant-care/begonia",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "the highest humidity need of the four",
+   "quote": "Rex begonias, against angel-wing, polka-dot and wax begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "chive.com",
+   "source_url": "https://chive.com/blogs/plant-care/begonia",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "the highest humidity need of the four",
+   "quote": "Rex begonias, against angel-wing, polka-dot and wax begonias",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "chive.com",
@@ -2484,6 +2511,15 @@
    "value_as_published": "cooler temperatures (60s °F) to help prevent lanky growth",
    "quote": "For the stems",
    "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "extension.illinois.edu",
+   "source_url": "https://extension.illinois.edu/blogs/good-growing/2025-12-19-nontraditional-holiday-plant-kalanchoe",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "six weeks of minimum fourteen-hour nights",
+   "quote": "What it says initiates the blooms, the plant being short-day",
+   "read_on": "7 December 2026"
   },
   {
    "publisher": "extension.illinois.edu",
@@ -5683,6 +5719,42 @@
   {
    "publisher": "hgic.clemson.edu",
    "source_url": "https://hgic.clemson.edu/factsheet/begonia/",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "Their leaves will lose the dot pattern and eventually scorch if they are exposed to too much sun.",
+   "quote": "Angel-wing (cane) begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/begonia/",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "they can be grown in full sun as well",
+   "quote": "Wax begonias, outdoors, as well as in partial shade",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/begonia/",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "Their leaves will lose the dot pattern and eventually scorch if they are exposed to too much sun.",
+   "quote": "Angel-wing (cane) begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/begonia/",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "they can be grown in full sun as well",
+   "quote": "Wax begonias, outdoors, as well as in partial shade",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/begonia/",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-begonia-need/",
    "subject": "What it says a begonia needs",
    "value_as_published": "Their leaves will lose the dot pattern and eventually scorch if they are exposed to too much sun.",
@@ -6030,6 +6102,33 @@
    "value_as_published": "No number given",
    "quote": "\"During the winter months, protect plants from drafts and do not let their foliage touch windowpanes.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/kalanchoe/",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "a high light environment each morning",
+   "quote": "Where the plant goes back to each day if it spends late afternoons in a closet while its buds form",
+   "read_on": "7 December 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/kalanchoe/",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "bright indoor light levels",
+   "quote": "What it says a kalanchoe tolerates well, though it grows best in full sun",
+   "read_on": "7 December 2026"
+  },
+  {
+   "publisher": "hgic.clemson.edu",
+   "source_url": "https://hgic.clemson.edu/factsheet/kalanchoe/",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "spindly in low light conditions",
+   "quote": "How it says plants tend to grow when the light is short",
+   "read_on": "7 December 2026"
   },
   {
    "publisher": "hgic.clemson.edu",
@@ -9283,6 +9382,60 @@
   {
    "publisher": "longfield-gardens.com",
    "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "Rex begonias are sensitive to high light levels.",
+   "quote": "Rex begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "longfield-gardens.com",
+   "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "These plants do well a few feet back from a sunny window",
+   "quote": "Rex begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "longfield-gardens.com",
+   "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "they need the brightest indirect light you can provide",
+   "quote": "Cane begonias, to keep them flowering, with a little gentle morning sun",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "longfield-gardens.com",
+   "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "Rex begonias are sensitive to high light levels.",
+   "quote": "Rex begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "longfield-gardens.com",
+   "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "These plants do well a few feet back from a sunny window",
+   "quote": "Rex begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "longfield-gardens.com",
+   "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "they need the brightest indirect light you can provide",
+   "quote": "Cane begonias, to keep them flowering, with a little gentle morning sun",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "longfield-gardens.com",
+   "source_url": "https://www.longfield-gardens.com/blogs/begonia-care/how-much-light-do-begonias-need-indoors",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-begonia-need/",
    "subject": "What it says a begonia needs",
    "value_as_published": "Rex begonias are sensitive to high light levels.",
@@ -10317,6 +10470,24 @@
   },
   {
    "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/kalanchoe-blossfeldiana/",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "6 to 8 hours of bright light every day",
+   "quote": "What the plant should get to ensure blooming, on its page for the florist kalanchoe",
+   "read_on": "7 December 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/kalanchoe-blossfeldiana/",
+   "appears_on": "https://growspotapp.com/guides/kalanchoe-north-facing-window/",
+   "subject": "What it says a kalanchoe needs",
+   "value_as_published": "total darkness is required for 14 hours a day",
+   "quote": "In fall and winter, for at least 6 weeks, on the same page",
+   "read_on": "7 December 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
    "source_url": "https://plants.ces.ncsu.edu/plants/kalanchoe/",
    "appears_on": "https://growspotapp.com/guides/where-to-put-a-kalanchoe/",
    "subject": "What it says a kalanchoe needs",
@@ -10899,6 +11070,60 @@
    "value_as_published": "Partial shade",
    "quote": "Its position field",
    "read_on": "28 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/begonias/houseplants",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "Bright filtered light",
+   "quote": "Its aspect for begonias as houseplants",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/begonias/houseplants",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "high relative humidity (humid atmosphere)",
+   "quote": "Rex and rhizomatous begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/begonias/houseplants",
+   "appears_on": "https://growspotapp.com/guides/begonia-north-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "they need protection from direct sun to avoid scorching leaves",
+   "quote": "Cane begonias, which need good light for sturdy stems and flowers",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/begonias/houseplants",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "Bright filtered light",
+   "quote": "Its aspect for begonias as houseplants",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/begonias/houseplants",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "high relative humidity (humid atmosphere)",
+   "quote": "Rex and rhizomatous begonias",
+   "read_on": "23 November 2026"
+  },
+  {
+   "publisher": "rhs.org.uk",
+   "source_url": "https://www.rhs.org.uk/plants/begonias/houseplants",
+   "appears_on": "https://growspotapp.com/guides/begonia-south-facing-window/",
+   "subject": "What it says a begonia needs",
+   "value_as_published": "they need protection from direct sun to avoid scorching leaves",
+   "quote": "Cane begonias, which need good light for sturdy stems and flowers",
+   "read_on": "23 November 2026"
   },
   {
    "publisher": "rhs.org.uk",
