@@ -1,13 +1,13 @@
 {
  "_meta": {
   "dataset": "What the published sources actually say about indoor light",
-  "description": "1444 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 141 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
+  "description": "1459 figures and statements about houseplant light, humidity, temperature and airflow, transcribed one by one from 142 publishers — university extension services, botanical gardens, veterinary schools, poison centres, national laboratories and peer-reviewed papers. Units are left exactly as each source writes them and nothing is converted. Every row links to the page it was read on. The point of the collection is not agreement: the same plant is given a 40 °F floor by one extension service and 60 °F by another, and \"low light\" starts at 25, 75 or 100 foot-candles depending on who you ask.",
   "license_compilation": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — applies to this compilation: which sources were read, how the rows are structured, and the links.",
   "license_quotes": "Each quoted sentence remains the property of the publisher named in its row. Quotes are short excerpts reproduced for identification, each with a link to the original page.",
   "attribution": "GrowSpot — growspotapp.com",
   "source_page": "https://growspotapp.com/data/published-light-figures/",
-  "rows": 1444,
-  "publishers": 141,
+  "rows": 1459,
+  "publishers": 142,
   "fields": {
    "publisher": "Hostname of the publisher, www stripped",
    "source_url": "The exact page the sentence was read on",
@@ -19,6 +19,33 @@
   }
  },
  "figures": [
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/caring-for-frosty-fern/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "Early-morning or late-afternoon sunlight is ideal, but not both.",
+   "quote": "Text credited there to Gardenerdy.com",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/caring-for-frosty-fern/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "These plants prefer warm temperatures in the range of 75 to 85&ordm;F.",
+   "quote": "Text credited there to Gardenerdy.com",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/caring-for-frosty-fern/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "Under no circumstances should the temperature be allowed to fall below 50&ordm;F.",
+   "quote": "Text credited there to Gardenerdy.com",
+   "read_on": "10 December 2026"
+  },
   {
    "publisher": "adamsfarms.com",
    "source_url": "https://adamsfarms.com/gardentips/caring-for-lemon-cypress/",
@@ -36,6 +63,24 @@
    "value_as_published": "The houseplant requires six to eight hours of direct sun.",
    "quote": "As a houseplant",
    "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/growing-primrose-indoors/",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "They grow best at temperatures between 50 to 65 degrees Fahrenheit and don't much care for temperatures above 80 degrees.",
+   "quote": "Indoors; text credited there to TheSpruce.com",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "adamsfarms.com",
+   "source_url": "https://adamsfarms.com/gardentips/growing-primrose-indoors/",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "When grown indoors, primrose prefers brightly lit windowsills but should not be exposed to direct sunlight.",
+   "quote": "Indoors; text credited there to TheSpruce.com",
+   "read_on": "10 December 2026"
   },
   {
    "publisher": "ag.purdue.edu",
@@ -540,6 +585,24 @@
    "value_as_published": "several feet back from a north- or east-facing window",
    "quote": "Where that light level is found",
    "read_on": "22 November 2026"
+  },
+  {
+   "publisher": "bachmans.com",
+   "source_url": "https://bachmans.com/information/resource-hub/primrose-houseplant-care",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "Direct morning sunlight is great but avoid afternoon sun.",
+   "quote": "Indoors",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "bachmans.com",
+   "source_url": "https://bachmans.com/information/resource-hub/primrose-houseplant-care",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "Ideal temperatures for an indoor primrose are mid-60s during the day and mid-50s at night.",
+   "quote": "Indoors",
+   "read_on": "10 December 2026"
   },
   {
    "publisher": "backtotheroots.com",
@@ -4530,6 +4593,24 @@
   },
   {
    "publisher": "gardeningknowhow.com",
+   "source_url": "https://www.gardeningknowhow.com/ornamental/flowers/primrose/primrose-houseplant.htm",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "They grow best in temperatures between 50 and 65 F. (10-18 C.).",
+   "quote": "Indoors; it also says to stay below 80 F (27 C)",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "gardeningknowhow.com",
+   "source_url": "https://www.gardeningknowhow.com/ornamental/flowers/primrose/primrose-houseplant.htm",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "they will need bright direct or indirect light",
+   "quote": "Indoors",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "gardeningknowhow.com",
    "source_url": "https://www.gardeningknowhow.com/special/containers/when-to-bring-plants-indoors.htm",
    "appears_on": "https://growspotapp.com/guides/when-to-bring-plants-inside/",
    "subject": "The temperature it gives",
@@ -8472,6 +8553,24 @@
   },
   {
    "publisher": "ipm.missouri.edu",
+   "source_url": "https://ipm.missouri.edu/meg/2022/1/frostyFern-MW/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "Frosty ferns grow best in partial shade at about 65 to 70° F, at least 70% relative humidity",
+   "quote": "Indoors, winter; the plant is named there as Selaginella martensii",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "ipm.missouri.edu",
+   "source_url": "https://ipm.missouri.edu/meg/2022/1/frostyFern-MW/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "To further elevate the humidity, a frosty fern can be placed underneath a transparent dome.",
+   "quote": "Indoors, winter",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "ipm.missouri.edu",
    "source_url": "https://ipm.missouri.edu/meg/2025/10/overwinter-dt/",
    "appears_on": "https://growspotapp.com/guides/can-ornamental-peppers-be-grown-indoors/",
    "subject": "What it says an ornamental pepper needs",
@@ -10776,6 +10875,15 @@
   },
   {
    "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/primula-vulgaris/",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "Primrose prefers cool summers and will need protection from the hot afternoon sun in the southeast.",
+   "quote": "Outdoors, in the ground",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
    "source_url": "https://plants.ces.ncsu.edu/plants/schlumbergera-x-buckleyi/",
    "appears_on": "https://growspotapp.com/guides/how-much-light-does-a-christmas-cactus-need/",
    "subject": "What it says a Christmas cactus needs",
@@ -10800,6 +10908,24 @@
    "value_as_published": "Non-toxic, and then a step past it",
    "quote": "\"It is non-toxic and can be safely used in homes with pets or children.\"",
    "read_on": "30 August 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/selaginella-kraussiana/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "Direct sunlight will scorch the foliage. Dry air will result in brown or shriveled foliage.",
+   "quote": "The species, problems",
+   "read_on": "10 December 2026"
+  },
+  {
+   "publisher": "plants.ces.ncsu.edu",
+   "source_url": "https://plants.ces.ncsu.edu/plants/selaginella-kraussiana/",
+   "appears_on": "https://growspotapp.com/guides/frosty-fern-care-indoors/",
+   "subject": "What it says a frosty fern needs",
+   "value_as_published": "High humidity and indirect lighting are a must for your plant to flourish, with tropical conditions being ideal.",
+   "quote": "The species, as a houseplant",
+   "read_on": "10 December 2026"
   },
   {
    "publisher": "plants.ces.ncsu.edu",
@@ -12699,6 +12825,15 @@
    "value_as_published": "Situate your plant away from radiators, woodstoves and hot air vents to avoid drying.",
    "quote": "Indoors",
    "read_on": "27 November 2026"
+  },
+  {
+   "publisher": "whiteflowerfarm.com",
+   "source_url": "https://www.whiteflowerfarm.com/blogs/growing-guides/how-to-grow-primula-plants-indoors",
+   "appears_on": "https://growspotapp.com/guides/can-primroses-be-kept-indoors/",
+   "subject": "What it says a primrose needs",
+   "value_as_published": "Plants grow best at a temperature between 55–70°F. The blooms last longer at the cooler end of this range.",
+   "quote": "German primrose, Primula obconica, indoors",
+   "read_on": "10 December 2026"
   },
   {
    "publisher": "yardandgarden.extension.iastate.edu",
