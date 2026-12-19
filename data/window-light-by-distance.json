@@ -1,0 +1,118 @@
+{
+ "name": "How fast does window light fade across a room? Light measured with a phone, by distance from the window",
+ "snapshot": "2026-12-19",
+ "license": "CC BY 4.0",
+ "creator": "GrowSpot (growspotapp.com)",
+ "url": "https://growspotapp.com/data/window-light-by-distance/",
+ "method": {
+  "measured": "Only light measured at the spot: the phone's light sensor, or the front camera under a sheet of white paper, with the phone laid down where the plant goes. The app's estimates are left out.",
+  "scope": "Indoors, natural light, morning to afternoon. Readings outdoors, on balconies, under grow lights, or in the evening and at night are left out.",
+  "distance": "The distance stored with each reading, in half-metre steps. 2.5 and 3 m are pooled, and so are 3.5 to 5 m.",
+  "unit": "One spot per distance: the median of that spot's readings at that distance. The quartiles are across spots.",
+  "privacy": "Aggregates only. No location, city or country is used. Every distance has at least 30 people."
+ },
+ "totals": {
+  "spots": 1161,
+  "people": 875,
+  "readings": 1271,
+  "first_reading": "2026-08-05",
+  "last_reading": "2026-12-18"
+ },
+ "columns": {
+  "median_vs_window_pct": "median_lux / the median at the window, one decimal",
+  "spots_measured_in_december": "Spots whose latest reading at that distance was made in December 2026"
+ },
+ "rows": [
+  {
+   "distance_from_window": "At the window",
+   "spots": 242,
+   "people": 210,
+   "readings": 257,
+   "p25_lux": 377,
+   "median_lux": 1039,
+   "p75_lux": 2473,
+   "median_vs_window_pct": 100,
+   "spots_measured_in_december": 128,
+   "first_reading": "2026-08-28",
+   "last_reading": "2026-12-18"
+  },
+  {
+   "distance_from_window": "0.5 m back",
+   "spots": 161,
+   "people": 142,
+   "readings": 170,
+   "p25_lux": 197,
+   "median_lux": 601,
+   "p75_lux": 1577,
+   "median_vs_window_pct": 57.8,
+   "spots_measured_in_december": 88,
+   "first_reading": "2026-08-27",
+   "last_reading": "2026-12-18"
+  },
+  {
+   "distance_from_window": "1 m back",
+   "spots": 314,
+   "people": 266,
+   "readings": 341,
+   "p25_lux": 137,
+   "median_lux": 408,
+   "p75_lux": 1198,
+   "median_vs_window_pct": 39.3,
+   "spots_measured_in_december": 164,
+   "first_reading": "2026-08-20",
+   "last_reading": "2026-12-18"
+  },
+  {
+   "distance_from_window": "1.5 m back",
+   "spots": 71,
+   "people": 68,
+   "readings": 83,
+   "p25_lux": 117,
+   "median_lux": 337,
+   "p75_lux": 897,
+   "median_vs_window_pct": 32.4,
+   "spots_measured_in_december": 42,
+   "first_reading": "2026-08-15",
+   "last_reading": "2026-12-17"
+  },
+  {
+   "distance_from_window": "2 m back",
+   "spots": 105,
+   "people": 89,
+   "readings": 120,
+   "p25_lux": 46,
+   "median_lux": 176,
+   "p75_lux": 540,
+   "median_vs_window_pct": 16.9,
+   "spots_measured_in_december": 65,
+   "first_reading": "2026-08-05",
+   "last_reading": "2026-12-18"
+  },
+  {
+   "distance_from_window": "2.5–3 m back",
+   "spots": 123,
+   "people": 112,
+   "readings": 135,
+   "p25_lux": 76,
+   "median_lux": 180,
+   "p75_lux": 543,
+   "median_vs_window_pct": 17.3,
+   "spots_measured_in_december": 71,
+   "first_reading": "2026-09-04",
+   "last_reading": "2026-12-18"
+  },
+  {
+   "distance_from_window": "3.5–5 m back",
+   "spots": 152,
+   "people": 135,
+   "readings": 165,
+   "p25_lux": 72,
+   "median_lux": 165,
+   "p75_lux": 549,
+   "median_vs_window_pct": 15.9,
+   "spots_measured_in_december": 94,
+   "first_reading": "2026-08-28",
+   "last_reading": "2026-12-18"
+  }
+ ]
+}

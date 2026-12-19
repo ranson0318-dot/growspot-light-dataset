@@ -25,3 +25,6 @@ identifiers:
   - type: url
     value: "https://growspotapp.com/data/houseplants-in-too-little-light/"
     description: "Houseplants in too little light"
+  - type: url
+    value: "https://growspotapp.com/data/window-light-by-distance/"
+    description: "Window light by distance"

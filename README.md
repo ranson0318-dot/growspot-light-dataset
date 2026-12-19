@@ -1,6 +1,6 @@
 # GrowSpot light datasets
 
-Five open datasets about indoor light for houseplants, mirrored from [growspotapp.com/data/](https://growspotapp.com/data/). Each file is released under Creative Commons Attribution 4.0, so you can reprint it or build on it, commercially or not, as long as the attribution line travels with the file.
+Six open datasets about indoor light for houseplants, mirrored from [growspotapp.com/data/](https://growspotapp.com/data/). Each file is released under Creative Commons Attribution 4.0, so you can reprint it or build on it, commercially or not, as long as the attribution line travels with the file.
 
 This repository is a mirror. The dataset pages on growspotapp.com are the canonical home, the DOIs point at the newest version, and corrections go in there first.
 
@@ -11,6 +11,7 @@ This repository is a mirror. The dataset pages on growspotapp.com are the canoni
 | [`published-light-figures.csv`](data/published-light-figures.csv) · [`.json`](data/published-light-figures.json) | 1,465 rows | last changed 2026-12-11 | [growspotapp.com/data/published-light-figures/](https://growspotapp.com/data/published-light-figures/) | [10.5281/zenodo.22172762](https://doi.org/10.5281/zenodo.22172762) |
 | [`winter-window-light-index.csv`](data/winter-window-light-index.csv) · [`.json`](data/winter-window-light-index.json) | 50 rows | last changed 2026-10-15 | [growspotapp.com/data/winter-window-light-index/](https://growspotapp.com/data/winter-window-light-index/) | no DOI yet |
 | [`houseplants-in-too-little-light.csv`](data/houseplants-in-too-little-light.csv) · [`.json`](data/houseplants-in-too-little-light.json) | 8 rows | 2026-12-19 | [growspotapp.com/data/houseplants-in-too-little-light/](https://growspotapp.com/data/houseplants-in-too-little-light/) | no DOI yet |
+| [`window-light-by-distance.csv`](data/window-light-by-distance.csv) · [`.json`](data/window-light-by-distance.json) | 7 rows summarising 1,271 readings | 2026-12-19 | [growspotapp.com/data/window-light-by-distance/](https://growspotapp.com/data/window-light-by-distance/) | no DOI yet |
 
 Every CSV starts with a comment line that repeats its snapshot date, licence and attribution, so the provenance stays with the file when it is copied on its own.
 
@@ -46,6 +47,12 @@ How often a houseplant's spot, measured with a phone, came out too dim for that 
 
 Notes on what the file does not cover, and the column glossary, live on the dataset page: https://growspotapp.com/data/houseplants-in-too-little-light/
 
+### Window light by distance
+
+Daylight readings taken with a phone at indoor spots, grouped by how far the spot was from the window, from the glass to five metres back: the median and the middle half at each distance, with counts of spots, people and readings. Aggregates only; no location is used.
+
+Notes on what the file does not cover, and the column glossary, live on the dataset page: https://growspotapp.com/data/window-light-by-distance/
+
 ## One caveat before reusing the published-figures file
 
 The compilation is ours to license. The quoted sentences in it are not: each remains the property of the publisher named in its row, so keep the `source_url` column with the file when you redistribute it.
@@ -59,6 +66,7 @@ GrowSpot (2026). Indoor light datasets for houseplants. growspotapp.com/data/
   What the published sources say about indoor light: https://doi.org/10.5281/zenodo.22172762
   Winter Window Light Index: https://growspotapp.com/data/winter-window-light-index/
   Houseplants in too little light: https://growspotapp.com/data/houseplants-in-too-little-light/
+  Window light by distance: https://growspotapp.com/data/window-light-by-distance/
 ```
 
 A machine-readable version is in [CITATION.cff](CITATION.cff).
