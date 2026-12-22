@@ -7,15 +7,15 @@ This repository is a mirror. The dataset pages on growspotapp.com are the canoni
 | File | Rows | Snapshot | Dataset page | DOI |
 |---|---|---|---|---|
 | [`indoor-light-measurements.csv`](data/indoor-light-measurements.csv) · [`.json`](data/indoor-light-measurements.json) | 4 rows summarising 159 readings | 2026-10-03 | [growspotapp.com/data/indoor-light-measurements/](https://growspotapp.com/data/indoor-light-measurements/) | [10.5281/zenodo.22023336](https://doi.org/10.5281/zenodo.22023336) |
-| [`species-light-levels.csv`](data/species-light-levels.csv) · [`.json`](data/species-light-levels.json) | one row per species | 2026-12-18 | [growspotapp.com/data/species-light-levels/](https://growspotapp.com/data/species-light-levels/) | [10.5281/zenodo.22023336](https://doi.org/10.5281/zenodo.22023336) |
+| [`species-light-levels.csv`](data/species-light-levels.csv) · [`.json`](data/species-light-levels.json) | one row per species | 2026-12-22 | [growspotapp.com/data/species-light-levels/](https://growspotapp.com/data/species-light-levels/) | [10.5281/zenodo.22023336](https://doi.org/10.5281/zenodo.22023336) |
 | [`published-light-figures.csv`](data/published-light-figures.csv) · [`.json`](data/published-light-figures.json) | 1,465 rows | last changed 2026-12-11 | [growspotapp.com/data/published-light-figures/](https://growspotapp.com/data/published-light-figures/) | [10.5281/zenodo.22172762](https://doi.org/10.5281/zenodo.22172762) |
 | [`winter-window-light-index.csv`](data/winter-window-light-index.csv) · [`.json`](data/winter-window-light-index.json) | 50 rows | last changed 2026-10-15 | [growspotapp.com/data/winter-window-light-index/](https://growspotapp.com/data/winter-window-light-index/) | no DOI yet |
-| [`houseplants-in-too-little-light.csv`](data/houseplants-in-too-little-light.csv) · [`.json`](data/houseplants-in-too-little-light.json) | 8 rows | 2026-12-19 | [growspotapp.com/data/houseplants-in-too-little-light/](https://growspotapp.com/data/houseplants-in-too-little-light/) | no DOI yet |
-| [`window-light-by-distance.csv`](data/window-light-by-distance.csv) · [`.json`](data/window-light-by-distance.json) | 7 rows summarising 1,271 readings | 2026-12-19 | [growspotapp.com/data/window-light-by-distance/](https://growspotapp.com/data/window-light-by-distance/) | no DOI yet |
+| [`houseplants-in-too-little-light.csv`](data/houseplants-in-too-little-light.csv) · [`.json`](data/houseplants-in-too-little-light.json) | 6 rows | 2026-12-22 | [growspotapp.com/data/houseplants-in-too-little-light/](https://growspotapp.com/data/houseplants-in-too-little-light/) | no DOI yet |
+| [`window-light-by-distance.csv`](data/window-light-by-distance.csv) · [`.json`](data/window-light-by-distance.json) | 7 rows summarising 720 readings | 2026-12-22 | [growspotapp.com/data/window-light-by-distance/](https://growspotapp.com/data/window-light-by-distance/) | no DOI yet |
 
 Every CSV starts with a comment line that repeats its snapshot date, licence and attribution, so the provenance stays with the file when it is copied on its own.
 
-## The three datasets
+## The datasets
 
 ### Indoor light measurements
 
@@ -43,13 +43,13 @@ Notes on what the file does not cover, and the column glossary, live on the data
 
 ### Houseplants in too little light
 
-How often a houseplant's spot, measured with a phone, came out too dim for that kind of plant: all plants together, then each houseplant checked by at least 30 people, with a comparison row for spots whose light was only estimated. Aggregates only; no location is used.
+How often an indoor plant's spot, measured with a phone in daylight, came out too dim for that kind of plant: all plants together, then split by how much light a plant needs, with a comparison row for spots whose light was only estimated and one for the readings left out. Balconies, outdoor spots and spots under a grow light are left out, and so are readings taken before the app knew the weather there; the first snapshot (2026-12-19) still counted all of these. Aggregates only; no location is used.
 
 Notes on what the file does not cover, and the column glossary, live on the dataset page: https://growspotapp.com/data/houseplants-in-too-little-light/
 
 ### Window light by distance
 
-Daylight readings taken with a phone at indoor spots, grouped by how far the spot was from the window, from the glass to five metres back: the median and the middle half at each distance, with counts of spots, people and readings. Aggregates only; no location is used.
+Daylight readings taken with a phone at indoor spots, grouped by how far the spot was from the window, from the glass to five metres back: the median and the middle half at each distance, with counts of spots, people and readings. Readings taken before the app knew the local weather are left out; the first snapshot (2026-12-19) still counted them. Aggregates only; no location is used.
 
 Notes on what the file does not cover, and the column glossary, live on the dataset page: https://growspotapp.com/data/window-light-by-distance/
 
@@ -79,4 +79,4 @@ If you would rather have an answer for one spot than a file to analyse, the [fre
 
 ---
 
-Mirror built 2026-12-19 from the live files at https://growspotapp.com/data/. Licence: [CC BY 4.0](LICENSE).
+Mirror built 2026-12-22 from the live files at https://growspotapp.com/data/. Licence: [CC BY 4.0](LICENSE).

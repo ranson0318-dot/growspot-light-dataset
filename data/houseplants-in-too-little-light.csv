@@ -1,10 +1,8 @@
-# GrowSpot houseplants in too little light — snapshot 2026-12-19 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com/data/houseplants-in-too-little-light/
-group,scientific_name,light,plants,people,too_dim,not_ideal,right,too_bright,too_dim_pct,not_ideal_pct,right_pct,too_bright_pct,checks_in_december,first_check,last_check
-All plants,,measured,1766,835,643,480,594,49,36.4,27.2,33.6,2.8,1074,2026-07-13,2026-12-18
-Poinsettia,Euphorbia pulcherrima,measured,31,31,20,5,6,0,64.5,16.1,19.4,0,28,2026-11-29,2026-12-17
-Monstera,Monstera deliciosa,measured,94,87,41,20,32,1,43.6,21.3,34,1.1,47,2026-08-15,2026-12-17
-Variegated snake plant,Dracaena trifasciata 'Laurentii',measured,35,35,15,8,11,1,42.9,22.9,31.4,2.9,22,2026-09-10,2026-12-17
-Golden pothos,Epipremnum aureum,measured,63,61,14,17,27,5,22.2,27,42.9,7.9,43,2026-08-31,2026-12-18
-ZZ plant,Zamioculcas zamiifolia,measured,52,50,10,16,25,1,19.2,30.8,48.1,1.9,20,2026-09-10,2026-12-17
-Peace lily,Spathiphyllum wallisii,measured,64,59,12,19,31,2,18.8,29.7,48.4,3.1,33,2026-09-10,2026-12-17
-All plants,,estimated,6009,2519,1294,1867,2654,194,21.5,31.1,44.2,3.2,4077,2026-06-18,2026-12-19
+# GrowSpot houseplants in too little light — snapshot 2026-12-22 — plants indoors in daylight — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com/data/houseplants-in-too-little-light/
+group,light_need,light,plants,people,too_dim,not_ideal,right,too_bright,too_dim_pct,not_ideal_pct,right_pct,too_bright_pct,checks_in_december,first_check,last_check
+All plants,all,measured,415,183,209,105,100,1,50.4,25.3,24.1,0.2,235,2026-08-27,2026-12-21
+High-light plants,high,measured,123,84,93,21,9,0,75.6,17.1,7.3,0,74,2026-08-27,2026-12-21
+Medium-light plants,medium,measured,201,117,98,49,53,1,48.8,24.4,26.4,0.5,119,2026-08-28,2026-12-21
+Low-light plants,low,measured,91,67,18,35,38,0,19.8,38.5,41.8,0,42,2026-08-28,2026-12-21
+All plants,all,estimated,5314,2280,1371,1684,2248,11,25.8,31.7,42.3,0.2,3344,2026-07-13,2026-12-22
+All plants,all,early,381,272,249,86,45,1,65.4,22.6,11.8,0.3,221,2026-08-15,2026-12-21

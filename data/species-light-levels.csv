@@ -1,4 +1,4 @@
-# GrowSpot species light levels — snapshot 2026-12-18 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com
+# GrowSpot species light levels — snapshot 2026-12-22 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com
 common_name,scientific_name,light_requirement
 Glossy Abelia,Abelia chinensis 'Variegata',high
 Baby Bubba Okra,Abelmoschus esculentus 'Baby Bubba',very_high
@@ -138,6 +138,7 @@ Snow Ripple African Lily,Agapanthus 'Snow Ripple',high
 Twister African Lily,Agapanthus 'Twister',high
 White Pixie African Lily,Agapanthus 'White Pixie',high
 African Lily,Agapanthus africanus,high
+Bell Agapanthus,Agapanthus campanulatus,high
 Lily of the Nile,Agapanthus praecox,high
 Queen Mum African Lily,Agapanthus praecox 'Queen Mum',high
 Zambezi African Lily,Agapanthus praecox 'Zambezi',high
@@ -172,11 +173,13 @@ Smallflower Agave,Agave parviflora,very_high
 Mescal agave,Agave potatorum,very_high
 Kissho Kan Butterfly Agave,Agave potatorum 'Kissho Kan',very_high
 Giant Agave,Agave salmiana,very_high
+Sisal Agave,Agave sisalana,very_high
 Hedgehog Agave,Agave stricta,very_high
 Blue Agave,Agave tequilana,very_high
 Titanota agave,Agave titanota,very_high
 Queen Victoria agave,Agave victoriae-reginae,very_high
 Octopus agave,Agave vilmoriniana,very_high
+Dwarf Caribbean Agave,Agave vivipara,very_high
 Vicious Agave,Agave xylonacantha,very_high
 Floss Flower,Ageratum houstonianum,very_high
 Chinese Perfume Plant,Aglaia odorata,medium
@@ -334,7 +337,6 @@ Variegated Dwarf Taro,Alocasia gageana 'Aurea Variegata',high
 Dwarf Elephant Ear / California,Alocasia gageana 'Aurea',medium
 Alocasia heterophylla,Alocasia heterophylla,high
 Infernalis Alocasia (Black Magic),Alocasia infernalis,medium
-Alocasia Jacklyn,Alocasia jacklyn,high
 Purple Sword Alocasia,Alocasia lauterbachiana,medium
 Tiger Taro,Alocasia longiloba,medium
 Elephant Ear Alocasia,Alocasia macrorrhizos,high
@@ -435,6 +437,7 @@ Purple Knight Alternanthera,Alternanthera brasiliana 'Purple Knight',high
 Ruby Leaf Alternanthera,Alternanthera dentata,high
 Joseph's coat,Alternanthera ficoidea,high
 Party Time Alternanthera,Alternanthera ficoidea 'Party Time',high
+Scarlet Temple,Alternanthera reineckii,very_high
 Purple Amaranth,Amaranthus cruentus,high
 Smooth amaranth,Amaranthus hybridus,high
 Redroot Pigweed,Amaranthus retroflexus,high
@@ -504,6 +507,7 @@ Zizou Anthurium,Anthurium andraeanum 'Zizou',medium
 Baker's Anthurium,Anthurium bakeri,medium
 Anthurium Balaoanum,Anthurium balaoanum,medium
 Anthurium beauticalyx,Anthurium beauticalyx,medium
+Anthurium,Anthurium bonplandii,medium
 Anthurium Clarinervium,Anthurium clarinervium,medium
 Anthurium Crystallinum,Anthurium crystallinum,medium
 Forget's Anthurium,Anthurium forgetii,medium
@@ -624,6 +628,7 @@ Brahmi,Bacopa monnieri,high
 Hedge bamboo,Bambusa multiplex,high
 Alphonse Karr Bamboo,Bambusa multiplex 'Alphonse Karr',high
 Punting Pole Bamboo,Bambusa tuldoides,high
+Common Bamboo,Bambusa vulgaris,high
 Coral Creeper,Barleria repens,high
 Indian oak,Barringtonia acutangula,high
 Malabar Spinach,Basella alba,high
@@ -705,6 +710,7 @@ Luzern Angel Wing Begonia,Begonia maculata 'Luzern',medium
 Cuff Begonia,Begonia manicata,medium
 Iron Cross Begonia,Begonia masoniana,medium
 Metallic leaf begonia,Begonia metallica,medium
+Begonia pustulata,Begonia pustulata,medium
 Rex Begonia,Begonia rex,medium
 Ballet Rex Begonia,Begonia rex 'Ballet',medium
 Escargot Begonia,Begonia rex 'Escargot',medium
@@ -718,6 +724,8 @@ Red Robin Rex Begonia,Begonia rex 'Red Robin',medium
 Tie Dye Rex Begonia,Begonia rex 'Tie Dye',medium
 Tornado Rex Begonia,Begonia rex 'Tornado',medium
 Yamileth Rex Begonia,Begonia rex 'Yamileth',medium
+Jive Rex Begonia,Begonia rex-cultorum 'Jive',medium
+Silver Swirl Rex Begonia,Begonia rex-cultorum 'Silver Swirl',medium
 Wax begonia,Begonia semperflorens,medium
 Pink Spotted Begonia,Begonia serratipetala,medium
 Sun Changing Begonia,Begonia solimutata,medium
@@ -766,6 +774,7 @@ Mexican Blue Palm,Brahea armata,very_high
 Brazilian Prickly Pear,Brasiliopuntia brasiliensis,very_high
 Lady of the Night,Brassavola nodosa,high
 Rex Spider Orchid,Brassia 'Rex',medium
+Octopus Tree,Brassia actinophylla,high
 Tailed Spider Orchid,Brassia caudata,medium
 Giroud's Spider Orchid,Brassia gireoudiana,medium
 Spider Orchid,Brassia verrucosa,medium
@@ -914,6 +923,7 @@ Ice Dance Japanese Sedge,Carex 'Ice Dance',medium
 Leatherleaf sedge,Carex buchananii,high
 New Zealand Hair Sedge,Carex comans,high
 Frosted Curls Sedge,Carex comans 'Frosted Curls',high
+Variegated Japanese Sedge,Carex morrowii 'Variegata',medium
 Japanese Sedge,Carex oshimensis,medium
 Evercream Japanese Sedge,Carex oshimensis 'Evercream',medium
 Everest Japanese Sedge,Carex oshimensis 'Everest',medium
@@ -927,6 +937,7 @@ Natal Plum,Carissa macrocarpa,high
 Panama Hat Plant,Carludovica palmata,medium
 Fukien tea,Carmona retusa,high
 Korean hornbeam,Carpinus turczaninowii,high
+Hottentot Fig,Carpobrotus edulis,very_high
 Bluebeard,Caryopteris × clandonensis,high
 Lil Miss Sunshine Bluebeard,Caryopteris x clandonensis 'Janice',high
 Fishtail Palm,Caryota mitis,medium
@@ -1064,6 +1075,7 @@ Arabian Wax Cissus,Cissus rotundifolia,medium
 Season Vine,Cissus sicyoides,high
 Miniature Grape Ivy,Cissus striata,medium
 Princess Vine,Cissus verticillata,medium
+Red Centre Lime,Citrus 'Red Centre',very_high
 Chinotto Orange,Citrus × aurantium 'Chinotto',very_high
 Limequat,Citrus × floridana,very_high
 Yuzu,Citrus × junos,very_high
@@ -1084,6 +1096,7 @@ Lemon tree,Citrus limon,very_high
 Eureka Lemon,Citrus limon 'Eureka',very_high
 Four Seasons Lemon,Citrus limon 'Lunario',very_high
 Meyer Lemon,Citrus limon 'Meyer',very_high
+Pavlovsky Lemon,Citrus limon 'Pavlovsky',very_high
 Ponderosa Lemon,Citrus limon 'Ponderosa',very_high
 Variegated Pink Lemon,Citrus limon 'Variegated Eureka',very_high
 Pink Lemonade Lemon,Citrus limon 'Variegated Pink',very_high
@@ -1608,6 +1621,8 @@ DC XL Venus Flytrap,Dionaea muscipula 'DC XL',very_high
 Maroon Monster Venus Flytrap,Dionaea muscipula 'FTS Maroon Monster',very_high
 Red Piranha Venus Flytrap,Dionaea muscipula 'Red Piranha',very_high
 Virgin's Palm,Dioon edule,high
+Water Yam,Dioscorea alata,high
+Air Potato,Dioscorea bulbifera,high
 Elephant's foot,Dioscorea elephantipes,high
 Mexican Yam,Dioscorea mexicana,high
 Sticky Monkey Flower,Diplacus aurantiacus,very_high
@@ -1616,6 +1631,7 @@ Almendro,Dipteryx oleifera,high
 Red Disa,Disa uniflora,medium
 Bengal Dischidia,Dischidia bengalensis,medium
 Imbricata Dischidia,Dischidia imbricata,high
+Bag Plant,Dischidia major,high
 Button Orchid / Dischidia,Dischidia nummularia,medium
 Geri Dischidia,Dischidia oiantha,medium
 Variegated Dischidia Oiantha,Dischidia oiantha 'Variegata',medium
@@ -1711,30 +1727,30 @@ Snake plant,Dracaena trifasciata,low
 Bantel's Sensation Snake Plant,Dracaena trifasciata 'Bantel's Sensation',low
 Black Coral Snake Plant,Dracaena trifasciata 'Black Coral',low
 Black Diamond Snake Plant,Dracaena trifasciata 'Black Diamond',low
-Black Gold Hahnii Snake Plant,Dracaena trifasciata 'Black Gold Hahnii',medium
+Black Gold Hahnii Snake Plant,Dracaena trifasciata 'Black Gold Hahnii',low
 Black Gold Snake Plant,Dracaena trifasciata 'Black Gold',low
-Black Birds Nest Snake Plant,Dracaena trifasciata 'Black Hahnii',medium
+Black Birds Nest Snake Plant,Dracaena trifasciata 'Black Hahnii',low
 Black Jack Snake Plant,Dracaena trifasciata 'Black Jack',low
 Black Robusta Snake Plant,Dracaena trifasciata 'Black Robusta',low
-Ceylanica Snake Plant,Dracaena trifasciata 'Ceylanica',high
+Ceylanica Snake Plant,Dracaena trifasciata 'Ceylanica',low
 Fernwood Snake Plant (Fernwood Mikado),Dracaena trifasciata 'Fernwood',low
 Futura Robusta Snake Plant,Dracaena trifasciata 'Futura Robusta',low
-Dwarf Snake Plant,Dracaena trifasciata 'Futura Superba',medium
-Gold Flame Snake Plant,Dracaena trifasciata 'Gold Flame',medium
+Dwarf Snake Plant,Dracaena trifasciata 'Futura Superba',low
+Gold Flame Snake Plant,Dracaena trifasciata 'Gold Flame',low
 Golden Flame Snake Plant,Dracaena trifasciata 'Golden Flame',low
 Golden Hahnii Snake Plant,Dracaena trifasciata 'Golden Hahnii',low
-Golden Bird's Nest Sansevieria,Dracaena trifasciata 'Hahnii Golden',high
-Bird's Nest Sansevieria,Dracaena trifasciata 'Hahnii Marginata',medium
+Golden Bird's Nest Sansevieria,Dracaena trifasciata 'Hahnii Golden',low
+Bird's Nest Sansevieria,Dracaena trifasciata 'Hahnii Marginata',low
 Bird's Nest Snake Plant,Dracaena trifasciata 'Hahnii',low
-Margined Bird's Nest Snake Plant,Dracaena trifasciata 'Hahnii' 'Marginata',medium
-Jade Bird's Nest Sansevieria,Dracaena trifasciata 'Jade Hahnii',medium
-Variegated Snake Plant,Dracaena trifasciata 'Laurentii',medium
+Margined Bird's Nest Snake Plant,Dracaena trifasciata 'Hahnii' 'Marginata',low
+Jade Bird's Nest Sansevieria,Dracaena trifasciata 'Jade Hahnii',low
+Variegated Snake Plant,Dracaena trifasciata 'Laurentii',low
 Moonshine Snake Plant,Dracaena trifasciata 'Moonshine',low
 Night Owl Snake Plant,Dracaena trifasciata 'Night Owl',low
 Sayuri Snake Plant,Dracaena trifasciata 'Sayuri',low
 Silver Mist Snake Plant,Dracaena trifasciata 'Silver Mist',low
 Starlight Snake Plant,Dracaena trifasciata 'Starlight',low
-Tiara Snake Plant,Dracaena trifasciata 'Tiara',high
+Tiara Snake Plant,Dracaena trifasciata 'Tiara',low
 Tough Lady Snake Plant,Dracaena trifasciata 'Tough Lady',low
 Twisted Sister Snake Plant,Dracaena trifasciata 'Twist',low
 Whitney Snake Plant,Dracaena trifasciata 'Whitney',low
@@ -1745,7 +1761,9 @@ Metal Leaf Sansevieria,Dracaena zebra,high
 Vampire Orchid,Dracula vampira,low
 Sea Squill,Drimia maritima,very_high
 Numidian Squill,Drimia numidica,high
+Drimiopsis botryoides,Drimiopsis botryoides,high
 Ledebouria,Drimiopsis maculata,high
+Dewflower,Drosanthemum speciosum,very_high
 Sticky sundew,Drosera adelae,medium
 African sundew,Drosera aliciae,very_high
 English Sundew,Drosera anglica,very_high
@@ -1803,6 +1821,7 @@ Lime n' Chile Echeveria,Echeveria 'Lime n' Chile',very_high
 Lola Echeveria,Echeveria 'Lola',very_high
 Echeveria Madiba,Echeveria 'Madiba',very_high
 Melaco Echeveria,Echeveria 'Melaco',very_high
+Echeveria Mira,Echeveria 'Mira',very_high
 Neon Breakers,Echeveria 'Neon Breakers',very_high
 New Black Echeveria,Echeveria 'New Black',very_high
 Perle von Nurnberg Echeveria,Echeveria 'Perle von Nurnberg',very_high
@@ -2005,6 +2024,7 @@ Pincushion Euphorbia,Euphorbia ferox,very_high
 Medusa's Head,Euphorbia flanaganii,very_high
 Francois' Euphorbia,Euphorbia francoisii,medium
 Scarlet Plume,Euphorbia fulgens,high
+Green Globe Spurge,Euphorbia globosa,very_high
 Gorgon's Head,Euphorbia gorgonis,very_high
 Glamour Euphorbia,Euphorbia graminea 'Glamour',high
 Cow's Horn,Euphorbia grandicornis,high
@@ -2188,6 +2208,7 @@ String of Frogs / Oakleaf Creeping Fig,Ficus pumila 'Quercifolia',medium
 Variegated creeping fig,Ficus pumila 'Snowflake',medium
 White Sunny Creeping Fig,Ficus pumila 'White Sunny',medium
 Spotted Creeping Fig,Ficus punctata,medium
+Goolar Fig,Ficus racemosa,high
 Sacred Fig,Ficus religiosa,high
 Tiger bark ficus / Taiwan ficus,Ficus retusa,high
 Variegated Ginseng Fig,Ficus retusa 'Compacta Variegata',high
@@ -2227,6 +2248,7 @@ Superba Nerve Plant,Fittonia albivenis 'Superba',medium
 White Anne nerve plant,Fittonia albivenis 'White Anne',medium
 White Star Nerve Plant,Fittonia albivenis 'White Star',medium
 White Tiger Nerve Plant,Fittonia albivenis 'White Tiger',medium
+Governor's Plum,Flacourtia indica,high
 Bronze Fennel,Foeniculum vulgare 'Purpureum',very_high
 Mara des Bois Strawberry,Fragaria × ananassa 'Mara des Bois',high
 Ozark Beauty Strawberry,Fragaria × ananassa 'Ozark Beauty',high
@@ -2264,7 +2286,9 @@ Trailing fuchsia,Fuchsia x hybrida,medium
 Mauritius hemp,Furcraea foetida,high
 Fique,Furcraea hexapetala,very_high
 Bauer's Galeandra,Galeandra baueri,high
+African mangosteen,Garcinia livingstonei,high
 Mangosteen,Garcinia mangostana,medium
+Fukugi Tree,Garcinia subelliptica,high
 Hawaiian gardenia,Gardenia brighamii,high
 Gardenia,Gardenia jasminoides,high
 August Beauty Gardenia,Gardenia jasminoides 'August Beauty',high
@@ -2290,12 +2314,14 @@ Kouga Gasteria,Gasteria glomerata,medium
 Shiny Gasteria,Gasteria nitida,medium
 Cow's Tongue,Gasteria obliqua,very_high
 Pillans' Gasteria,Gasteria pillansii,medium
+Gasteria,Gasteria pulchra,very_high
 Slipper Gastrochilus,Gastrochilus calceolaris,medium
 Prickly Heath,Gaultheria mucronata,high
 Wintergreen,Gaultheria procumbens,medium
 Big Berry Wintergreen,Gaultheria procumbens 'Gaubi',medium
 Treasure flower (gazania),Gazania rigens,high
 Jenipapo,Genipa americana,high
+Rough Gentian,Gentiana scabra,medium
 Seersucker Plant,Geogenanthus poeppigii,medium
 Garvinea Sweet Glow Gerbera,Gerbera 'Sweet Glow',high
 Pin cushion gerbera,Gerbera ambigua,high
@@ -2384,6 +2410,7 @@ Alpenglow Graptosedum,Graptosedum 'Alpenglow',very_high
 California Sunset,Graptosedum 'California Sunset',very_high
 Darley Sunshine Graptosedum,Graptosedum 'Darley Sunshine',very_high
 Francesco Baldi Graptosedum,Graptosedum 'Francesco Baldi',very_high
+Graptosedum,Graptosedum 'Franchescu,very_high
 Ghosty Graptosedum,Graptosedum 'Ghosty',very_high
 Almond Plant,Graptosedum 'Vera Higgins',very_high
 Debbie Graptoveria,Graptoveria 'Debbie',very_high
@@ -2391,7 +2418,9 @@ Fred Ives Graptoveria,Graptoveria 'Fred Ives',very_high
 Margaret Rose Graptoveria,Graptoveria 'Margaret Rose',very_high
 Moonglow Graptoveria,Graptoveria 'Moonglow',very_high
 Opalina Graptoveria,Graptoveria 'Opalina',very_high
+Tippy Succulent,Graptoveria 'Tippy',very_high
 Porcelain Plant,Graptoveria 'Titubans',very_high
+Tricolor Graptoveria,Graptoveria 'Tricolor',very_high
 Rose succulent,Greenovia dodrantalis,high
 Juniper-leaf Grevillea,Grevillea juniperina,very_high
 Woolly Grevillea,Grevillea lanigera,very_high
@@ -2601,6 +2630,7 @@ Gervase Amaryllis,Hippeastrum 'Gervase',high
 Gold Medal Amaryllis,Hippeastrum 'Gold Medal',high
 Lagoon Amaryllis,Hippeastrum 'Lagoon',high
 Lemon Star Amaryllis,Hippeastrum 'Lemon Star',high
+Amaryllis Lion King,Hippeastrum 'Lion King',high
 Lovely Nymph Double Amaryllis,Hippeastrum 'Lovely Nymph',high
 Magic Green Amaryllis,Hippeastrum 'Magic Green',high
 Magical Touch Amaryllis,Hippeastrum 'Magical Touch',high
@@ -2807,7 +2837,7 @@ Chartreuse Sweet Potato Vine,Ipomoea batatas 'Marguerite',high
 Sweet Caroline Purple Sweet Potato Vine,Ipomoea batatas 'Sweet Caroline Purple',high
 Blue Morning Glory,Ipomoea indica,high
 Spanish Flag,Ipomoea lobata,very_high
-Morning glory seedling,Ipomoea nil,high
+Japanese Morning Glory,Ipomoea nil,high
 Common morning glory,Ipomoea purpurea,high
 Cypress Vine,Ipomoea quamoclit,very_high
 Heavenly Blue Morning Glory,Ipomoea tricolor 'Heavenly Blue',high
@@ -2816,6 +2846,7 @@ Linden's Bloodleaf,Iresine lindenii,high
 Katharine Hodgkin Dwarf Iris,Iris 'Katharine Hodgkin',high
 Reticulated iris,Iris reticulata,high
 Harmony Dwarf Iris,Iris reticulata 'Harmony',high
+Bristle-point iris,Iris setosa,high
 Peruvian Daffodil,Ismene x deflexa,high
 Fiber Optic Grass,Isolepis cernua,high
 Blue Star Laurentia,Isotoma axillaris,high
@@ -2902,6 +2933,7 @@ Mountain Laurel,Kalmia latifolia,high
 Mountain Fire Senecio,Kleinia cephalophora,very_high
 Kleinia grantii,Kleinia grantii,very_high
 Canary Island Candle Plant,Kleinia neriifolia,very_high
+Pickle Plant,Kleinia stapeliiformis,very_high
 Longwood Kohleria,Kohleria 'Longwood',medium
 Tree gloxinia,Kohleria eriantha,medium
 Cape cowslip,Lachenalia aloides,high
@@ -2919,6 +2951,7 @@ Dusky Laelia,Laelia tenebrosa,high
 Black Diamond Crape Myrtle,Lagerstroemia indica 'Black Diamond',very_high
 Spotted Deadnettle,Lamium maculatum,medium
 Pink Ice Plant,Lampranthus blandus,very_high
+Glaucous Ice Plant,Lampranthus glaucus,very_high
 Trailing Ice Plant,Lampranthus spectabilis,very_high
 Lantana,Lantana camara,very_high
 Bandana Cherry Lantana,Lantana camara 'Bandana Cherry',very_high
@@ -2953,6 +2986,7 @@ Cooper's Ledebouria,Ledebouria cooperi,high
 Silver Squill,Ledebouria socialis,high
 Bicton Orchid,Lemboglossum bictoniense,medium
 Green Penny Fern,Lemmaphyllum microphyllum,medium
+Lenophyllum texanum,Lenophyllum texanum,very_high
 Lepanthopsis astrophora,Lepanthopsis astrophora,medium
 Garden cress,Lepidium sativum,high
 Hurricane Cactus,Lepismium cruciforme,high
@@ -3051,6 +3085,7 @@ Dwarf Apple (patio),Malus domestica,high
 Blushing Delight Columnar Apple,Malus domestica 'Blushing Delight',high
 Turk's Cap Mallow,Malvaviscus arboreus,high
 Backeberg's Pincushion,Mammillaria backebergiana,very_high
+Baum's Pincushion Cactus,Mammillaria baumii,very_high
 Powder Puff Cactus,Mammillaria bocasana,very_high
 Silken Pincushion,Mammillaria bombycina,very_high
 Snowball Cactus,Mammillaria candida,very_high
@@ -3169,6 +3204,7 @@ Pineapple Mint,Mentha suaveolens 'Variegata',medium
 Baby Sun Rose,Mesembryanthemum cordifolium,very_high
 Variegated Baby Sun Rose,Mesembryanthemum cordifolium 'Variegata',very_high
 Tortuose Mesembryanthemum,Mesembryanthemum tortuosum,very_high
+Pignut,Mesosphaerum suaveolens,high
 Miniature Asian Violet,Metapetrocosmea tamiana,medium
 New Zealand Christmas Tree,Metrosideros excelsa,high
 Limpleaf Fern,Microlepia speluncae,medium
@@ -3229,10 +3265,12 @@ Monstera Spruceana,Monstera spruceana,medium
 Monstera Standleyana,Monstera standleyana,medium
 Monstera Standleyana Albo,Monstera standleyana 'Albo Variegata',medium
 Monstera Subpinnata,Monstera subpinnata,medium
+Oiti,Moquilea tomentosa,high
 Moringa (Drumstick Tree),Moringa oleifera,high
 Goblin Orchid,Mormodes ignea,high
 Dwarf Mulberry,Morus rotundiloba,high
 Red Mulberry,Morus rubra,high
+Burn-bean,Mucuna gigantea,high
 Creeping Wire Vine,Muehlenbeckia axillaris,high
 Maidenhair Vine / Wire Vine,Muehlenbeckia complexa,high
 Ribbon Bush,Muehlenbeckia platyclada,high
@@ -3425,6 +3463,7 @@ Cambria Orchid,Oncostele Cambria 'Plush',medium
 Elephant Tree,Operculicarya decaryi,very_high
 Mondo Grass,Ophiopogon japonicus,medium
 Dwarf Mondo Grass,Ophiopogon japonicus 'Nana',medium
+Variegated Mondo Grass,Ophiopogon japonicus 'Variegatus',medium
 Black Mondo Grass,Ophiopogon planiscapus 'Nigrescens',medium
 Beavertail Cactus,Opuntia basilaris,very_high
 Salm-Dyck Cactus,Opuntia dejecta,very_high
@@ -3520,6 +3559,7 @@ Succulent Pachypodium,Pachypodium succulentum,very_high
 Japanese Pachysandra,Pachysandra terminalis,medium
 Cardinal's Guard,Pachystachys coccinea,high
 Yellow shrimp plant,Pachystachys lutea,high
+Pachyveria,Pachyveria 'Clavata',very_high
 Jeweled Crown Pachyveria,Pachyveria 'Clavifolia',very_high
 Powder puff pachyveria,Pachyveria glauca,very_high
 Staghorn Clubmoss,Palhinhaea cernua,medium
@@ -3607,6 +3647,7 @@ Button Fern,Pellaea rotundifolia,medium
 Trailing watermelon begonia,Pellionia pulchra,medium
 Brazilian Pellionia / Trailing Watermelon Begonia,Pellionia repens,medium
 Satin Pellonia,Pellonia pulchra,medium
+Chinese fountain grass,Pennisetum alopecuroides,high
 Wild Allamanda,Pentalinon luteum,high
 Egyptian Star Cluster,Pentas lanceolata,high
 Hope Peperomia,Peperomia 'Hope',medium
@@ -3689,6 +3730,7 @@ Cineraria,Pericallis cruenta,medium
 Florist's cineraria,Pericallis hybrida,medium
 Senetti Blue Bicolor Cineraria,Pericallis hybrida 'Senetti Blue Bicolor',medium
 Shiso (Perilla),Perilla frutescens,high
+Holy Ghost orchid,Peristeria elata,medium
 Avocado,Persea americana,high
 Little Cado Dwarf Avocado,Persea americana 'Wurtz',high
 Vietnamese Coriander,Persicaria odorata,medium
@@ -3713,6 +3755,7 @@ Bolivian Forest Cactus,Pfeiffera boliviana,medium
 Nun's Orchid,Phaius tankervilleae,medium
 Asian Coral Moth Orchid,Phalaenopsis 'Asian Coral',medium
 Beaution Moth Orchid,Phalaenopsis 'Beaution',medium
+Blue Moth Orchid,Phalaenopsis 'Blue' (artificial dye),medium
 Mini Mark Moth Orchid,Phalaenopsis 'Mini Mark',medium
 Sogo Vivien Mini Moth Orchid,Phalaenopsis 'Sogo Vivien',medium
 Moth Orchid,Phalaenopsis amabilis,medium
@@ -3933,6 +3976,7 @@ Sugar Pilea,Pilea peperomioides 'Sugar',medium
 White Splash Pilea,Pilea peperomioides 'White Splash',medium
 Silver Cloud Pilea,Pilea pubescens 'Silver Cloud',medium
 Silver Tree Pilea,Pilea spruceana 'Silver Tree',medium
+Pilea sumideroensis,Pilea sumideroensis,medium
 Deadly Dangerous Daddy Cactus,Pilosocereus chrysostele,very_high
 Blue Columnar Cactus,Pilosocereus pachycladus,very_high
 Aphrodite Butterwort,Pinguicula 'Aphrodite',high
@@ -4010,6 +4054,7 @@ Threadleaf False Aralia,Plerandra kerchoveana,medium
 Princess Flower,Pleroma granulosum,high
 Manacá da serra,Pleroma mutabile,high
 Miniature pleurothallid orchid,Pleurothallis grobyi,medium
+Frosted Pleurothallis,Pleurothallis pruinosa,medium
 Cape Leadwort,Plumbago auriculata,high
 White Cape Plumbago,Plumbago auriculata 'Alba',high
 Imperial Blue Plumbago,Plumbago auriculata 'Imperial Blue',high
@@ -4074,6 +4119,7 @@ Lined Petal Orchid,Prosthechea radiata,high
 King Protea,Protea cynaroides,very_high
 Little Prince King Protea,Protea cynaroides 'Little Prince',very_high
 Madiba King Protea,Protea cynaroides 'Madiba',very_high
+Selfheal,Prunella vulgaris,high
 Black Cherry Plum,Prunus cerasifera 'Nigra',high
 Thundercloud Purple Leaf Plum,Prunus cerasifera 'Thundercloud',very_high
 Sour Cherry,Prunus cerasus,very_high
@@ -4082,6 +4128,7 @@ Fuji cherry,Prunus incisa,very_high
 Cherry Laurel,Prunus laurocerasus,high
 Portuguese Laurel,Prunus lusitanica,high
 Chinese Plum Blossom,Prunus mume,very_high
+Pin Cherry,Prunus pensylvanica,high
 Patio Peach,Prunus persica,very_high
 Garden Delight Miniature Nectarine,Prunus persica 'Garden Delight',high
 Patio Nectarine,Prunus persica var. nucipersica,high
@@ -4128,6 +4175,7 @@ Variegated China Doll,Radermachera sinica 'Variegata',high
 Persian buttercup,Ranunculus asiaticus,high
 Radish,Raphanus sativus,high
 Cherry Belle Radish,Raphanus sativus 'Cherry Belle',high
+Raffia palm,Raphia farinifera,high
 Travelers Palm,Ravenala madagascariensis,high
 Majesty Palm,Ravenea rivularis,medium
 Sand Crown Cactus,Rebutia arenacea,very_high
@@ -4199,6 +4247,7 @@ Wichura's rose,Rosa lucieae,high
 Polyantha Rose,Rosa polyantha,very_high
 Rose,Rosa x hybrida,very_high
 Clown Orchid,Rossioglossum grande,medium
+Giant Rotala,Rotala macrandra,high
 Royal Palm,Roystonea regia,high
 Baby Cakes Blackberry,Rubus 'Baby Cakes',high
 Raspberry Shortcake Dwarf Raspberry,Rubus idaeus 'Raspberry Shortcake',high
@@ -4227,10 +4276,12 @@ African violet,Saintpaulia ionantha,high
 Miniature African violet,Saintpaulia pusilla,medium
 Shume violet,Saintpaulia shumensis,medium
 Teita violet,Saintpaulia teitensis,medium
+Golden Weeping Willow,Salix alba 'Tristis',high
 Great Sallow,Salix caprea,high
 Crack Willow,Salix fragilis,high
 Pussy Willow,Salix gracilistyla,high
 Corkscrew Willow,Salix matsudana 'Tortuosa',high
+Wisconsin Weeping Willow,Salix sepulcralis,high
 Mystic Spires Blue Sage,Salvia 'Mystic Spires Blue',high
 Diviner's Sage,Salvia divinorum,medium
 Pineapple Sage,Salvia elegans,very_high
@@ -4350,6 +4401,7 @@ Trebie Satin Pothos,Scindapsus pictus 'Trebie',medium
 Silver Pothos Treubii,Scindapsus treubii,medium
 Dark Form Scindapsus (Black Scindapsus),Scindapsus treubii 'Dark Form',medium
 Scindapsus Moonlight,Scindapsus treubii 'Moonlight',medium
+Sweet Broomweed,Scoparia dulcis,high
 Blue Elf Sedeveria,Sedeveria 'Blue Elf',very_high
 Super Donkey Tail,Sedeveria 'Harry Butterfield',high
 Jet Beads Sedeveria,Sedeveria 'Jet Beads',very_high
@@ -4368,6 +4420,7 @@ Sausage Sedum,Sedum allantoides,very_high
 Donkey's Tail / Baby Burro's Tail,Sedum burrito,very_high
 Tear Drop Sedum,Sedum clavatum,very_high
 Lesser Mexican Stonecrop,Sedum confusum,high
+Craig's Stonecrop,Sedum craigii,very_high
 Corsican Stonecrop,Sedum dasyphyllum,high
 Tree Sedum,Sedum frutescens,very_high
 Little Missouri Sedum,Sedum furfuraceum,very_high
@@ -4383,6 +4436,7 @@ Golden Japanese Stonecrop,Sedum makinoi 'Ogon',high
 Mexican Stonecrop,Sedum mexicanum,high
 Lemon Coral Sedum,Sedum mexicanum 'Lemon Coral',very_high
 Burro's Tail / Donkey's Tail,Sedum morganianum,high
+Pygmy Stonecrop,Sedum multiceps,very_high
 Jelly Beans,Sedum pachyphyllum,very_high
 Palmer's Sedum,Sedum palmeri,high
 Jelly Bean Plant,Sedum rubrotinctum,very_high
@@ -4470,7 +4524,6 @@ Variegated Wax Ivy,Senecio macroglossus 'Variegatus',high
 Angel Wing Senecio,Senecio ovatus,very_high
 Trailing Jade,Senecio petraeus,very_high
 String of pearls,Senecio rowleyanus,high
-Pickle plant,Senecio stapeliiformis,high
 Gum Arabic Tree,Senegalia senegal,very_high
 Candlestick Plant,Senna alata,high
 Feathery Cassia,Senna artemisioides,very_high
@@ -4587,9 +4640,11 @@ Domino Peace Lily (Variegated),Spathiphyllum wallisii 'Domino',low
 Variegated Peace Lily,Spathiphyllum wallisii 'Jet Diamond',medium
 Variegated Peace Lily,Spathiphyllum wallisii 'Variegata',medium
 Philippine Ground Orchid,Spathoglottis plicata,high
+Painted Specklinia,Specklinia picta,medium
 Spinach,Spinacia oleracea,high
 Umbu,Spondias tuberosa,high
 Aztec Lily,Sprekelia formosissima,high
+Jamaican Snakeweed,Stachytarpheta jamaicensis,high
 Tiger Stanhopea,Stanhopea tigrina,medium
 Scandent Carrion Flower,Stapelia angolensis,very_high
 Starfish Flower,Stapelia gigantea,very_high
@@ -4731,7 +4786,6 @@ Madagascar Almond,Terminalia neotaliala,high
 Chestnut Vine,Tetrastigma voinierianum,high
 Tree Germander,Teucrium fruticans,very_high
 Sweet Prayer Plant,Thaumatococcus daniellii,medium
-Shangri La Philodendron,Thaumatophyllum 'Shangri La',high
 Shangri-La Philodendron,Thaumatophyllum bipinnatifidum 'Shangri-La',high
 Thaumatophyllum speciosum,Thaumatophyllum speciosum,medium
 Narrow Leaf Hinau,Thaumatophyllum stenolobum,medium
@@ -4899,6 +4953,7 @@ Nasturtium,Tropaeolum majus,high
 Sweet Garlic,Tulbaghia simmleri,very_high
 Society Garlic,Tulbaghia violacea,high
 Ice Cream Tulip,Tulipa 'Ice Cream',high
+Queen of Night Tulip,Tulipa 'Queen of Night',very_high
 Red Riding Hood Tulip,Tulipa 'Red Riding Hood',high
 Garden tulip,Tulipa gesneriana,high
 Jauernig's Turbinicarpus,Turbinicarpus jauernigii,very_high
@@ -4914,6 +4969,7 @@ Dwarf Cattail,Typha minima,high
 Chilean guava,Ugni molinae,high
 Chinese elm,Ulmus parvifolia,medium
 Seiju Chinese Elm,Ulmus parvifolia 'Seiju',medium
+English Elm,Ulmus procera,high
 Siberian Elm,Ulmus pumila,high
 Cat's Claw,Uncaria tomentosa,high
 Amazon Lily,Urceolina amazonica,medium
@@ -4946,6 +5002,8 @@ Mountain Papaya,Vasconcellea pubescens,high
 Forest lily,Veltheimia bracteata,medium
 Sand lily,Veltheimia capensis,high
 Star Dreams Verbena,Verbena 'Star Dreams',high
+Dakota mock vervain,Verbena bipinnatifida,very_high
+Rose mock vervain,Verbena canadensis,high
 Blue vervain,Verbena hastata,high
 Common vervain,Verbena officinalis,high
 Trailing verbena,Verbena tenuisecta,high
@@ -5039,6 +5097,7 @@ Spotted Calla Lily,Zantedeschia albomaculata,high
 Golden Calla,Zantedeschia elliottiana,medium
 Pink Calla Lily,Zantedeschia rehmannii,high
 On Deck Sweet Corn,Zea mays 'On Deck',high
+Autumn Zephyr Lily,Zephyranthes candida,very_high
 Ginger,Zingiber officinale,medium
 Awapuhi,Zingiber zerumbet,high
 Narrowleaf zinnia,Zinnia angustifolia,very_high

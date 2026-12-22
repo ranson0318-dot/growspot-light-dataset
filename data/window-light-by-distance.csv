@@ -1,9 +1,9 @@
-# GrowSpot window light by distance — snapshot 2026-12-19 — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com/data/window-light-by-distance/
+# GrowSpot window light by distance — snapshot 2026-12-22 — readings taken once the app knew the weather there — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — attribution: GrowSpot — growspotapp.com/data/window-light-by-distance/
 distance_from_window,spots,people,readings,p25_lux,median_lux,p75_lux,median_vs_window_pct,spots_measured_in_december,first_reading,last_reading
-At the window,242,210,257,377,1039,2473,100,128,2026-08-28,2026-12-18
-0.5 m back,161,142,170,197,601,1577,57.8,88,2026-08-27,2026-12-18
-1 m back,314,266,341,137,408,1198,39.3,164,2026-08-20,2026-12-18
-1.5 m back,71,68,83,117,337,897,32.4,42,2026-08-15,2026-12-17
-2 m back,105,89,120,46,176,540,16.9,65,2026-08-05,2026-12-18
-2.5–3 m back,123,112,135,76,180,543,17.3,71,2026-09-04,2026-12-18
-3.5–5 m back,152,135,165,72,165,549,15.9,94,2026-08-28,2026-12-18
+At the window,127,99,140,668,1524,3747,100,75,2026-08-28,2026-12-21
+0.5 m back,90,72,97,410,865,2079,56.8,57,2026-08-27,2026-12-20
+1 m back,182,143,202,222,573,1675,37.6,98,2026-08-28,2026-12-21
+1.5 m back,38,32,48,172,362,1259,23.8,22,2026-08-28,2026-12-21
+2 m back,62,48,74,97,298,830,19.6,43,2026-08-28,2026-12-21
+2.5–3 m back,68,57,75,93,260,619,17.1,40,2026-09-07,2026-12-20
+3.5–5 m back,76,60,84,98,265,616,17.4,48,2026-08-28,2026-12-20
