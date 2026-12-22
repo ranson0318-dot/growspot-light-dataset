@@ -5,10 +5,11 @@
  "creator": "GrowSpot (growspotapp.com)",
  "url": "https://growspotapp.com/data/window-light-by-distance/",
  "method": {
-  "measured": "Only light measured at the spot: the phone's light sensor, or the front camera under a sheet of white paper, with the phone laid down where the plant goes. The app's estimates are left out.",
+  "measured": "Only light measured at the spot, with the phone's light sensor or its front camera, the phone laid down where the plant goes. The app's estimates are left out.",
   "scope": "Indoors, natural light, morning to afternoon. Readings outdoors, on balconies, under grow lights, or in the evening and at night are left out.",
   "distance": "Set by the person in the app, on a slider in half-metre steps up to 5 m. The slider starts at 1 m, so the 1 m group can include spots where nobody moved it. 2.5 and 3 m are pooled, and so are 3.5 to 5 m.",
   "weather": "Readings taken before the app knew the local weather are left out. Most of them come from people's first spot, where they measure before they say where they live. The app keeps only the last time a home was set, so a few readings from before a later change are left out too. Since mid-November 2026 the app has marked many readings taken under clouds or a low sun as rough, and rough readings are left out too. The weather report still showed clouds for at least 9% of the readings that remain, mostly because people could tell the app that the sun was out where they stood. On a grey day a spot is often darker than these numbers.",
+  "phones": "The two methods gave different results: at the same distance, the median was about twice as high with the front camera as with the light sensor (1.6 to 3 times), though nearly all of those are different homes. The app asks people to cover the camera with white paper, but a saved reading does not show whether they did.",
   "unit": "One spot per distance: the median of that spot's readings at that distance. The quartiles are across spots.",
   "privacy": "Aggregates only. No location, city or country is used. Every distance has at least 30 people.",
   "changes": "The first snapshot (2026-12-19) also counted the readings taken before the app knew the weather. It gave 1,039 lux at the window, 408 a metre back and 176 two metres back. From snapshot 2026-12-22 on they are left out."
